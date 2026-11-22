@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-21T05:12:16.914502+00:00",
+  "actualizado": "2026-11-22T04:38:13.629894+00:00",
   "jornada": 13,
   "jugadores": {
     "Unai Simón": {
@@ -163,13 +163,6 @@
       "equipo": "Athletic Club",
       "formacion": "4-2-3-1"
     },
-    "Sannadi": {
-      "probable": true,
-      "prob": null,
-      "titular": false,
-      "equipo": "Athletic Club",
-      "formacion": "4-2-3-1"
-    },
     "Imga": {
       "probable": true,
       "prob": null,
@@ -178,6 +171,13 @@
       "formacion": "4-2-3-1"
     },
     "Gabriel Jesús": {
+      "probable": true,
+      "prob": null,
+      "titular": false,
+      "equipo": "Athletic Club",
+      "formacion": "4-2-3-1"
+    },
+    "Sannadi": {
       "probable": true,
       "prob": null,
       "titular": false,
@@ -786,13 +786,6 @@
       "equipo": "Rayo Vallecano",
       "formacion": "4-3-3 (ofensivo)"
     },
-    "Valentín": {
-      "probable": true,
-      "prob": null,
-      "titular": false,
-      "equipo": "Rayo Vallecano",
-      "formacion": "4-3-3 (ofensivo)"
-    },
     "M. Alonso": {
       "probable": true,
       "prob": null,
@@ -801,6 +794,13 @@
       "formacion": "4-3-3 (ofensivo)"
     },
     "Kumbulla": {
+      "probable": true,
+      "prob": null,
+      "titular": false,
+      "equipo": "Rayo Vallecano",
+      "formacion": "4-3-3 (ofensivo)"
+    },
+    "Valentín": {
       "probable": true,
       "prob": null,
       "titular": false,
@@ -941,6 +941,13 @@
       "formacion": "4-2-3-1"
     },
     "Rivero": {
+      "probable": true,
+      "prob": null,
+      "titular": false,
+      "equipo": "Valencia",
+      "formacion": "4-2-3-1"
+    },
+    "Jesús Vázquez": {
       "probable": true,
       "prob": null,
       "titular": false,
@@ -1164,6 +1171,13 @@
       "equipo": "Real Betis",
       "formacion": "4-3-3 (ofensivo)"
     },
+    "Ruibal": {
+      "probable": true,
+      "prob": null,
+      "titular": true,
+      "equipo": "Real Betis",
+      "formacion": "4-3-3 (ofensivo)"
+    },
     "Antony": {
       "probable": true,
       "prob": null,
@@ -1173,14 +1187,7 @@
     },
     "Parrott": {
       "probable": true,
-      "prob": null,
-      "titular": true,
-      "equipo": "Real Betis",
-      "formacion": "4-3-3 (ofensivo)"
-    },
-    "Ruibal": {
-      "probable": true,
-      "prob": 40,
+      "prob": 50,
       "titular": false,
       "equipo": "Real Betis",
       "formacion": "4-3-3 (ofensivo)"
@@ -1514,7 +1521,7 @@
       "equipo": "Celta Vigo",
       "formacion": "3-4-3"
     },
-    "Swedberg": {
+    "Durán": {
       "probable": true,
       "prob": null,
       "titular": true,
@@ -1528,14 +1535,14 @@
       "equipo": "Celta Vigo",
       "formacion": "3-4-3"
     },
-    "Durán": {
+    "Cáceres": {
       "probable": true,
       "prob": 50,
       "titular": false,
       "equipo": "Celta Vigo",
       "formacion": "3-4-3"
     },
-    "Cáceres": {
+    "Swedberg": {
       "probable": true,
       "prob": 50,
       "titular": false,
@@ -1633,14 +1640,14 @@
       "equipo": "Barcelona",
       "formacion": "4-2-3-1"
     },
-    "Fariñas": {
+    "Fermín": {
       "probable": true,
       "prob": null,
       "titular": true,
       "equipo": "Barcelona",
       "formacion": "4-2-3-1"
     },
-    "Fermín": {
+    "F. de Jong": {
       "probable": true,
       "prob": null,
       "titular": true,
@@ -1675,7 +1682,7 @@
       "equipo": "Barcelona",
       "formacion": "4-2-3-1"
     },
-    "F. de Jong": {
+    "Fariñas": {
       "probable": true,
       "prob": 50,
       "titular": false,
@@ -1710,13 +1717,6 @@
       "equipo": "Barcelona",
       "formacion": "4-2-3-1"
     },
-    "A. Christensen": {
-      "probable": true,
-      "prob": 30,
-      "titular": false,
-      "equipo": "Barcelona",
-      "formacion": "4-2-3-1"
-    },
     "Koundé": {
       "probable": true,
       "prob": 30,
@@ -1741,6 +1741,13 @@
     "Szczesny": {
       "probable": true,
       "prob": 10,
+      "titular": false,
+      "equipo": "Barcelona",
+      "formacion": "4-2-3-1"
+    },
+    "A. Christensen": {
+      "probable": true,
+      "prob": null,
       "titular": false,
       "equipo": "Barcelona",
       "formacion": "4-2-3-1"
@@ -2319,13 +2326,6 @@
       "equipo": "Osasuna",
       "formacion": "4-3-3 (ofensivo)"
     },
-    "Yeboah": {
-      "probable": true,
-      "prob": 30,
-      "titular": false,
-      "equipo": "Osasuna",
-      "formacion": "4-3-3 (ofensivo)"
-    },
     "Unai Santos": {
       "probable": true,
       "prob": 30,
@@ -2341,6 +2341,13 @@
       "formacion": "4-3-3 (ofensivo)"
     },
     "Echegoyen": {
+      "probable": true,
+      "prob": null,
+      "titular": false,
+      "equipo": "Osasuna",
+      "formacion": "4-3-3 (ofensivo)"
+    },
+    "Yeboah": {
       "probable": true,
       "prob": null,
       "titular": false,
@@ -2403,13 +2410,6 @@
       "equipo": "Malaga",
       "formacion": "4-2-3-1"
     },
-    "Calero": {
-      "probable": true,
-      "prob": 50,
-      "titular": false,
-      "equipo": "Malaga",
-      "formacion": "4-2-3-1"
-    },
     "Joaquín": {
       "probable": true,
       "prob": 50,
@@ -2466,6 +2466,13 @@
       "equipo": "Malaga",
       "formacion": "4-2-3-1"
     },
+    "Juan Cruz": {
+      "probable": true,
+      "prob": 30,
+      "titular": false,
+      "equipo": "Malaga",
+      "formacion": "4-2-3-1"
+    },
     "Carlos López": {
       "probable": true,
       "prob": 10,
@@ -2494,7 +2501,7 @@
       "equipo": "Malaga",
       "formacion": "4-2-3-1"
     },
-    "Juan Cruz": {
+    "Calero": {
       "probable": true,
       "prob": null,
       "titular": false,

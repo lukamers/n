@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-21T05:12:40.864420+00:00",
+  "actualizado": "2026-11-22T04:38:41.942477+00:00",
   "calendario": {
     "Real Madrid": [
       {
@@ -7,12 +7,6 @@
         "local": false,
         "fecha": "Día",
         "hora": "Hora"
-      },
-      {
-        "rival": "Celta",
-        "local": true,
-        "fecha": "21/11",
-        "hora": "14:00"
       },
       {
         "rival": "PSV",
@@ -31,6 +25,12 @@
         "local": false,
         "fecha": "02/12",
         "hora": "12:00"
+      },
+      {
+        "rival": "Athletic",
+        "local": false,
+        "fecha": "06/12",
+        "hora": "09:15"
       }
     ],
     "Real Sociedad": [
@@ -399,12 +399,6 @@
         "hora": "07:00"
       },
       {
-        "rival": "Valencia",
-        "local": true,
-        "fecha": "21/11",
-        "hora": "09:15"
-      },
-      {
         "rival": "Betis",
         "local": false,
         "fecha": "28/11",
@@ -415,6 +409,12 @@
         "local": true,
         "fecha": "05/12",
         "hora": "09:15"
+      },
+      {
+        "rival": "Villarreal",
+        "local": false,
+        "fecha": "13/12",
+        "hora": "11:00"
       }
     ],
     "Sevilla": [
@@ -423,12 +423,6 @@
         "local": false,
         "fecha": "Día",
         "hora": "Hora"
-      },
-      {
-        "rival": "Betis",
-        "local": true,
-        "fecha": "21/11",
-        "hora": "11:30"
       },
       {
         "rival": "Real Sociedad",
@@ -447,6 +441,12 @@
         "local": false,
         "fecha": "13/12",
         "hora": "11:00"
+      },
+      {
+        "rival": "Racing de Santander",
+        "local": true,
+        "fecha": "20/12",
+        "hora": "11:00"
       }
     ],
     "Valencia": [
@@ -455,12 +455,6 @@
         "local": false,
         "fecha": "Día",
         "hora": "Hora"
-      },
-      {
-        "rival": "Rayo",
-        "local": false,
-        "fecha": "21/11",
-        "hora": "09:15"
       },
       {
         "rival": "Osasuna",
@@ -479,6 +473,12 @@
         "local": false,
         "fecha": "13/12",
         "hora": "11:00"
+      },
+      {
+        "rival": "Espanyol",
+        "local": true,
+        "fecha": "20/12",
+        "hora": "11:00"
       }
     ],
     "Alavés": [
@@ -487,12 +487,6 @@
         "local": false,
         "fecha": "Día",
         "hora": "Hora"
-      },
-      {
-        "rival": "Deportivo",
-        "local": true,
-        "fecha": "21/11",
-        "hora": "07:00"
       },
       {
         "rival": "Real Madrid",
@@ -511,6 +505,12 @@
         "local": false,
         "fecha": "13/12",
         "hora": "11:00"
+      },
+      {
+        "rival": "Elche CF",
+        "local": true,
+        "fecha": "20/12",
+        "hora": "11:00"
       }
     ],
     "Betis": [
@@ -519,12 +519,6 @@
         "local": false,
         "fecha": "Día",
         "hora": "Hora"
-      },
-      {
-        "rival": "Sevilla",
-        "local": false,
-        "fecha": "21/11",
-        "hora": "11:30"
       },
       {
         "rival": "Slovan Bratislava",
@@ -543,6 +537,12 @@
         "local": false,
         "fecha": "06/12",
         "hora": "14:00"
+      },
+      {
+        "rival": "Como",
+        "local": true,
+        "fecha": "09/12",
+        "hora": "11:45"
       }
     ],
     "Celta": [
@@ -551,12 +551,6 @@
         "local": false,
         "fecha": "Día",
         "hora": "Hora"
-      },
-      {
-        "rival": "Real Madrid",
-        "local": false,
-        "fecha": "21/11",
-        "hora": "14:00"
       },
       {
         "rival": "Bournemouth",
@@ -575,6 +569,12 @@
         "local": false,
         "fecha": "05/12",
         "hora": "14:00"
+      },
+      {
+        "rival": "Marsella",
+        "local": false,
+        "fecha": "10/12",
+        "hora": "11:45"
       }
     ],
     "Deportivo": [
@@ -583,12 +583,6 @@
         "local": false,
         "fecha": "Día",
         "hora": "Hora"
-      },
-      {
-        "rival": "Alavés",
-        "local": false,
-        "fecha": "21/11",
-        "hora": "07:00"
       },
       {
         "rival": "Barcelona",
@@ -606,6 +600,12 @@
         "rival": "Athletic",
         "local": true,
         "fecha": "13/12",
+        "hora": "11:00"
+      },
+      {
+        "rival": "Real Madrid",
+        "local": true,
+        "fecha": "20/12",
         "hora": "11:00"
       }
     ],
