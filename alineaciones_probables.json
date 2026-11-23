@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-22T04:38:13.629894+00:00",
+  "actualizado": "2026-11-23T05:14:31.265028+00:00",
   "jornada": 13,
   "jugadores": {
     "Unai Simón": {
@@ -1598,14 +1598,14 @@
       "equipo": "Celta Vigo",
       "formacion": "3-4-3"
     },
-    "Starfelt": {
+    "Á. Núñez": {
       "probable": true,
       "prob": null,
       "titular": false,
       "equipo": "Celta Vigo",
       "formacion": "3-4-3"
     },
-    "Á. Núñez": {
+    "Starfelt": {
       "probable": true,
       "prob": null,
       "titular": false,
@@ -1773,6 +1773,13 @@
       "equipo": "Barcelona",
       "formacion": "4-2-3-1"
     },
+    "Rodri": {
+      "probable": true,
+      "prob": null,
+      "titular": false,
+      "equipo": "Barcelona",
+      "formacion": "4-2-3-1"
+    },
     "Gulacsi": {
       "probable": true,
       "prob": null,
@@ -1822,6 +1829,13 @@
       "equipo": "Villarreal",
       "formacion": "4-2-3-1"
     },
+    "Comesaña": {
+      "probable": true,
+      "prob": null,
+      "titular": true,
+      "equipo": "Villarreal",
+      "formacion": "4-2-3-1"
+    },
     "Mikautadze": {
       "probable": true,
       "prob": null,
@@ -1829,21 +1843,7 @@
       "equipo": "Villarreal",
       "formacion": "4-2-3-1"
     },
-    "Oluwaseyi": {
-      "probable": true,
-      "prob": null,
-      "titular": true,
-      "equipo": "Villarreal",
-      "formacion": "4-2-3-1"
-    },
     "Pépé": {
-      "probable": true,
-      "prob": 50,
-      "titular": false,
-      "equipo": "Villarreal",
-      "formacion": "4-2-3-1"
-    },
-    "Comesaña": {
       "probable": true,
       "prob": 50,
       "titular": false,
@@ -1864,14 +1864,14 @@
       "equipo": "Villarreal",
       "formacion": "4-2-3-1"
     },
-    "Ayoze": {
+    "Oluwaseyi": {
       "probable": true,
-      "prob": 40,
+      "prob": 50,
       "titular": false,
       "equipo": "Villarreal",
       "formacion": "4-2-3-1"
     },
-    "Pau Navarro": {
+    "Ayoze": {
       "probable": true,
       "prob": 40,
       "titular": false,
@@ -2046,6 +2046,13 @@
       "equipo": "Racing Santander",
       "formacion": "4-2-3-1"
     },
+    "Andrés Martín": {
+      "probable": true,
+      "prob": null,
+      "titular": false,
+      "equipo": "Racing Santander",
+      "formacion": "4-2-3-1"
+    },
     "Remiro": {
       "probable": true,
       "prob": null,
@@ -2207,14 +2214,14 @@
       "equipo": "Real Sociedad",
       "formacion": "4-2-3-1"
     },
-    "Herrera": {
+    "M. Sarr": {
       "probable": true,
       "prob": null,
       "titular": false,
       "equipo": "Real Sociedad",
       "formacion": "4-2-3-1"
     },
-    "M. Sarr": {
+    "Herrera": {
       "probable": true,
       "prob": null,
       "titular": false,
@@ -2242,6 +2249,13 @@
       "equipo": "Osasuna",
       "formacion": "4-3-3 (ofensivo)"
     },
+    "Oroz": {
+      "probable": true,
+      "prob": null,
+      "titular": true,
+      "equipo": "Osasuna",
+      "formacion": "4-3-3 (ofensivo)"
+    },
     "Torró": {
       "probable": true,
       "prob": null,
@@ -2263,13 +2277,6 @@
       "equipo": "Osasuna",
       "formacion": "4-3-3 (ofensivo)"
     },
-    "Dubasin": {
-      "probable": true,
-      "prob": null,
-      "titular": true,
-      "equipo": "Osasuna",
-      "formacion": "4-3-3 (ofensivo)"
-    },
     "Raul Moro": {
       "probable": true,
       "prob": null,
@@ -2278,6 +2285,13 @@
       "formacion": "4-3-3 (ofensivo)"
     },
     "Arguibide": {
+      "probable": true,
+      "prob": 50,
+      "titular": false,
+      "equipo": "Osasuna",
+      "formacion": "4-3-3 (ofensivo)"
+    },
+    "Dubasin": {
       "probable": true,
       "prob": 50,
       "titular": false,
@@ -2294,13 +2308,6 @@
     "Osambela": {
       "probable": true,
       "prob": 50,
-      "titular": false,
-      "equipo": "Osasuna",
-      "formacion": "4-3-3 (ofensivo)"
-    },
-    "Oroz": {
-      "probable": true,
-      "prob": 40,
       "titular": false,
       "equipo": "Osasuna",
       "formacion": "4-3-3 (ofensivo)"
@@ -2340,14 +2347,14 @@
       "equipo": "Osasuna",
       "formacion": "4-3-3 (ofensivo)"
     },
-    "Echegoyen": {
+    "Yeboah": {
       "probable": true,
       "prob": null,
       "titular": false,
       "equipo": "Osasuna",
       "formacion": "4-3-3 (ofensivo)"
     },
-    "Yeboah": {
+    "Echegoyen": {
       "probable": true,
       "prob": null,
       "titular": false,
@@ -2410,14 +2417,14 @@
       "equipo": "Malaga",
       "formacion": "4-2-3-1"
     },
-    "Joaquín": {
+    "Rafa Rodríguez": {
       "probable": true,
       "prob": 50,
       "titular": false,
       "equipo": "Malaga",
       "formacion": "4-2-3-1"
     },
-    "Rafa Rodríguez": {
+    "Enríquez": {
       "probable": true,
       "prob": 50,
       "titular": false,
@@ -2515,138 +2522,131 @@
       "equipo": "Malaga",
       "formacion": "4-2-3-1"
     },
-    "Boselli": {
-      "probable": true,
-      "prob": null,
-      "titular": true,
-      "equipo": "Getafe",
-      "formacion": "5-4-1"
-    },
     "Carvajal": {
       "probable": true,
       "prob": null,
       "titular": true,
       "equipo": "Getafe",
-      "formacion": "5-4-1"
+      "formacion": "4-4-2"
     },
     "Djené": {
       "probable": true,
       "prob": null,
       "titular": true,
       "equipo": "Getafe",
-      "formacion": "5-4-1"
+      "formacion": "4-4-2"
     },
     "Mojica": {
       "probable": true,
       "prob": null,
       "titular": true,
       "equipo": "Getafe",
-      "formacion": "5-4-1"
+      "formacion": "4-4-2"
     },
     "Mangala": {
       "probable": true,
       "prob": null,
       "titular": true,
       "equipo": "Getafe",
-      "formacion": "5-4-1"
+      "formacion": "4-4-2"
     },
     "Enes Ünal": {
       "probable": true,
       "prob": null,
       "titular": true,
       "equipo": "Getafe",
-      "formacion": "5-4-1"
+      "formacion": "4-4-2"
     },
     "Satriano": {
       "probable": true,
       "prob": null,
       "titular": true,
       "equipo": "Getafe",
-      "formacion": "5-4-1"
-    },
-    "Francho": {
-      "probable": true,
-      "prob": 40,
-      "titular": false,
-      "equipo": "Getafe",
-      "formacion": "5-4-1"
+      "formacion": "4-4-2"
     },
     "Iván Azón": {
       "probable": true,
       "prob": 40,
       "titular": false,
       "equipo": "Getafe",
-      "formacion": "5-4-1"
+      "formacion": "4-4-2"
     },
     "Abqar": {
       "probable": true,
       "prob": 30,
       "titular": false,
       "equipo": "Getafe",
-      "formacion": "5-4-1"
+      "formacion": "4-4-2"
     },
     "Risco": {
       "probable": true,
       "prob": 30,
       "titular": false,
       "equipo": "Getafe",
-      "formacion": "5-4-1"
+      "formacion": "4-4-2"
     },
     "Mayoral": {
       "probable": true,
       "prob": 30,
       "titular": false,
       "equipo": "Getafe",
-      "formacion": "5-4-1"
+      "formacion": "4-4-2"
     },
     "Davinchi": {
       "probable": true,
       "prob": 30,
       "titular": false,
       "equipo": "Getafe",
-      "formacion": "5-4-1"
+      "formacion": "4-4-2"
     },
     "Valou": {
       "probable": true,
       "prob": 30,
       "titular": false,
       "equipo": "Getafe",
-      "formacion": "5-4-1"
+      "formacion": "4-4-2"
     },
     "Femenia": {
       "probable": true,
       "prob": 30,
       "titular": false,
       "equipo": "Getafe",
-      "formacion": "5-4-1"
+      "formacion": "4-4-2"
     },
     "Sazonov": {
       "probable": true,
       "prob": 30,
       "titular": false,
       "equipo": "Getafe",
-      "formacion": "5-4-1"
+      "formacion": "4-4-2"
     },
     "Letácek": {
       "probable": true,
       "prob": 10,
       "titular": false,
       "equipo": "Getafe",
-      "formacion": "5-4-1"
+      "formacion": "4-4-2"
     },
     "Gudelj": {
       "probable": true,
       "prob": null,
       "titular": false,
       "equipo": "Getafe",
-      "formacion": "5-4-1"
+      "formacion": "4-4-2"
+    },
+    "Boselli": {
+      "probable": true,
+      "prob": null,
+      "titular": false,
+      "equipo": "Getafe",
+      "formacion": "4-4-2"
     },
     "Uche": {
       "probable": true,
       "prob": null,
       "titular": false,
       "equipo": "Getafe",
-      "formacion": "5-4-1"
+      "formacion": "4-4-2"
     },
     "Oblak": {
       "probable": true,
