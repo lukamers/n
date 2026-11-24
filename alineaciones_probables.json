@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-23T05:14:31.265028+00:00",
+  "actualizado": "2026-11-24T07:58:19.353798+00:00",
   "jornada": 13,
   "jugadores": {
     "Unai Simón": {
@@ -2347,7 +2347,7 @@
       "equipo": "Osasuna",
       "formacion": "4-3-3 (ofensivo)"
     },
-    "Yeboah": {
+    "Aitor": {
       "probable": true,
       "prob": null,
       "titular": false,
@@ -2355,6 +2355,13 @@
       "formacion": "4-3-3 (ofensivo)"
     },
     "Echegoyen": {
+      "probable": true,
+      "prob": null,
+      "titular": false,
+      "equipo": "Osasuna",
+      "formacion": "4-3-3 (ofensivo)"
+    },
+    "Yeboah": {
       "probable": true,
       "prob": null,
       "titular": false,
@@ -2487,13 +2494,6 @@
       "equipo": "Malaga",
       "formacion": "4-2-3-1"
     },
-    "Aznou": {
-      "probable": true,
-      "prob": null,
-      "titular": false,
-      "equipo": "Malaga",
-      "formacion": "4-2-3-1"
-    },
     "Ochoa": {
       "probable": true,
       "prob": null,
@@ -2502,6 +2502,13 @@
       "formacion": "4-2-3-1"
     },
     "Lobete": {
+      "probable": true,
+      "prob": null,
+      "titular": false,
+      "equipo": "Malaga",
+      "formacion": "4-2-3-1"
+    },
+    "Aznou": {
       "probable": true,
       "prob": null,
       "titular": false,
@@ -2627,7 +2634,7 @@
       "equipo": "Getafe",
       "formacion": "4-4-2"
     },
-    "Gudelj": {
+    "Uche": {
       "probable": true,
       "prob": null,
       "titular": false,
@@ -2641,7 +2648,7 @@
       "equipo": "Getafe",
       "formacion": "4-4-2"
     },
-    "Uche": {
+    "Gudelj": {
       "probable": true,
       "prob": null,
       "titular": false,
@@ -2788,6 +2795,13 @@
       "equipo": "Levante",
       "formacion": "4-3-3 (ofensivo)"
     },
+    "Oriol Rey": {
+      "probable": true,
+      "prob": null,
+      "titular": true,
+      "equipo": "Levante",
+      "formacion": "4-3-3 (ofensivo)"
+    },
     "Requena": {
       "probable": true,
       "prob": null,
@@ -2797,8 +2811,8 @@
     },
     "Etta Eyong": {
       "probable": true,
-      "prob": null,
-      "titular": true,
+      "prob": 50,
+      "titular": false,
       "equipo": "Levante",
       "formacion": "4-3-3 (ofensivo)"
     },
@@ -2824,13 +2838,6 @@
       "formacion": "4-3-3 (ofensivo)"
     },
     "Marc Santos": {
-      "probable": true,
-      "prob": 40,
-      "titular": false,
-      "equipo": "Levante",
-      "formacion": "4-3-3 (ofensivo)"
-    },
-    "Oriol Rey": {
       "probable": true,
       "prob": 40,
       "titular": false,
@@ -2875,6 +2882,13 @@
     "Musuayi": {
       "probable": true,
       "prob": 30,
+      "titular": false,
+      "equipo": "Levante",
+      "formacion": "4-3-3 (ofensivo)"
+    },
+    "Campos Cuñat Campos": {
+      "probable": true,
+      "prob": 10,
       "titular": false,
       "equipo": "Levante",
       "formacion": "4-3-3 (ofensivo)"
