@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-24T07:58:19.353798+00:00",
+  "actualizado": "2026-11-25T06:33:36.129172+00:00",
   "jornada": 13,
   "jugadores": {
     "Unai Simón": {
@@ -346,6 +346,13 @@
       "formacion": "3-5-2"
     },
     "Edu Expósito": {
+      "probable": true,
+      "prob": null,
+      "titular": false,
+      "equipo": "Espanyol",
+      "formacion": "3-5-2"
+    },
+    "Kike García": {
       "probable": true,
       "prob": null,
       "titular": false,
@@ -1101,13 +1108,6 @@
       "equipo": "Sevilla",
       "formacion": "4-2-3-1"
     },
-    "Marcão": {
-      "probable": true,
-      "prob": null,
-      "titular": false,
-      "equipo": "Sevilla",
-      "formacion": "4-2-3-1"
-    },
     "Sierra": {
       "probable": true,
       "prob": null,
@@ -1116,6 +1116,13 @@
       "formacion": "4-2-3-1"
     },
     "Manu Bueno": {
+      "probable": true,
+      "prob": null,
+      "titular": false,
+      "equipo": "Sevilla",
+      "formacion": "4-2-3-1"
+    },
+    "Marcão": {
       "probable": true,
       "prob": null,
       "titular": false,
@@ -2347,6 +2354,13 @@
       "equipo": "Osasuna",
       "formacion": "4-3-3 (ofensivo)"
     },
+    "Yeboah": {
+      "probable": true,
+      "prob": null,
+      "titular": false,
+      "equipo": "Osasuna",
+      "formacion": "4-3-3 (ofensivo)"
+    },
     "Aitor": {
       "probable": true,
       "prob": null,
@@ -2355,13 +2369,6 @@
       "formacion": "4-3-3 (ofensivo)"
     },
     "Echegoyen": {
-      "probable": true,
-      "prob": null,
-      "titular": false,
-      "equipo": "Osasuna",
-      "formacion": "4-3-3 (ofensivo)"
-    },
-    "Yeboah": {
       "probable": true,
       "prob": null,
       "titular": false,
@@ -3034,6 +3041,20 @@
       "formacion": "4-3-3 (ofensivo)"
     },
     "Adam Boayar": {
+      "probable": true,
+      "prob": null,
+      "titular": false,
+      "equipo": "Elche",
+      "formacion": "4-3-3 (ofensivo)"
+    },
+    "Aguado": {
+      "probable": true,
+      "prob": null,
+      "titular": false,
+      "equipo": "Elche",
+      "formacion": "4-3-3 (ofensivo)"
+    },
+    "Santiago": {
       "probable": true,
       "prob": null,
       "titular": false,
