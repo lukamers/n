@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-25T06:34:04.186281+00:00",
+  "actualizado": "2026-11-26T06:25:59.980935+00:00",
   "calendario": {
     "Real Madrid": [
       {
@@ -73,12 +73,6 @@
         "hora": "Hora"
       },
       {
-        "rival": "Viking",
-        "local": true,
-        "fecha": "25/11",
-        "hora": "14:00"
-      },
-      {
         "rival": "Elche CF",
         "local": false,
         "fecha": "28/11",
@@ -94,6 +88,12 @@
         "rival": "Betis",
         "local": true,
         "fecha": "06/12",
+        "hora": "14:00"
+      },
+      {
+        "rival": "PSV",
+        "local": false,
+        "fecha": "09/12",
         "hora": "14:00"
       }
     ],
@@ -137,12 +137,6 @@
         "hora": "Hora"
       },
       {
-        "rival": "Sabah",
-        "local": false,
-        "fecha": "25/11",
-        "hora": "11:45"
-      },
-      {
         "rival": "Deportivo",
         "local": false,
         "fecha": "29/11",
@@ -159,6 +153,12 @@
         "local": true,
         "fecha": "05/12",
         "hora": "14:00"
+      },
+      {
+        "rival": "Man City",
+        "local": true,
+        "fecha": "08/12",
+        "hora": "14:00"
       }
     ],
     "Villarreal": [
@@ -167,12 +167,6 @@
         "local": false,
         "fecha": "Día",
         "hora": "Hora"
-      },
-      {
-        "rival": "Slavia Praga",
-        "local": false,
-        "fecha": "25/11",
-        "hora": "11:45"
       },
       {
         "rival": "Celta",
@@ -191,6 +185,12 @@
         "local": true,
         "fecha": "05/12",
         "hora": "11:30"
+      },
+      {
+        "rival": "Sabah",
+        "local": true,
+        "fecha": "08/12",
+        "hora": "11:45"
       }
     ],
     "Espanyol": [
