@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-28T05:55:27.293313+00:00",
+  "actualizado": "2026-11-29T05:04:12.234440+00:00",
   "jornada": 14,
   "jugadores": {
     "Ryan": {
@@ -128,14 +128,14 @@
       "equipo": "Levante",
       "formacion": "4-3-3 (ofensivo)"
     },
-    "Ratkov": {
+    "Toljan": {
       "probable": true,
       "prob": null,
       "titular": false,
       "equipo": "Levante",
       "formacion": "4-3-3 (ofensivo)"
     },
-    "Toljan": {
+    "Ratkov": {
       "probable": true,
       "prob": null,
       "titular": false,
@@ -352,6 +352,13 @@
       "equipo": "Real Betis",
       "formacion": "4-2-3-1"
     },
+    "Parrott": {
+      "probable": true,
+      "prob": null,
+      "titular": true,
+      "equipo": "Real Betis",
+      "formacion": "4-2-3-1"
+    },
     "Ruibal": {
       "probable": true,
       "prob": 50,
@@ -360,13 +367,6 @@
       "formacion": "4-2-3-1"
     },
     "Riquelme": {
-      "probable": true,
-      "prob": 50,
-      "titular": false,
-      "equipo": "Real Betis",
-      "formacion": "4-2-3-1"
-    },
-    "Parrott": {
       "probable": true,
       "prob": 50,
       "titular": false,
@@ -926,13 +926,6 @@
       "equipo": "Athletic Club",
       "formacion": "4-2-3-1"
     },
-    "Sannadi": {
-      "probable": true,
-      "prob": null,
-      "titular": false,
-      "equipo": "Athletic Club",
-      "formacion": "4-2-3-1"
-    },
     "Imga": {
       "probable": true,
       "prob": null,
@@ -941,6 +934,13 @@
       "formacion": "4-2-3-1"
     },
     "Gabriel Jesús": {
+      "probable": true,
+      "prob": null,
+      "titular": false,
+      "equipo": "Athletic Club",
+      "formacion": "4-2-3-1"
+    },
+    "Sannadi": {
       "probable": true,
       "prob": null,
       "titular": false,
@@ -1850,13 +1850,6 @@
       "equipo": "Osasuna",
       "formacion": "4-2-3-1"
     },
-    "Aitor": {
-      "probable": true,
-      "prob": null,
-      "titular": false,
-      "equipo": "Osasuna",
-      "formacion": "4-2-3-1"
-    },
     "Echegoyen": {
       "probable": true,
       "prob": null,
@@ -2116,13 +2109,6 @@
       "equipo": "Barcelona",
       "formacion": "4-3-3 (ofensivo)"
     },
-    "Balde": {
-      "probable": true,
-      "prob": 20,
-      "titular": false,
-      "equipo": "Barcelona",
-      "formacion": "4-3-3 (ofensivo)"
-    },
     "Livakovic": {
       "probable": true,
       "prob": 10,
@@ -2144,7 +2130,7 @@
       "equipo": "Barcelona",
       "formacion": "4-3-3 (ofensivo)"
     },
-    "A. Christensen": {
+    "Balde": {
       "probable": true,
       "prob": null,
       "titular": false,
@@ -2159,6 +2145,13 @@
       "formacion": "4-3-3 (ofensivo)"
     },
     "Espart": {
+      "probable": true,
+      "prob": null,
+      "titular": false,
+      "equipo": "Barcelona",
+      "formacion": "4-3-3 (ofensivo)"
+    },
+    "A. Christensen": {
       "probable": true,
       "prob": null,
       "titular": false,
@@ -2257,13 +2250,6 @@
       "formacion": "3-4-3"
     },
     "Driouech": {
-      "probable": true,
-      "prob": 40,
-      "titular": false,
-      "equipo": "Celta Vigo",
-      "formacion": "3-4-3"
-    },
-    "Hugo González": {
       "probable": true,
       "prob": 40,
       "titular": false,
