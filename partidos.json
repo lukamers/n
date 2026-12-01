@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-30T05:44:11.397411+00:00",
+  "actualizado": "2026-12-01T13:42:53.252306+00:00",
   "calendario": {
     "Real Madrid": [
       {
@@ -201,12 +201,6 @@
         "hora": "Hora"
       },
       {
-        "rival": "Getafe",
-        "local": true,
-        "fecha": "30/11",
-        "hora": "14:00"
-      },
-      {
         "rival": "Alavés",
         "local": false,
         "fecha": "04/12",
@@ -221,7 +215,13 @@
       {
         "rival": "Valencia",
         "local": false,
-        "fecha": "20/12",
+        "fecha": "19/12",
+        "hora": "09:15"
+      },
+      {
+        "rival": "Barcelona",
+        "local": true,
+        "fecha": "03/01",
         "hora": "11:00"
       }
     ],
@@ -231,12 +231,6 @@
         "local": false,
         "fecha": "Día",
         "hora": "Hora"
-      },
-      {
-        "rival": "Espanyol",
-        "local": false,
-        "fecha": "30/11",
-        "hora": "14:00"
       },
       {
         "rival": "Real Ávila",
@@ -255,6 +249,12 @@
         "local": true,
         "fecha": "10/12",
         "hora": "11:45"
+      },
+      {
+        "rival": "Real Sociedad",
+        "local": false,
+        "fecha": "13/12",
+        "hora": "11:30"
       }
     ],
     "Levante": [
@@ -318,7 +318,7 @@
         "rival": "Rayo",
         "local": false,
         "fecha": "20/12",
-        "hora": "11:00"
+        "hora": "07:00"
       }
     ],
     "Osasuna": [
@@ -349,8 +349,8 @@
       {
         "rival": "Villarreal",
         "local": true,
-        "fecha": "20/12",
-        "hora": "11:00"
+        "fecha": "19/12",
+        "hora": "11:30"
       }
     ],
     "Racing": [
@@ -381,8 +381,8 @@
       {
         "rival": "Sevilla",
         "local": false,
-        "fecha": "20/12",
-        "hora": "11:00"
+        "fecha": "19/12",
+        "hora": "07:00"
       }
     ],
     "Rayo": [
@@ -445,8 +445,8 @@
       {
         "rival": "Racing de Santander",
         "local": true,
-        "fecha": "20/12",
-        "hora": "11:00"
+        "fecha": "19/12",
+        "hora": "07:00"
       }
     ],
     "Valencia": [
@@ -477,8 +477,8 @@
       {
         "rival": "Espanyol",
         "local": true,
-        "fecha": "20/12",
-        "hora": "11:00"
+        "fecha": "19/12",
+        "hora": "09:15"
       }
     ],
     "Alavés": [
@@ -510,7 +510,7 @@
         "rival": "Elche CF",
         "local": true,
         "fecha": "20/12",
-        "hora": "11:00"
+        "hora": "11:30"
       }
     ],
     "Betis": [
@@ -606,7 +606,7 @@
         "rival": "Real Madrid",
         "local": true,
         "fecha": "20/12",
-        "hora": "11:00"
+        "hora": "14:00"
       }
     ],
     "Elche": [
@@ -638,7 +638,7 @@
         "rival": "Alavés",
         "local": false,
         "fecha": "20/12",
-        "hora": "11:00"
+        "hora": "11:30"
       }
     ]
   }

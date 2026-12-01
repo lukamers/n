@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-30T05:43:40.536967+00:00",
+  "actualizado": "2026-12-01T13:42:25.241238+00:00",
   "jornada": 14,
   "jugadores": {
     "Ryan": {
@@ -1836,13 +1836,6 @@
       "equipo": "Osasuna",
       "formacion": "4-2-3-1"
     },
-    "Bretones": {
-      "probable": true,
-      "prob": null,
-      "titular": false,
-      "equipo": "Osasuna",
-      "formacion": "4-2-3-1"
-    },
     "Catena": {
       "probable": true,
       "prob": null,
@@ -1850,7 +1843,7 @@
       "equipo": "Osasuna",
       "formacion": "4-2-3-1"
     },
-    "Echegoyen": {
+    "Bretones": {
       "probable": true,
       "prob": null,
       "titular": false,
@@ -1858,6 +1851,13 @@
       "formacion": "4-2-3-1"
     },
     "Yeboah": {
+      "probable": true,
+      "prob": null,
+      "titular": false,
+      "equipo": "Osasuna",
+      "formacion": "4-2-3-1"
+    },
+    "Echegoyen": {
       "probable": true,
       "prob": null,
       "titular": false,
@@ -2144,6 +2144,13 @@
       "equipo": "Barcelona",
       "formacion": "4-3-3 (ofensivo)"
     },
+    "Balde": {
+      "probable": true,
+      "prob": null,
+      "titular": false,
+      "equipo": "Barcelona",
+      "formacion": "4-3-3 (ofensivo)"
+    },
     "Bardghji": {
       "probable": true,
       "prob": null,
@@ -2152,13 +2159,6 @@
       "formacion": "4-3-3 (ofensivo)"
     },
     "Espart": {
-      "probable": true,
-      "prob": null,
-      "titular": false,
-      "equipo": "Barcelona",
-      "formacion": "4-3-3 (ofensivo)"
-    },
-    "Balde": {
       "probable": true,
       "prob": null,
       "titular": false,
@@ -2270,13 +2270,6 @@
       "equipo": "Celta Vigo",
       "formacion": "3-4-3"
     },
-    "Hugo González": {
-      "probable": true,
-      "prob": 40,
-      "titular": false,
-      "equipo": "Celta Vigo",
-      "formacion": "3-4-3"
-    },
     "Aspas": {
       "probable": true,
       "prob": 40,
@@ -2312,6 +2305,13 @@
       "equipo": "Celta Vigo",
       "formacion": "3-4-3"
     },
+    "Lago": {
+      "probable": true,
+      "prob": null,
+      "titular": false,
+      "equipo": "Celta Vigo",
+      "formacion": "3-4-3"
+    },
     "Iglesias": {
       "probable": true,
       "prob": null,
@@ -2327,13 +2327,6 @@
       "formacion": "3-4-3"
     },
     "Quique Sánchez": {
-      "probable": true,
-      "prob": null,
-      "titular": false,
-      "equipo": "Celta Vigo",
-      "formacion": "3-4-3"
-    },
-    "Lago": {
       "probable": true,
       "prob": null,
       "titular": false,
@@ -2474,13 +2467,6 @@
       "formacion": "4-2-3-1"
     },
     "Foyth": {
-      "probable": true,
-      "prob": null,
-      "titular": false,
-      "equipo": "Villarreal",
-      "formacion": "4-2-3-1"
-    },
-    "Pau Navarro": {
       "probable": true,
       "prob": null,
       "titular": false,
