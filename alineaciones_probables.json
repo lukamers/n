@@ -1,1265 +1,194 @@
 {
-  "actualizado": "2026-12-01T13:42:25.241238+00:00",
-  "jornada": 14,
+  "actualizado": "2026-12-02T19:41:21.726647+00:00",
+  "jornada": 23,
   "jugadores": {
-    "Ryan": {
+    "Remiro": {
       "probable": true,
       "prob": null,
       "titular": true,
-      "equipo": "Levante",
-      "formacion": "4-3-3 (ofensivo)"
+      "equipo": "Real Sociedad",
+      "formacion": "4-2-3-1"
     },
-    "Marc Santos": {
+    "Sergio Gómez": {
       "probable": true,
       "prob": null,
       "titular": true,
-      "equipo": "Levante",
-      "formacion": "4-3-3 (ofensivo)"
+      "equipo": "Real Sociedad",
+      "formacion": "4-2-3-1"
     },
-    "Mandi": {
+    "Jon Martín": {
       "probable": true,
       "prob": null,
       "titular": true,
-      "equipo": "Levante",
-      "formacion": "4-3-3 (ofensivo)"
+      "equipo": "Real Sociedad",
+      "formacion": "4-2-3-1"
     },
-    "Nacho Pérez": {
+    "M. Sarr": {
       "probable": true,
       "prob": null,
       "titular": true,
-      "equipo": "Levante",
-      "formacion": "4-3-3 (ofensivo)"
+      "equipo": "Real Sociedad",
+      "formacion": "4-2-3-1"
     },
-    "Oriol Rey": {
+    "Fort": {
       "probable": true,
       "prob": null,
       "titular": true,
-      "equipo": "Levante",
-      "formacion": "4-3-3 (ofensivo)"
+      "equipo": "Real Sociedad",
+      "formacion": "4-2-3-1"
     },
-    "Olasagasti": {
+    "Turrientes": {
       "probable": true,
       "prob": null,
       "titular": true,
-      "equipo": "Levante",
-      "formacion": "4-3-3 (ofensivo)"
+      "equipo": "Real Sociedad",
+      "formacion": "4-2-3-1"
     },
-    "Requena": {
+    "Gorrotxategi": {
       "probable": true,
       "prob": null,
       "titular": true,
-      "equipo": "Levante",
-      "formacion": "4-3-3 (ofensivo)"
+      "equipo": "Real Sociedad",
+      "formacion": "4-2-3-1"
     },
-    "Thiago": {
+    "Guedes": {
       "probable": true,
       "prob": null,
       "titular": true,
-      "equipo": "Levante",
-      "formacion": "4-3-3 (ofensivo)"
+      "equipo": "Real Sociedad",
+      "formacion": "4-2-3-1"
     },
-    "Iván Romero": {
+    "Carlos Soler": {
       "probable": true,
       "prob": null,
       "titular": true,
-      "equipo": "Levante",
-      "formacion": "4-3-3 (ofensivo)"
+      "equipo": "Real Sociedad",
+      "formacion": "4-2-3-1"
     },
-    "Etta Eyong": {
-      "probable": true,
-      "prob": 50,
-      "titular": false,
-      "equipo": "Levante",
-      "formacion": "4-3-3 (ofensivo)"
-    },
-    "Sotelo": {
-      "probable": true,
-      "prob": 50,
-      "titular": false,
-      "equipo": "Levante",
-      "formacion": "4-3-3 (ofensivo)"
-    },
-    "Ndukwe": {
-      "probable": true,
-      "prob": 50,
-      "titular": false,
-      "equipo": "Levante",
-      "formacion": "4-3-3 (ofensivo)"
-    },
-    "Víctor García": {
-      "probable": true,
-      "prob": 40,
-      "titular": false,
-      "equipo": "Levante",
-      "formacion": "4-3-3 (ofensivo)"
-    },
-    "Tape": {
-      "probable": true,
-      "prob": 30,
-      "titular": false,
-      "equipo": "Levante",
-      "formacion": "4-3-3 (ofensivo)"
-    },
-    "Jorge Cabello": {
-      "probable": true,
-      "prob": 30,
-      "titular": false,
-      "equipo": "Levante",
-      "formacion": "4-3-3 (ofensivo)"
-    },
-    "Cortés": {
-      "probable": true,
-      "prob": 30,
-      "titular": false,
-      "equipo": "Levante",
-      "formacion": "4-3-3 (ofensivo)"
-    },
-    "Musuayi": {
-      "probable": true,
-      "prob": 30,
-      "titular": false,
-      "equipo": "Levante",
-      "formacion": "4-3-3 (ofensivo)"
-    },
-    "Campos Cuñat Campos": {
-      "probable": true,
-      "prob": 10,
-      "titular": false,
-      "equipo": "Levante",
-      "formacion": "4-3-3 (ofensivo)"
-    },
-    "Toljan": {
-      "probable": true,
-      "prob": null,
-      "titular": false,
-      "equipo": "Levante",
-      "formacion": "4-3-3 (ofensivo)"
-    },
-    "Ratkov": {
-      "probable": true,
-      "prob": null,
-      "titular": false,
-      "equipo": "Levante",
-      "formacion": "4-3-3 (ofensivo)"
-    },
-    "Agirrezabala": {
+    "L. Sucic": {
       "probable": true,
       "prob": null,
       "titular": true,
-      "equipo": "Racing Santander",
+      "equipo": "Real Sociedad",
       "formacion": "4-2-3-1"
     },
-    "Salinas": {
+    "Oyarzabal": {
       "probable": true,
       "prob": null,
       "titular": true,
-      "equipo": "Racing Santander",
+      "equipo": "Real Sociedad",
       "formacion": "4-2-3-1"
     },
-    "Belocian": {
-      "probable": true,
-      "prob": null,
-      "titular": true,
-      "equipo": "Racing Santander",
-      "formacion": "4-2-3-1"
-    },
-    "Pedro Felipe": {
-      "probable": true,
-      "prob": null,
-      "titular": true,
-      "equipo": "Racing Santander",
-      "formacion": "4-2-3-1"
-    },
-    "Pablo Ramón": {
-      "probable": true,
-      "prob": null,
-      "titular": true,
-      "equipo": "Racing Santander",
-      "formacion": "4-2-3-1"
-    },
-    "Iván Martín": {
-      "probable": true,
-      "prob": null,
-      "titular": true,
-      "equipo": "Racing Santander",
-      "formacion": "4-2-3-1"
-    },
-    "Prati": {
-      "probable": true,
-      "prob": null,
-      "titular": true,
-      "equipo": "Racing Santander",
-      "formacion": "4-2-3-1"
-    },
-    "Iñigo Vicente": {
-      "probable": true,
-      "prob": null,
-      "titular": true,
-      "equipo": "Racing Santander",
-      "formacion": "4-2-3-1"
-    },
-    "Canales": {
-      "probable": true,
-      "prob": null,
-      "titular": true,
-      "equipo": "Racing Santander",
-      "formacion": "4-2-3-1"
-    },
-    "Luque": {
-      "probable": true,
-      "prob": null,
-      "titular": true,
-      "equipo": "Racing Santander",
-      "formacion": "4-2-3-1"
-    },
-    "Zabiri": {
-      "probable": true,
-      "prob": null,
-      "titular": true,
-      "equipo": "Racing Santander",
-      "formacion": "4-2-3-1"
-    },
-    "Aarón": {
-      "probable": true,
-      "prob": 40,
-      "titular": false,
-      "equipo": "Racing Santander",
-      "formacion": "4-2-3-1"
-    },
-    "Pablo García": {
-      "probable": true,
-      "prob": 40,
-      "titular": false,
-      "equipo": "Racing Santander",
-      "formacion": "4-2-3-1"
-    },
-    "Almeida": {
-      "probable": true,
-      "prob": 30,
-      "titular": false,
-      "equipo": "Racing Santander",
-      "formacion": "4-2-3-1"
-    },
-    "Guliashvili": {
-      "probable": true,
-      "prob": 30,
-      "titular": false,
-      "equipo": "Racing Santander",
-      "formacion": "4-2-3-1"
-    },
-    "Hernando": {
-      "probable": true,
-      "prob": 30,
-      "titular": false,
-      "equipo": "Racing Santander",
-      "formacion": "4-2-3-1"
-    },
-    "Sainz-Maza": {
-      "probable": true,
-      "prob": 30,
-      "titular": false,
-      "equipo": "Racing Santander",
-      "formacion": "4-2-3-1"
-    },
-    "Villalibre": {
-      "probable": true,
-      "prob": 30,
-      "titular": false,
-      "equipo": "Racing Santander",
-      "formacion": "4-2-3-1"
-    },
-    "Arana": {
-      "probable": true,
-      "prob": 20,
-      "titular": false,
-      "equipo": "Racing Santander",
-      "formacion": "4-2-3-1"
-    },
-    "Eriksson": {
-      "probable": true,
-      "prob": 10,
-      "titular": false,
-      "equipo": "Racing Santander",
-      "formacion": "4-2-3-1"
-    },
-    "Mantilla": {
-      "probable": true,
-      "prob": null,
-      "titular": false,
-      "equipo": "Racing Santander",
-      "formacion": "4-2-3-1"
-    },
-    "Andrés Martín": {
-      "probable": true,
-      "prob": null,
-      "titular": false,
-      "equipo": "Racing Santander",
-      "formacion": "4-2-3-1"
-    },
-    "Valles": {
-      "probable": true,
-      "prob": null,
-      "titular": true,
-      "equipo": "Real Betis",
-      "formacion": "4-2-3-1"
-    },
-    "Bellerín": {
-      "probable": true,
-      "prob": null,
-      "titular": true,
-      "equipo": "Real Betis",
-      "formacion": "4-2-3-1"
-    },
-    "Bartra": {
-      "probable": true,
-      "prob": null,
-      "titular": true,
-      "equipo": "Real Betis",
-      "formacion": "4-2-3-1"
-    },
-    "Natan": {
-      "probable": true,
-      "prob": null,
-      "titular": true,
-      "equipo": "Real Betis",
-      "formacion": "4-2-3-1"
-    },
-    "Alarcón Isco": {
-      "probable": true,
-      "prob": null,
-      "titular": true,
-      "equipo": "Real Betis",
-      "formacion": "4-2-3-1"
-    },
-    "Marc Roca": {
-      "probable": true,
-      "prob": null,
-      "titular": true,
-      "equipo": "Real Betis",
-      "formacion": "4-2-3-1"
-    },
-    "Fornals": {
-      "probable": true,
-      "prob": null,
-      "titular": true,
-      "equipo": "Real Betis",
-      "formacion": "4-2-3-1"
-    },
-    "Antony": {
-      "probable": true,
-      "prob": null,
-      "titular": true,
-      "equipo": "Real Betis",
-      "formacion": "4-2-3-1"
-    },
-    "Parrott": {
-      "probable": true,
-      "prob": null,
-      "titular": true,
-      "equipo": "Real Betis",
-      "formacion": "4-2-3-1"
-    },
-    "Ruibal": {
+    "Ochieng": {
       "probable": true,
       "prob": 50,
       "titular": false,
-      "equipo": "Real Betis",
+      "equipo": "Real Sociedad",
       "formacion": "4-2-3-1"
     },
-    "Riquelme": {
+    "Kubo": {
       "probable": true,
       "prob": 50,
       "titular": false,
-      "equipo": "Real Betis",
+      "equipo": "Real Sociedad",
       "formacion": "4-2-3-1"
     },
-    "Ortiz": {
-      "probable": true,
-      "prob": 40,
-      "titular": false,
-      "equipo": "Real Betis",
-      "formacion": "4-2-3-1"
-    },
-    "M. Llorente": {
-      "probable": true,
-      "prob": 40,
-      "titular": false,
-      "equipo": "Real Betis",
-      "formacion": "4-2-3-1"
-    },
-    "Bernal": {
-      "probable": true,
-      "prob": 40,
-      "titular": false,
-      "equipo": "Real Betis",
-      "formacion": "4-2-3-1"
-    },
-    "Deossa": {
-      "probable": true,
-      "prob": 40,
-      "titular": false,
-      "equipo": "Real Betis",
-      "formacion": "4-2-3-1"
-    },
-    "Valentín Gómez": {
-      "probable": true,
-      "prob": 40,
-      "titular": false,
-      "equipo": "Real Betis",
-      "formacion": "4-2-3-1"
-    },
-    "Fidalgo": {
-      "probable": true,
-      "prob": 30,
-      "titular": false,
-      "equipo": "Real Betis",
-      "formacion": "4-2-3-1"
-    },
-    "Ceballos": {
-      "probable": true,
-      "prob": 30,
-      "titular": false,
-      "equipo": "Real Betis",
-      "formacion": "4-2-3-1"
-    },
-    "Junior": {
-      "probable": true,
-      "prob": 30,
-      "titular": false,
-      "equipo": "Real Betis",
-      "formacion": "4-2-3-1"
-    },
-    "Lo Celso": {
-      "probable": true,
-      "prob": 30,
-      "titular": false,
-      "equipo": "Real Betis",
-      "formacion": "4-2-3-1"
-    },
-    "Conde": {
-      "probable": true,
-      "prob": 10,
-      "titular": false,
-      "equipo": "Real Betis",
-      "formacion": "4-2-3-1"
-    },
-    "Losada": {
-      "probable": true,
-      "prob": null,
-      "titular": false,
-      "equipo": "Real Betis",
-      "formacion": "4-2-3-1"
-    },
-    "Beñat San José": {
-      "probable": true,
-      "prob": null,
-      "titular": false,
-      "equipo": "Real Betis",
-      "formacion": "4-2-3-1"
-    },
-    "Audero": {
-      "probable": true,
-      "prob": null,
-      "titular": true,
-      "equipo": "Rayo Vallecano",
-      "formacion": "4-3-3 (ofensivo)"
-    },
-    "Ratiu": {
-      "probable": true,
-      "prob": null,
-      "titular": true,
-      "equipo": "Rayo Vallecano",
-      "formacion": "4-3-3 (ofensivo)"
-    },
-    "Lejeune": {
-      "probable": true,
-      "prob": null,
-      "titular": true,
-      "equipo": "Rayo Vallecano",
-      "formacion": "4-3-3 (ofensivo)"
-    },
-    "Mujaid": {
-      "probable": true,
-      "prob": null,
-      "titular": true,
-      "equipo": "Rayo Vallecano",
-      "formacion": "4-3-3 (ofensivo)"
-    },
-    "Pedrosa": {
-      "probable": true,
-      "prob": null,
-      "titular": true,
-      "equipo": "Rayo Vallecano",
-      "formacion": "4-3-3 (ofensivo)"
-    },
-    "Pathé Ciss": {
-      "probable": true,
-      "prob": null,
-      "titular": true,
-      "equipo": "Rayo Vallecano",
-      "formacion": "4-3-3 (ofensivo)"
-    },
-    "De Frutos": {
-      "probable": true,
-      "prob": null,
-      "titular": true,
-      "equipo": "Rayo Vallecano",
-      "formacion": "4-3-3 (ofensivo)"
-    },
-    "Camello": {
-      "probable": true,
-      "prob": null,
-      "titular": true,
-      "equipo": "Rayo Vallecano",
-      "formacion": "4-3-3 (ofensivo)"
-    },
-    "Isi": {
+    "Marrero": {
       "probable": true,
       "prob": 50,
       "titular": false,
-      "equipo": "Rayo Vallecano",
-      "formacion": "4-3-3 (ofensivo)"
+      "equipo": "Real Sociedad",
+      "formacion": "4-2-3-1"
     },
-    "Tsitaishvili": {
+    "Aihen": {
       "probable": true,
       "prob": 40,
       "titular": false,
-      "equipo": "Rayo Vallecano",
-      "formacion": "4-3-3 (ofensivo)"
+      "equipo": "Real Sociedad",
+      "formacion": "4-2-3-1"
     },
-    "Nteka": {
+    "Zakharyan": {
       "probable": true,
       "prob": 40,
       "titular": false,
-      "equipo": "Rayo Vallecano",
-      "formacion": "4-3-3 (ofensivo)"
-    },
-    "Alemão": {
-      "probable": true,
-      "prob": 30,
-      "titular": false,
-      "equipo": "Rayo Vallecano",
-      "formacion": "4-3-3 (ofensivo)"
-    },
-    "Balliu": {
-      "probable": true,
-      "prob": 30,
-      "titular": false,
-      "equipo": "Rayo Vallecano",
-      "formacion": "4-3-3 (ofensivo)"
-    },
-    "Bouare": {
-      "probable": true,
-      "prob": 30,
-      "titular": false,
-      "equipo": "Rayo Vallecano",
-      "formacion": "4-3-3 (ofensivo)"
-    },
-    "Fran Pérez": {
-      "probable": true,
-      "prob": 30,
-      "titular": false,
-      "equipo": "Rayo Vallecano",
-      "formacion": "4-3-3 (ofensivo)"
-    },
-    "Kumbulla": {
-      "probable": true,
-      "prob": 30,
-      "titular": false,
-      "equipo": "Rayo Vallecano",
-      "formacion": "4-3-3 (ofensivo)"
-    },
-    "Pelayo": {
-      "probable": true,
-      "prob": 30,
-      "titular": false,
-      "equipo": "Rayo Vallecano",
-      "formacion": "4-3-3 (ofensivo)"
-    },
-    "Rayane": {
-      "probable": true,
-      "prob": 30,
-      "titular": false,
-      "equipo": "Rayo Vallecano",
-      "formacion": "4-3-3 (ofensivo)"
-    },
-    "Vertrouwd": {
-      "probable": true,
-      "prob": 20,
-      "titular": false,
-      "equipo": "Rayo Vallecano",
-      "formacion": "4-3-3 (ofensivo)"
-    },
-    "Cárdenas": {
-      "probable": true,
-      "prob": 10,
-      "titular": false,
-      "equipo": "Rayo Vallecano",
-      "formacion": "4-3-3 (ofensivo)"
-    },
-    "Batalla": {
-      "probable": true,
-      "prob": null,
-      "titular": false,
-      "equipo": "Rayo Vallecano",
-      "formacion": "4-3-3 (ofensivo)"
-    },
-    "M. Alonso": {
-      "probable": true,
-      "prob": null,
-      "titular": false,
-      "equipo": "Rayo Vallecano",
-      "formacion": "4-3-3 (ofensivo)"
-    },
-    "Valentín": {
-      "probable": true,
-      "prob": null,
-      "titular": false,
-      "equipo": "Rayo Vallecano",
-      "formacion": "4-3-3 (ofensivo)"
-    },
-    "Lozano": {
-      "probable": true,
-      "prob": null,
-      "titular": false,
-      "equipo": "Rayo Vallecano",
-      "formacion": "4-3-3 (ofensivo)"
-    },
-    "Herrero": {
-      "probable": true,
-      "prob": null,
-      "titular": true,
-      "equipo": "Malaga",
+      "equipo": "Real Sociedad",
       "formacion": "4-2-3-1"
     },
-    "Recio": {
-      "probable": true,
-      "prob": null,
-      "titular": true,
-      "equipo": "Malaga",
-      "formacion": "4-2-3-1"
-    },
-    "Aznou": {
-      "probable": true,
-      "prob": null,
-      "titular": true,
-      "equipo": "Malaga",
-      "formacion": "4-2-3-1"
-    },
-    "Murillo": {
-      "probable": true,
-      "prob": null,
-      "titular": true,
-      "equipo": "Malaga",
-      "formacion": "4-2-3-1"
-    },
-    "Puga": {
-      "probable": true,
-      "prob": null,
-      "titular": true,
-      "equipo": "Malaga",
-      "formacion": "4-2-3-1"
-    },
-    "Lorenzo": {
-      "probable": true,
-      "prob": null,
-      "titular": true,
-      "equipo": "Malaga",
-      "formacion": "4-2-3-1"
-    },
-    "Dotor": {
-      "probable": true,
-      "prob": null,
-      "titular": true,
-      "equipo": "Malaga",
-      "formacion": "4-2-3-1"
-    },
-    "Joaquín": {
-      "probable": true,
-      "prob": 50,
-      "titular": false,
-      "equipo": "Malaga",
-      "formacion": "4-2-3-1"
-    },
-    "Rafa Rodríguez": {
-      "probable": true,
-      "prob": 50,
-      "titular": false,
-      "equipo": "Malaga",
-      "formacion": "4-2-3-1"
-    },
-    "Pastor": {
+    "Zubeldia": {
       "probable": true,
       "prob": 40,
       "titular": false,
-      "equipo": "Malaga",
+      "equipo": "Real Sociedad",
       "formacion": "4-2-3-1"
     },
-    "te Chupete": {
-      "probable": true,
-      "prob": 40,
-      "titular": false,
-      "equipo": "Malaga",
-      "formacion": "4-2-3-1"
-    },
-    "Galilea": {
-      "probable": true,
-      "prob": 40,
-      "titular": false,
-      "equipo": "Malaga",
-      "formacion": "4-2-3-1"
-    },
-    "Cajuste": {
-      "probable": true,
-      "prob": 40,
-      "titular": false,
-      "equipo": "Malaga",
-      "formacion": "4-2-3-1"
-    },
-    "Juan Cruz": {
-      "probable": true,
-      "prob": 40,
-      "titular": false,
-      "equipo": "Malaga",
-      "formacion": "4-2-3-1"
-    },
-    "Jauregi": {
+    "Pacheco": {
       "probable": true,
       "prob": 30,
       "titular": false,
-      "equipo": "Malaga",
+      "equipo": "Real Sociedad",
       "formacion": "4-2-3-1"
     },
-    "Calero": {
+    "Beitia": {
       "probable": true,
       "prob": 30,
       "titular": false,
-      "equipo": "Malaga",
+      "equipo": "Real Sociedad",
       "formacion": "4-2-3-1"
     },
-    "Haitam": {
+    "Marchal": {
       "probable": true,
       "prob": 30,
       "titular": false,
-      "equipo": "Malaga",
+      "equipo": "Real Sociedad",
       "formacion": "4-2-3-1"
     },
-    "Merino": {
+    "Óskarsson": {
       "probable": true,
       "prob": 30,
       "titular": false,
-      "equipo": "Malaga",
+      "equipo": "Real Sociedad",
       "formacion": "4-2-3-1"
     },
-    "Berrocal": {
+    "Marín": {
       "probable": true,
       "prob": 30,
       "titular": false,
-      "equipo": "Malaga",
+      "equipo": "Real Sociedad",
       "formacion": "4-2-3-1"
     },
-    "Moussa": {
-      "probable": true,
-      "prob": 20,
-      "titular": false,
-      "equipo": "Malaga",
-      "formacion": "4-2-3-1"
-    },
-    "Carlos López": {
-      "probable": true,
-      "prob": 10,
-      "titular": false,
-      "equipo": "Malaga",
-      "formacion": "4-2-3-1"
-    },
-    "Ochoa": {
+    "Aramburu": {
       "probable": true,
       "prob": null,
       "titular": false,
-      "equipo": "Malaga",
+      "equipo": "Real Sociedad",
       "formacion": "4-2-3-1"
     },
-    "Lobete": {
+    "Barrenetxea": {
       "probable": true,
       "prob": null,
       "titular": false,
-      "equipo": "Malaga",
+      "equipo": "Real Sociedad",
       "formacion": "4-2-3-1"
     },
-    "Unai Simón": {
-      "probable": true,
-      "prob": null,
-      "titular": true,
-      "equipo": "Athletic Club",
-      "formacion": "4-2-3-1"
-    },
-    "Paredes": {
-      "probable": true,
-      "prob": null,
-      "titular": true,
-      "equipo": "Athletic Club",
-      "formacion": "4-2-3-1"
-    },
-    "Rincón": {
-      "probable": true,
-      "prob": null,
-      "titular": true,
-      "equipo": "Athletic Club",
-      "formacion": "4-2-3-1"
-    },
-    "Laporte": {
-      "probable": true,
-      "prob": null,
-      "titular": true,
-      "equipo": "Athletic Club",
-      "formacion": "4-2-3-1"
-    },
-    "Yuri": {
-      "probable": true,
-      "prob": null,
-      "titular": true,
-      "equipo": "Athletic Club",
-      "formacion": "4-2-3-1"
-    },
-    "R. de Galarreta": {
-      "probable": true,
-      "prob": null,
-      "titular": true,
-      "equipo": "Athletic Club",
-      "formacion": "4-2-3-1"
-    },
-    "Sancet": {
-      "probable": true,
-      "prob": null,
-      "titular": true,
-      "equipo": "Athletic Club",
-      "formacion": "4-2-3-1"
-    },
-    "Berenguer": {
-      "probable": true,
-      "prob": 50,
-      "titular": false,
-      "equipo": "Athletic Club",
-      "formacion": "4-2-3-1"
-    },
-    "Yeray": {
-      "probable": true,
-      "prob": 50,
-      "titular": false,
-      "equipo": "Athletic Club",
-      "formacion": "4-2-3-1"
-    },
-    "Prados": {
-      "probable": true,
-      "prob": 40,
-      "titular": false,
-      "equipo": "Athletic Club",
-      "formacion": "4-2-3-1"
-    },
-    "Gerenabarrena": {
-      "probable": true,
-      "prob": 40,
-      "titular": false,
-      "equipo": "Athletic Club",
-      "formacion": "4-2-3-1"
-    },
-    "Jauregizar": {
-      "probable": true,
-      "prob": 30,
-      "titular": false,
-      "equipo": "Athletic Club",
-      "formacion": "4-2-3-1"
-    },
-    "Areso": {
-      "probable": true,
-      "prob": 30,
-      "titular": false,
-      "equipo": "Athletic Club",
-      "formacion": "4-2-3-1"
-    },
-    "Louis-Jean Johaneko": {
-      "probable": true,
-      "prob": 30,
-      "titular": false,
-      "equipo": "Athletic Club",
-      "formacion": "4-2-3-1"
-    },
-    "Serrano": {
-      "probable": true,
-      "prob": 30,
-      "titular": false,
-      "equipo": "Athletic Club",
-      "formacion": "4-2-3-1"
-    },
-    "Rego": {
-      "probable": true,
-      "prob": 30,
-      "titular": false,
-      "equipo": "Athletic Club",
-      "formacion": "4-2-3-1"
-    },
-    "Padilla": {
-      "probable": true,
-      "prob": 10,
-      "titular": false,
-      "equipo": "Athletic Club",
-      "formacion": "4-2-3-1"
-    },
-    "Djaló": {
-      "probable": true,
-      "prob": 10,
-      "titular": false,
-      "equipo": "Athletic Club",
-      "formacion": "4-2-3-1"
-    },
-    "Selton": {
-      "probable": true,
-      "prob": 10,
-      "titular": false,
-      "equipo": "Athletic Club",
-      "formacion": "4-2-3-1"
-    },
-    "Guruzeta": {
+    "Odriozola": {
       "probable": true,
       "prob": null,
       "titular": false,
-      "equipo": "Athletic Club",
+      "equipo": "Real Sociedad",
       "formacion": "4-2-3-1"
     },
-    "Imga": {
+    "Carrera": {
       "probable": true,
       "prob": null,
       "titular": false,
-      "equipo": "Athletic Club",
+      "equipo": "Real Sociedad",
       "formacion": "4-2-3-1"
     },
-    "Gabriel Jesús": {
+    "Herrera": {
       "probable": true,
       "prob": null,
       "titular": false,
-      "equipo": "Athletic Club",
-      "formacion": "4-2-3-1"
-    },
-    "Sannadi": {
-      "probable": true,
-      "prob": null,
-      "titular": false,
-      "equipo": "Athletic Club",
-      "formacion": "4-2-3-1"
-    },
-    "Dituro": {
-      "probable": true,
-      "prob": null,
-      "titular": true,
-      "equipo": "Elche",
-      "formacion": "4-3-3 (ofensivo)"
-    },
-    "Sangaré": {
-      "probable": true,
-      "prob": null,
-      "titular": true,
-      "equipo": "Elche",
-      "formacion": "4-3-3 (ofensivo)"
-    },
-    "Revivo": {
-      "probable": true,
-      "prob": null,
-      "titular": true,
-      "equipo": "Elche",
-      "formacion": "4-3-3 (ofensivo)"
-    },
-    "Chust": {
-      "probable": true,
-      "prob": null,
-      "titular": true,
-      "equipo": "Elche",
-      "formacion": "4-3-3 (ofensivo)"
-    },
-    "Diangana": {
-      "probable": true,
-      "prob": null,
-      "titular": true,
-      "equipo": "Elche",
-      "formacion": "4-3-3 (ofensivo)"
-    },
-    "Redondo": {
-      "probable": true,
-      "prob": null,
-      "titular": true,
-      "equipo": "Elche",
-      "formacion": "4-3-3 (ofensivo)"
-    },
-    "Morcillo": {
-      "probable": true,
-      "prob": null,
-      "titular": true,
-      "equipo": "Elche",
-      "formacion": "4-3-3 (ofensivo)"
-    },
-    "Valera": {
-      "probable": true,
-      "prob": null,
-      "titular": true,
-      "equipo": "Elche",
-      "formacion": "4-3-3 (ofensivo)"
-    },
-    "Cepeda": {
-      "probable": true,
-      "prob": null,
-      "titular": true,
-      "equipo": "Elche",
-      "formacion": "4-3-3 (ofensivo)"
-    },
-    "Osorio": {
-      "probable": true,
-      "prob": 50,
-      "titular": false,
-      "equipo": "Elche",
-      "formacion": "4-3-3 (ofensivo)"
-    },
-    "Buonanotte": {
-      "probable": true,
-      "prob": 50,
-      "titular": false,
-      "equipo": "Elche",
-      "formacion": "4-3-3 (ofensivo)"
-    },
-    "Tete Morente": {
-      "probable": true,
-      "prob": 50,
-      "titular": false,
-      "equipo": "Elche",
-      "formacion": "4-3-3 (ofensivo)"
-    },
-    "Bigas": {
-      "probable": true,
-      "prob": 40,
-      "titular": false,
-      "equipo": "Elche",
-      "formacion": "4-3-3 (ofensivo)"
-    },
-    "Martim Neto": {
-      "probable": true,
-      "prob": 40,
-      "titular": false,
-      "equipo": "Elche",
-      "formacion": "4-3-3 (ofensivo)"
-    },
-    "Ali Houary": {
-      "probable": true,
-      "prob": 30,
-      "titular": false,
-      "equipo": "Elche",
-      "formacion": "4-3-3 (ofensivo)"
-    },
-    "Ponce": {
-      "probable": true,
-      "prob": 30,
-      "titular": false,
-      "equipo": "Elche",
-      "formacion": "4-3-3 (ofensivo)"
-    },
-    "Ferrández Josan": {
-      "probable": true,
-      "prob": 30,
-      "titular": false,
-      "equipo": "Elche",
-      "formacion": "4-3-3 (ofensivo)"
-    },
-    "Lomónaco": {
-      "probable": true,
-      "prob": 30,
-      "titular": false,
-      "equipo": "Elche",
-      "formacion": "4-3-3 (ofensivo)"
-    },
-    "Barzic": {
-      "probable": true,
-      "prob": 30,
-      "titular": false,
-      "equipo": "Elche",
-      "formacion": "4-3-3 (ofensivo)"
-    },
-    "Bambo": {
-      "probable": true,
-      "prob": 20,
-      "titular": false,
-      "equipo": "Elche",
-      "formacion": "4-3-3 (ofensivo)"
-    },
-    "Iturbe": {
-      "probable": true,
-      "prob": 10,
-      "titular": false,
-      "equipo": "Elche",
-      "formacion": "4-3-3 (ofensivo)"
-    },
-    "Adam Boayar": {
-      "probable": true,
-      "prob": null,
-      "titular": false,
-      "equipo": "Elche",
-      "formacion": "4-3-3 (ofensivo)"
-    },
-    "Aguado": {
-      "probable": true,
-      "prob": null,
-      "titular": false,
-      "equipo": "Elche",
-      "formacion": "4-3-3 (ofensivo)"
-    },
-    "Lemar": {
-      "probable": true,
-      "prob": null,
-      "titular": false,
-      "equipo": "Elche",
-      "formacion": "4-3-3 (ofensivo)"
-    },
-    "Santiago": {
-      "probable": true,
-      "prob": null,
-      "titular": false,
-      "equipo": "Elche",
-      "formacion": "4-3-3 (ofensivo)"
-    },
-    "Oblak": {
-      "probable": true,
-      "prob": null,
-      "titular": true,
-      "equipo": "Atletico Madrid",
-      "formacion": "4-2-3-1"
-    },
-    "Grimaldo": {
-      "probable": true,
-      "prob": null,
-      "titular": true,
-      "equipo": "Atletico Madrid",
-      "formacion": "4-2-3-1"
-    },
-    "Hancko": {
-      "probable": true,
-      "prob": null,
-      "titular": true,
-      "equipo": "Atletico Madrid",
-      "formacion": "4-2-3-1"
-    },
-    "Pubill": {
-      "probable": true,
-      "prob": null,
-      "titular": true,
-      "equipo": "Atletico Madrid",
-      "formacion": "4-2-3-1"
-    },
-    "Hjulmand": {
-      "probable": true,
-      "prob": null,
-      "titular": true,
-      "equipo": "Atletico Madrid",
-      "formacion": "4-2-3-1"
-    },
-    "Kang-In Lee": {
-      "probable": true,
-      "prob": null,
-      "titular": true,
-      "equipo": "Atletico Madrid",
-      "formacion": "4-2-3-1"
-    },
-    "Barrios": {
-      "probable": true,
-      "prob": null,
-      "titular": true,
-      "equipo": "Atletico Madrid",
-      "formacion": "4-2-3-1"
-    },
-    "Baena": {
-      "probable": true,
-      "prob": null,
-      "titular": true,
-      "equipo": "Atletico Madrid",
-      "formacion": "4-2-3-1"
-    },
-    "Resurrección Koke": {
-      "probable": true,
-      "prob": 50,
-      "titular": false,
-      "equipo": "Atletico Madrid",
-      "formacion": "4-2-3-1"
-    },
-    "Cardoso": {
-      "probable": true,
-      "prob": 40,
-      "titular": false,
-      "equipo": "Atletico Madrid",
-      "formacion": "4-2-3-1"
-    },
-    "Jonathan David": {
-      "probable": true,
-      "prob": 40,
-      "titular": false,
-      "equipo": "Atletico Madrid",
-      "formacion": "4-2-3-1"
-    },
-    "Le Normand": {
-      "probable": true,
-      "prob": 40,
-      "titular": false,
-      "equipo": "Atletico Madrid",
-      "formacion": "4-2-3-1"
-    },
-    "Vargas": {
-      "probable": true,
-      "prob": 30,
-      "titular": false,
-      "equipo": "Atletico Madrid",
-      "formacion": "4-2-3-1"
-    },
-    "Mendoza": {
-      "probable": true,
-      "prob": 30,
-      "titular": false,
-      "equipo": "Atletico Madrid",
-      "formacion": "4-2-3-1"
-    },
-    "Musso": {
-      "probable": true,
-      "prob": 10,
-      "titular": false,
-      "equipo": "Atletico Madrid",
-      "formacion": "4-2-3-1"
-    },
-    "Lookman": {
-      "probable": true,
-      "prob": null,
-      "titular": false,
-      "equipo": "Atletico Madrid",
-      "formacion": "4-2-3-1"
-    },
-    "Sörloth": {
-      "probable": true,
-      "prob": null,
-      "titular": false,
-      "equipo": "Atletico Madrid",
-      "formacion": "4-2-3-1"
-    },
-    "Del Castillo": {
-      "probable": true,
-      "prob": null,
-      "titular": false,
-      "equipo": "Atletico Madrid",
-      "formacion": "4-2-3-1"
-    },
-    "Jorge Domínguez": {
-      "probable": true,
-      "prob": null,
-      "titular": false,
-      "equipo": "Atletico Madrid",
-      "formacion": "4-2-3-1"
-    },
-    "Esquivel": {
-      "probable": true,
-      "prob": null,
-      "titular": false,
-      "equipo": "Atletico Madrid",
+      "equipo": "Real Sociedad",
       "formacion": "4-2-3-1"
     },
     "Courtois": {
@@ -1283,28 +212,14 @@
       "equipo": "Real Madrid",
       "formacion": "4-1-4-1"
     },
-    "Konaté": {
+    "Rüdiger": {
       "probable": true,
       "prob": null,
       "titular": true,
       "equipo": "Real Madrid",
       "formacion": "4-1-4-1"
     },
-    "Güler": {
-      "probable": true,
-      "prob": null,
-      "titular": true,
-      "equipo": "Real Madrid",
-      "formacion": "4-1-4-1"
-    },
-    "Bellingham": {
-      "probable": true,
-      "prob": null,
-      "titular": true,
-      "equipo": "Real Madrid",
-      "formacion": "4-1-4-1"
-    },
-    "Bernardo Silva": {
+    "Redondo": {
       "probable": true,
       "prob": null,
       "titular": true,
@@ -1318,14 +233,21 @@
       "equipo": "Real Madrid",
       "formacion": "4-1-4-1"
     },
-    "Mbappé": {
+    "Y. Diomande": {
       "probable": true,
       "prob": null,
       "titular": true,
       "equipo": "Real Madrid",
       "formacion": "4-1-4-1"
     },
-    "Y. Diomande": {
+    "Güler": {
+      "probable": true,
+      "prob": null,
+      "titular": true,
+      "equipo": "Real Madrid",
+      "formacion": "4-1-4-1"
+    },
+    "Bernardo Silva": {
       "probable": true,
       "prob": null,
       "titular": true,
@@ -1334,8 +256,15 @@
     },
     "Vinicius": {
       "probable": true,
-      "prob": 50,
-      "titular": false,
+      "prob": null,
+      "titular": true,
+      "equipo": "Real Madrid",
+      "formacion": "4-1-4-1"
+    },
+    "Mbappé": {
+      "probable": true,
+      "prob": null,
+      "titular": true,
       "equipo": "Real Madrid",
       "formacion": "4-1-4-1"
     },
@@ -1347,6 +276,13 @@
       "formacion": "4-1-4-1"
     },
     "Camavinga": {
+      "probable": true,
+      "prob": 40,
+      "titular": false,
+      "equipo": "Real Madrid",
+      "formacion": "4-1-4-1"
+    },
+    "Carlos Espí": {
       "probable": true,
       "prob": 40,
       "titular": false,
@@ -1367,21 +303,14 @@
       "equipo": "Real Madrid",
       "formacion": "4-1-4-1"
     },
-    "Rüdiger": {
-      "probable": true,
-      "prob": 30,
-      "titular": false,
-      "equipo": "Real Madrid",
-      "formacion": "4-1-4-1"
-    },
-    "Carlos Espí": {
-      "probable": true,
-      "prob": 30,
-      "titular": false,
-      "equipo": "Real Madrid",
-      "formacion": "4-1-4-1"
-    },
     "Militão": {
+      "probable": true,
+      "prob": 30,
+      "titular": false,
+      "equipo": "Real Madrid",
+      "formacion": "4-1-4-1"
+    },
+    "Thiago": {
       "probable": true,
       "prob": 30,
       "titular": false,
@@ -1402,7 +331,21 @@
       "equipo": "Real Madrid",
       "formacion": "4-1-4-1"
     },
+    "Bellingham": {
+      "probable": true,
+      "prob": null,
+      "titular": false,
+      "equipo": "Real Madrid",
+      "formacion": "4-1-4-1"
+    },
     "Endrick": {
+      "probable": true,
+      "prob": null,
+      "titular": false,
+      "equipo": "Real Madrid",
+      "formacion": "4-1-4-1"
+    },
+    "Konaté": {
       "probable": true,
       "prob": null,
       "titular": false,
@@ -1437,594 +380,6 @@
       "equipo": "Real Madrid",
       "formacion": "4-1-4-1"
     },
-    "Sivera": {
-      "probable": true,
-      "prob": null,
-      "titular": true,
-      "equipo": "Alaves",
-      "formacion": "5-3-2"
-    },
-    "Castro Jonny": {
-      "probable": true,
-      "prob": null,
-      "titular": true,
-      "equipo": "Alaves",
-      "formacion": "5-3-2"
-    },
-    "Tenaglia": {
-      "probable": true,
-      "prob": null,
-      "titular": true,
-      "equipo": "Alaves",
-      "formacion": "5-3-2"
-    },
-    "Koski": {
-      "probable": true,
-      "prob": null,
-      "titular": true,
-      "equipo": "Alaves",
-      "formacion": "5-3-2"
-    },
-    "Blanco": {
-      "probable": true,
-      "prob": null,
-      "titular": true,
-      "equipo": "Alaves",
-      "formacion": "5-3-2"
-    },
-    "Guevara": {
-      "probable": true,
-      "prob": null,
-      "titular": true,
-      "equipo": "Alaves",
-      "formacion": "5-3-2"
-    },
-    "Ibáñez": {
-      "probable": true,
-      "prob": null,
-      "titular": true,
-      "equipo": "Alaves",
-      "formacion": "5-3-2"
-    },
-    "Rebbach": {
-      "probable": true,
-      "prob": null,
-      "titular": true,
-      "equipo": "Alaves",
-      "formacion": "5-3-2"
-    },
-    "Boyé": {
-      "probable": true,
-      "prob": null,
-      "titular": true,
-      "equipo": "Alaves",
-      "formacion": "5-3-2"
-    },
-    "Denis Suárez": {
-      "probable": true,
-      "prob": 50,
-      "titular": false,
-      "equipo": "Alaves",
-      "formacion": "5-3-2"
-    },
-    "Valentini": {
-      "probable": true,
-      "prob": 50,
-      "titular": false,
-      "equipo": "Alaves",
-      "formacion": "5-3-2"
-    },
-    "Mariano": {
-      "probable": true,
-      "prob": 40,
-      "titular": false,
-      "equipo": "Alaves",
-      "formacion": "5-3-2"
-    },
-    "Aitor Mañas": {
-      "probable": true,
-      "prob": 30,
-      "titular": false,
-      "equipo": "Alaves",
-      "formacion": "5-3-2"
-    },
-    "Aleñá": {
-      "probable": true,
-      "prob": 30,
-      "titular": false,
-      "equipo": "Alaves",
-      "formacion": "5-3-2"
-    },
-    "Miguel": {
-      "probable": true,
-      "prob": 20,
-      "titular": false,
-      "equipo": "Alaves",
-      "formacion": "5-3-2"
-    },
-    "Oláiz": {
-      "probable": true,
-      "prob": 20,
-      "titular": false,
-      "equipo": "Alaves",
-      "formacion": "5-3-2"
-    },
-    "Adrián": {
-      "probable": true,
-      "prob": 10,
-      "titular": false,
-      "equipo": "Alaves",
-      "formacion": "5-3-2"
-    },
-    "Garcés": {
-      "probable": true,
-      "prob": null,
-      "titular": false,
-      "equipo": "Alaves",
-      "formacion": "5-3-2"
-    },
-    "Novoa": {
-      "probable": true,
-      "prob": null,
-      "titular": false,
-      "equipo": "Alaves",
-      "formacion": "5-3-2"
-    },
-    "Dimitrievski": {
-      "probable": true,
-      "prob": null,
-      "titular": true,
-      "equipo": "Valencia",
-      "formacion": "4-2-3-1"
-    },
-    "Tárrega": {
-      "probable": true,
-      "prob": null,
-      "titular": true,
-      "equipo": "Valencia",
-      "formacion": "4-2-3-1"
-    },
-    "Copete": {
-      "probable": true,
-      "prob": null,
-      "titular": true,
-      "equipo": "Valencia",
-      "formacion": "4-2-3-1"
-    },
-    "Maffeo": {
-      "probable": true,
-      "prob": null,
-      "titular": true,
-      "equipo": "Valencia",
-      "formacion": "4-2-3-1"
-    },
-    "Pepelu": {
-      "probable": true,
-      "prob": null,
-      "titular": true,
-      "equipo": "Valencia",
-      "formacion": "4-2-3-1"
-    },
-    "Raba": {
-      "probable": true,
-      "prob": null,
-      "titular": true,
-      "equipo": "Valencia",
-      "formacion": "4-2-3-1"
-    },
-    "Rioja": {
-      "probable": true,
-      "prob": null,
-      "titular": true,
-      "equipo": "Valencia",
-      "formacion": "4-2-3-1"
-    },
-    "Sadiq": {
-      "probable": true,
-      "prob": null,
-      "titular": true,
-      "equipo": "Valencia",
-      "formacion": "4-2-3-1"
-    },
-    "Mayol": {
-      "probable": true,
-      "prob": 50,
-      "titular": false,
-      "equipo": "Valencia",
-      "formacion": "4-2-3-1"
-    },
-    "Danjuma": {
-      "probable": true,
-      "prob": 50,
-      "titular": false,
-      "equipo": "Valencia",
-      "formacion": "4-2-3-1"
-    },
-    "Arnau": {
-      "probable": true,
-      "prob": 40,
-      "titular": false,
-      "equipo": "Valencia",
-      "formacion": "4-2-3-1"
-    },
-    "Diakhaby": {
-      "probable": true,
-      "prob": 40,
-      "titular": false,
-      "equipo": "Valencia",
-      "formacion": "4-2-3-1"
-    },
-    "Ugrinic": {
-      "probable": true,
-      "prob": 40,
-      "titular": false,
-      "equipo": "Valencia",
-      "formacion": "4-2-3-1"
-    },
-    "Duro": {
-      "probable": true,
-      "prob": 40,
-      "titular": false,
-      "equipo": "Valencia",
-      "formacion": "4-2-3-1"
-    },
-    "De Haas": {
-      "probable": true,
-      "prob": 40,
-      "titular": false,
-      "equipo": "Valencia",
-      "formacion": "4-2-3-1"
-    },
-    "Dieng": {
-      "probable": true,
-      "prob": 30,
-      "titular": false,
-      "equipo": "Valencia",
-      "formacion": "4-2-3-1"
-    },
-    "Foulquier": {
-      "probable": true,
-      "prob": 30,
-      "titular": false,
-      "equipo": "Valencia",
-      "formacion": "4-2-3-1"
-    },
-    "Córdoba": {
-      "probable": true,
-      "prob": 30,
-      "titular": false,
-      "equipo": "Valencia",
-      "formacion": "4-2-3-1"
-    },
-    "Van Oevelen": {
-      "probable": true,
-      "prob": 10,
-      "titular": false,
-      "equipo": "Valencia",
-      "formacion": "4-2-3-1"
-    },
-    "Canós": {
-      "probable": true,
-      "prob": null,
-      "titular": false,
-      "equipo": "Valencia",
-      "formacion": "4-2-3-1"
-    },
-    "Rivero": {
-      "probable": true,
-      "prob": null,
-      "titular": false,
-      "equipo": "Valencia",
-      "formacion": "4-2-3-1"
-    },
-    "Jesús Vázquez": {
-      "probable": true,
-      "prob": null,
-      "titular": false,
-      "equipo": "Valencia",
-      "formacion": "4-2-3-1"
-    },
-    "Sato": {
-      "probable": true,
-      "prob": null,
-      "titular": false,
-      "equipo": "Valencia",
-      "formacion": "4-2-3-1"
-    },
-    "Herrera": {
-      "probable": true,
-      "prob": null,
-      "titular": true,
-      "equipo": "Osasuna",
-      "formacion": "4-2-3-1"
-    },
-    "Boyomo": {
-      "probable": true,
-      "prob": null,
-      "titular": true,
-      "equipo": "Osasuna",
-      "formacion": "4-2-3-1"
-    },
-    "Diego Rico": {
-      "probable": true,
-      "prob": null,
-      "titular": true,
-      "equipo": "Osasuna",
-      "formacion": "4-2-3-1"
-    },
-    "Herrando": {
-      "probable": true,
-      "prob": null,
-      "titular": true,
-      "equipo": "Osasuna",
-      "formacion": "4-2-3-1"
-    },
-    "Oroz": {
-      "probable": true,
-      "prob": null,
-      "titular": true,
-      "equipo": "Osasuna",
-      "formacion": "4-2-3-1"
-    },
-    "Moncayola": {
-      "probable": true,
-      "prob": null,
-      "titular": true,
-      "equipo": "Osasuna",
-      "formacion": "4-2-3-1"
-    },
-    "Budimir": {
-      "probable": true,
-      "prob": null,
-      "titular": true,
-      "equipo": "Osasuna",
-      "formacion": "4-2-3-1"
-    },
-    "Kike Barja": {
-      "probable": true,
-      "prob": null,
-      "titular": true,
-      "equipo": "Osasuna",
-      "formacion": "4-2-3-1"
-    },
-    "Torró": {
-      "probable": true,
-      "prob": 50,
-      "titular": false,
-      "equipo": "Osasuna",
-      "formacion": "4-2-3-1"
-    },
-    "Raul Moro": {
-      "probable": true,
-      "prob": 50,
-      "titular": false,
-      "equipo": "Osasuna",
-      "formacion": "4-2-3-1"
-    },
-    "Iker Muñoz": {
-      "probable": true,
-      "prob": 40,
-      "titular": false,
-      "equipo": "Osasuna",
-      "formacion": "4-2-3-1"
-    },
-    "Osambela": {
-      "probable": true,
-      "prob": 40,
-      "titular": false,
-      "equipo": "Osasuna",
-      "formacion": "4-2-3-1"
-    },
-    "Unai Santos": {
-      "probable": true,
-      "prob": 40,
-      "titular": false,
-      "equipo": "Osasuna",
-      "formacion": "4-2-3-1"
-    },
-    "Arguibide": {
-      "probable": true,
-      "prob": 30,
-      "titular": false,
-      "equipo": "Osasuna",
-      "formacion": "4-2-3-1"
-    },
-    "Dubasin": {
-      "probable": true,
-      "prob": 30,
-      "titular": false,
-      "equipo": "Osasuna",
-      "formacion": "4-2-3-1"
-    },
-    "Catena": {
-      "probable": true,
-      "prob": null,
-      "titular": false,
-      "equipo": "Osasuna",
-      "formacion": "4-2-3-1"
-    },
-    "Bretones": {
-      "probable": true,
-      "prob": null,
-      "titular": false,
-      "equipo": "Osasuna",
-      "formacion": "4-2-3-1"
-    },
-    "Yeboah": {
-      "probable": true,
-      "prob": null,
-      "titular": false,
-      "equipo": "Osasuna",
-      "formacion": "4-2-3-1"
-    },
-    "Echegoyen": {
-      "probable": true,
-      "prob": null,
-      "titular": false,
-      "equipo": "Osasuna",
-      "formacion": "4-2-3-1"
-    },
-    "Altimira": {
-      "probable": true,
-      "prob": null,
-      "titular": true,
-      "equipo": "Deportivo La Coruna",
-      "formacion": "4-3-3 (defensivo)"
-    },
-    "Loureiro": {
-      "probable": true,
-      "prob": null,
-      "titular": true,
-      "equipo": "Deportivo La Coruna",
-      "formacion": "4-3-3 (defensivo)"
-    },
-    "Quagliata": {
-      "probable": true,
-      "prob": null,
-      "titular": true,
-      "equipo": "Deportivo La Coruna",
-      "formacion": "4-3-3 (defensivo)"
-    },
-    "Amatucci": {
-      "probable": true,
-      "prob": null,
-      "titular": true,
-      "equipo": "Deportivo La Coruna",
-      "formacion": "4-3-3 (defensivo)"
-    },
-    "Casadó": {
-      "probable": true,
-      "prob": null,
-      "titular": true,
-      "equipo": "Deportivo La Coruna",
-      "formacion": "4-3-3 (defensivo)"
-    },
-    "Mario": {
-      "probable": true,
-      "prob": null,
-      "titular": true,
-      "equipo": "Deportivo La Coruna",
-      "formacion": "4-3-3 (defensivo)"
-    },
-    "Aubameyang": {
-      "probable": true,
-      "prob": null,
-      "titular": true,
-      "equipo": "Deportivo La Coruna",
-      "formacion": "4-3-3 (defensivo)"
-    },
-    "Bil Nsongo": {
-      "probable": true,
-      "prob": null,
-      "titular": true,
-      "equipo": "Deportivo La Coruna",
-      "formacion": "4-3-3 (defensivo)"
-    },
-    "Hernández Yeremay": {
-      "probable": true,
-      "prob": null,
-      "titular": true,
-      "equipo": "Deportivo La Coruna",
-      "formacion": "4-3-3 (defensivo)"
-    },
-    "Luismi": {
-      "probable": true,
-      "prob": 50,
-      "titular": false,
-      "equipo": "Deportivo La Coruna",
-      "formacion": "4-3-3 (defensivo)"
-    },
-    "A. Traoré": {
-      "probable": true,
-      "prob": 40,
-      "titular": false,
-      "equipo": "Deportivo La Coruna",
-      "formacion": "4-3-3 (defensivo)"
-    },
-    "Villares": {
-      "probable": true,
-      "prob": 40,
-      "titular": false,
-      "equipo": "Deportivo La Coruna",
-      "formacion": "4-3-3 (defensivo)"
-    },
-    "Noubi": {
-      "probable": true,
-      "prob": 40,
-      "titular": false,
-      "equipo": "Deportivo La Coruna",
-      "formacion": "4-3-3 (defensivo)"
-    },
-    "Ximo": {
-      "probable": true,
-      "prob": 40,
-      "titular": false,
-      "equipo": "Deportivo La Coruna",
-      "formacion": "4-3-3 (defensivo)"
-    },
-    "Angeliño": {
-      "probable": true,
-      "prob": 30,
-      "titular": false,
-      "equipo": "Deportivo La Coruna",
-      "formacion": "4-3-3 (defensivo)"
-    },
-    "Asp Jensen": {
-      "probable": true,
-      "prob": 30,
-      "titular": false,
-      "equipo": "Deportivo La Coruna",
-      "formacion": "4-3-3 (defensivo)"
-    },
-    "Kevin Sánchez": {
-      "probable": true,
-      "prob": 30,
-      "titular": false,
-      "equipo": "Deportivo La Coruna",
-      "formacion": "4-3-3 (defensivo)"
-    },
-    "Noé Carrillo": {
-      "probable": true,
-      "prob": 30,
-      "titular": false,
-      "equipo": "Deportivo La Coruna",
-      "formacion": "4-3-3 (defensivo)"
-    },
-    "Riki": {
-      "probable": true,
-      "prob": 30,
-      "titular": false,
-      "equipo": "Deportivo La Coruna",
-      "formacion": "4-3-3 (defensivo)"
-    },
-    "Barcia": {
-      "probable": true,
-      "prob": 20,
-      "titular": false,
-      "equipo": "Deportivo La Coruna",
-      "formacion": "4-3-3 (defensivo)"
-    },
-    "Álvaro": {
-      "probable": true,
-      "prob": 10,
-      "titular": false,
-      "equipo": "Deportivo La Coruna",
-      "formacion": "4-3-3 (defensivo)"
-    },
-    "Comas": {
-      "probable": true,
-      "prob": 10,
-      "titular": false,
-      "equipo": "Deportivo La Coruna",
-      "formacion": "4-3-3 (defensivo)"
-    },
-    "Ede": {
-      "probable": true,
-      "prob": null,
-      "titular": false,
-      "equipo": "Deportivo La Coruna",
-      "formacion": "4-3-3 (defensivo)"
-    },
     "Cancelo": {
       "probable": true,
       "prob": null,
@@ -2040,13 +395,6 @@
       "formacion": "4-3-3 (ofensivo)"
     },
     "Olmo": {
-      "probable": true,
-      "prob": null,
-      "titular": true,
-      "equipo": "Barcelona",
-      "formacion": "4-3-3 (ofensivo)"
-    },
-    "F. de Jong": {
       "probable": true,
       "prob": null,
       "titular": true,
@@ -2083,7 +431,7 @@
     },
     "Adeyemi": {
       "probable": true,
-      "prob": 50,
+      "prob": 40,
       "titular": false,
       "equipo": "Barcelona",
       "formacion": "4-3-3 (ofensivo)"
@@ -2102,21 +450,21 @@
       "equipo": "Barcelona",
       "formacion": "4-3-3 (ofensivo)"
     },
+    "A. Christensen": {
+      "probable": true,
+      "prob": 30,
+      "titular": false,
+      "equipo": "Barcelona",
+      "formacion": "4-3-3 (ofensivo)"
+    },
+    "Gabriel Jesús": {
+      "probable": true,
+      "prob": 30,
+      "titular": false,
+      "equipo": "Barcelona",
+      "formacion": "4-3-3 (ofensivo)"
+    },
     "Gavi": {
-      "probable": true,
-      "prob": 30,
-      "titular": false,
-      "equipo": "Barcelona",
-      "formacion": "4-3-3 (ofensivo)"
-    },
-    "Abdelkarim Abdelkarim": {
-      "probable": true,
-      "prob": 30,
-      "titular": false,
-      "equipo": "Barcelona",
-      "formacion": "4-3-3 (ofensivo)"
-    },
-    "Rodri": {
       "probable": true,
       "prob": 30,
       "titular": false,
@@ -2144,7 +492,21 @@
       "equipo": "Barcelona",
       "formacion": "4-3-3 (ofensivo)"
     },
-    "Balde": {
+    "F. de Jong": {
+      "probable": true,
+      "prob": null,
+      "titular": false,
+      "equipo": "Barcelona",
+      "formacion": "4-3-3 (ofensivo)"
+    },
+    "Abdelkarim Abdelkarim": {
+      "probable": true,
+      "prob": null,
+      "titular": false,
+      "equipo": "Barcelona",
+      "formacion": "4-3-3 (ofensivo)"
+    },
+    "Bernal": {
       "probable": true,
       "prob": null,
       "titular": false,
@@ -2165,887 +527,166 @@
       "equipo": "Barcelona",
       "formacion": "4-3-3 (ofensivo)"
     },
-    "A. Christensen": {
+    "Balde": {
       "probable": true,
       "prob": null,
       "titular": false,
       "equipo": "Barcelona",
       "formacion": "4-3-3 (ofensivo)"
     },
-    "Radu": {
+    "Oblak": {
       "probable": true,
       "prob": null,
       "titular": true,
-      "equipo": "Celta Vigo",
-      "formacion": "3-4-3"
+      "equipo": "Atletico Madrid",
+      "formacion": "4-3-3 (ofensivo)"
     },
-    "Galán": {
+    "Grimaldo": {
       "probable": true,
       "prob": null,
       "titular": true,
-      "equipo": "Celta Vigo",
-      "formacion": "3-4-3"
+      "equipo": "Atletico Madrid",
+      "formacion": "4-3-3 (ofensivo)"
     },
-    "Rueda": {
+    "Hancko": {
       "probable": true,
       "prob": null,
       "titular": true,
-      "equipo": "Celta Vigo",
-      "formacion": "3-4-3"
+      "equipo": "Atletico Madrid",
+      "formacion": "4-3-3 (ofensivo)"
     },
-    "Cáceres": {
+    "M. Llorente": {
       "probable": true,
       "prob": null,
       "titular": true,
-      "equipo": "Celta Vigo",
-      "formacion": "3-4-3"
+      "equipo": "Atletico Madrid",
+      "formacion": "4-3-3 (ofensivo)"
     },
-    "Febas": {
+    "Le Normand": {
       "probable": true,
       "prob": null,
       "titular": true,
-      "equipo": "Celta Vigo",
-      "formacion": "3-4-3"
+      "equipo": "Atletico Madrid",
+      "formacion": "4-3-3 (ofensivo)"
     },
-    "Moriba": {
+    "Kang-In Lee": {
       "probable": true,
       "prob": null,
       "titular": true,
-      "equipo": "Celta Vigo",
-      "formacion": "3-4-3"
+      "equipo": "Atletico Madrid",
+      "formacion": "4-3-3 (ofensivo)"
     },
-    "Jutglà": {
+    "Resurrección Koke": {
       "probable": true,
       "prob": null,
       "titular": true,
-      "equipo": "Celta Vigo",
-      "formacion": "3-4-3"
+      "equipo": "Atletico Madrid",
+      "formacion": "4-3-3 (ofensivo)"
     },
-    "Swedberg": {
+    "Barrios": {
       "probable": true,
       "prob": null,
       "titular": true,
-      "equipo": "Celta Vigo",
-      "formacion": "3-4-3"
+      "equipo": "Atletico Madrid",
+      "formacion": "4-3-3 (ofensivo)"
     },
-    "Burcio": {
+    "Baena": {
+      "probable": true,
+      "prob": null,
+      "titular": true,
+      "equipo": "Atletico Madrid",
+      "formacion": "4-3-3 (ofensivo)"
+    },
+    "Cardoso": {
       "probable": true,
       "prob": 50,
       "titular": false,
-      "equipo": "Celta Vigo",
-      "formacion": "3-4-3"
+      "equipo": "Atletico Madrid",
+      "formacion": "4-3-3 (ofensivo)"
     },
-    "Durán": {
-      "probable": true,
-      "prob": 50,
-      "titular": false,
-      "equipo": "Celta Vigo",
-      "formacion": "3-4-3"
-    },
-    "Carreira": {
-      "probable": true,
-      "prob": 50,
-      "titular": false,
-      "equipo": "Celta Vigo",
-      "formacion": "3-4-3"
-    },
-    "Á. Núñez": {
+    "Hjulmand": {
       "probable": true,
       "prob": 40,
       "titular": false,
-      "equipo": "Celta Vigo",
-      "formacion": "3-4-3"
+      "equipo": "Atletico Madrid",
+      "formacion": "4-3-3 (ofensivo)"
     },
-    "Antañón": {
+    "Jonathan David": {
       "probable": true,
       "prob": 40,
       "titular": false,
-      "equipo": "Celta Vigo",
-      "formacion": "3-4-3"
+      "equipo": "Atletico Madrid",
+      "formacion": "4-3-3 (ofensivo)"
     },
-    "Driouech": {
-      "probable": true,
-      "prob": 40,
-      "titular": false,
-      "equipo": "Celta Vigo",
-      "formacion": "3-4-3"
-    },
-    "Aspas": {
-      "probable": true,
-      "prob": 40,
-      "titular": false,
-      "equipo": "Celta Vigo",
-      "formacion": "3-4-3"
-    },
-    "Faye": {
+    "Ortiz": {
       "probable": true,
       "prob": 30,
       "titular": false,
-      "equipo": "Celta Vigo",
-      "formacion": "3-4-3"
+      "equipo": "Atletico Madrid",
+      "formacion": "4-3-3 (ofensivo)"
     },
-    "Starfelt": {
+    "Vargas": {
       "probable": true,
       "prob": 30,
       "titular": false,
-      "equipo": "Celta Vigo",
-      "formacion": "3-4-3"
+      "equipo": "Atletico Madrid",
+      "formacion": "4-3-3 (ofensivo)"
     },
-    "El-Abdellaoui": {
+    "Mendoza": {
       "probable": true,
       "prob": 30,
       "titular": false,
-      "equipo": "Celta Vigo",
-      "formacion": "3-4-3"
+      "equipo": "Atletico Madrid",
+      "formacion": "4-3-3 (ofensivo)"
     },
-    "Bayindir": {
+    "Musso": {
       "probable": true,
       "prob": 10,
       "titular": false,
-      "equipo": "Celta Vigo",
-      "formacion": "3-4-3"
+      "equipo": "Atletico Madrid",
+      "formacion": "4-3-3 (ofensivo)"
     },
-    "Lago": {
+    "Pubill": {
       "probable": true,
       "prob": null,
       "titular": false,
-      "equipo": "Celta Vigo",
-      "formacion": "3-4-3"
+      "equipo": "Atletico Madrid",
+      "formacion": "4-3-3 (ofensivo)"
     },
-    "Iglesias": {
+    "Lookman": {
       "probable": true,
       "prob": null,
       "titular": false,
-      "equipo": "Celta Vigo",
-      "formacion": "3-4-3"
+      "equipo": "Atletico Madrid",
+      "formacion": "4-3-3 (ofensivo)"
     },
-    "Iván Villar": {
+    "Sörloth": {
       "probable": true,
       "prob": null,
       "titular": false,
-      "equipo": "Celta Vigo",
-      "formacion": "3-4-3"
+      "equipo": "Atletico Madrid",
+      "formacion": "4-3-3 (ofensivo)"
     },
-    "Quique Sánchez": {
+    "Del Castillo": {
       "probable": true,
       "prob": null,
       "titular": false,
-      "equipo": "Celta Vigo",
-      "formacion": "3-4-3"
+      "equipo": "Atletico Madrid",
+      "formacion": "4-3-3 (ofensivo)"
     },
-    "Gulacsi": {
-      "probable": true,
-      "prob": null,
-      "titular": true,
-      "equipo": "Villarreal",
-      "formacion": "4-2-3-1"
-    },
-    "Freeman": {
-      "probable": true,
-      "prob": null,
-      "titular": true,
-      "equipo": "Villarreal",
-      "formacion": "4-2-3-1"
-    },
-    "Logan Costa": {
-      "probable": true,
-      "prob": null,
-      "titular": true,
-      "equipo": "Villarreal",
-      "formacion": "4-2-3-1"
-    },
-    "Veiga": {
-      "probable": true,
-      "prob": null,
-      "titular": true,
-      "equipo": "Villarreal",
-      "formacion": "4-2-3-1"
-    },
-    "Buchanan": {
-      "probable": true,
-      "prob": null,
-      "titular": true,
-      "equipo": "Villarreal",
-      "formacion": "4-2-3-1"
-    },
-    "Moleiro": {
-      "probable": true,
-      "prob": null,
-      "titular": true,
-      "equipo": "Villarreal",
-      "formacion": "4-2-3-1"
-    },
-    "Comesaña": {
-      "probable": true,
-      "prob": null,
-      "titular": true,
-      "equipo": "Villarreal",
-      "formacion": "4-2-3-1"
-    },
-    "Mikautadze": {
-      "probable": true,
-      "prob": null,
-      "titular": true,
-      "equipo": "Villarreal",
-      "formacion": "4-2-3-1"
-    },
-    "Oluwaseyi": {
-      "probable": true,
-      "prob": null,
-      "titular": true,
-      "equipo": "Villarreal",
-      "formacion": "4-2-3-1"
-    },
-    "Carlos Macià": {
-      "probable": true,
-      "prob": 50,
-      "titular": false,
-      "equipo": "Villarreal",
-      "formacion": "4-2-3-1"
-    },
-    "Pépé": {
-      "probable": true,
-      "prob": 50,
-      "titular": false,
-      "equipo": "Villarreal",
-      "formacion": "4-2-3-1"
-    },
-    "Mouriño": {
-      "probable": true,
-      "prob": 50,
-      "titular": false,
-      "equipo": "Villarreal",
-      "formacion": "4-2-3-1"
-    },
-    "Ayoze": {
-      "probable": true,
-      "prob": 40,
-      "titular": false,
-      "equipo": "Villarreal",
-      "formacion": "4-2-3-1"
-    },
-    "S. Cardona": {
-      "probable": true,
-      "prob": 40,
-      "titular": false,
-      "equipo": "Villarreal",
-      "formacion": "4-2-3-1"
-    },
-    "Gerard": {
-      "probable": true,
-      "prob": 30,
-      "titular": false,
-      "equipo": "Villarreal",
-      "formacion": "4-2-3-1"
-    },
-    "Luiz Junior": {
-      "probable": true,
-      "prob": 20,
-      "titular": false,
-      "equipo": "Villarreal",
-      "formacion": "4-2-3-1"
-    },
-    "El Jmili Nizar": {
-      "probable": true,
-      "prob": 10,
-      "titular": false,
-      "equipo": "Villarreal",
-      "formacion": "4-2-3-1"
-    },
-    "Diatta": {
+    "Jorge Domínguez": {
       "probable": true,
       "prob": null,
       "titular": false,
-      "equipo": "Villarreal",
-      "formacion": "4-2-3-1"
+      "equipo": "Atletico Madrid",
+      "formacion": "4-3-3 (ofensivo)"
     },
-    "Akhomach": {
+    "Esquivel": {
       "probable": true,
       "prob": null,
       "titular": false,
-      "equipo": "Villarreal",
-      "formacion": "4-2-3-1"
-    },
-    "Foyth": {
-      "probable": true,
-      "prob": null,
-      "titular": false,
-      "equipo": "Villarreal",
-      "formacion": "4-2-3-1"
-    },
-    "Remiro": {
-      "probable": true,
-      "prob": null,
-      "titular": true,
-      "equipo": "Real Sociedad",
-      "formacion": "4-2-3-1"
-    },
-    "M. Sarr": {
-      "probable": true,
-      "prob": null,
-      "titular": true,
-      "equipo": "Real Sociedad",
-      "formacion": "4-2-3-1"
-    },
-    "Zubeldia": {
-      "probable": true,
-      "prob": null,
-      "titular": true,
-      "equipo": "Real Sociedad",
-      "formacion": "4-2-3-1"
-    },
-    "Carlos Soler": {
-      "probable": true,
-      "prob": null,
-      "titular": true,
-      "equipo": "Real Sociedad",
-      "formacion": "4-2-3-1"
-    },
-    "Gorrotxategi": {
-      "probable": true,
-      "prob": null,
-      "titular": true,
-      "equipo": "Real Sociedad",
-      "formacion": "4-2-3-1"
-    },
-    "L. Sucic": {
-      "probable": true,
-      "prob": null,
-      "titular": true,
-      "equipo": "Real Sociedad",
-      "formacion": "4-2-3-1"
-    },
-    "Guedes": {
-      "probable": true,
-      "prob": null,
-      "titular": true,
-      "equipo": "Real Sociedad",
-      "formacion": "4-2-3-1"
-    },
-    "Oyarzabal": {
-      "probable": true,
-      "prob": null,
-      "titular": true,
-      "equipo": "Real Sociedad",
-      "formacion": "4-2-3-1"
-    },
-    "Kubo": {
-      "probable": true,
-      "prob": null,
-      "titular": true,
-      "equipo": "Real Sociedad",
-      "formacion": "4-2-3-1"
-    },
-    "Turrientes": {
-      "probable": true,
-      "prob": 50,
-      "titular": false,
-      "equipo": "Real Sociedad",
-      "formacion": "4-2-3-1"
-    },
-    "Fort": {
-      "probable": true,
-      "prob": 50,
-      "titular": false,
-      "equipo": "Real Sociedad",
-      "formacion": "4-2-3-1"
-    },
-    "Óskarsson": {
-      "probable": true,
-      "prob": 50,
-      "titular": false,
-      "equipo": "Real Sociedad",
-      "formacion": "4-2-3-1"
-    },
-    "Aihen": {
-      "probable": true,
-      "prob": 40,
-      "titular": false,
-      "equipo": "Real Sociedad",
-      "formacion": "4-2-3-1"
-    },
-    "Aramburu": {
-      "probable": true,
-      "prob": 40,
-      "titular": false,
-      "equipo": "Real Sociedad",
-      "formacion": "4-2-3-1"
-    },
-    "Ochieng": {
-      "probable": true,
-      "prob": 30,
-      "titular": false,
-      "equipo": "Real Sociedad",
-      "formacion": "4-2-3-1"
-    },
-    "Pacheco": {
-      "probable": true,
-      "prob": 30,
-      "titular": false,
-      "equipo": "Real Sociedad",
-      "formacion": "4-2-3-1"
-    },
-    "Marchal": {
-      "probable": true,
-      "prob": 30,
-      "titular": false,
-      "equipo": "Real Sociedad",
-      "formacion": "4-2-3-1"
-    },
-    "Marín": {
-      "probable": true,
-      "prob": 30,
-      "titular": false,
-      "equipo": "Real Sociedad",
-      "formacion": "4-2-3-1"
-    },
-    "Zakharyan": {
-      "probable": true,
-      "prob": 30,
-      "titular": false,
-      "equipo": "Real Sociedad",
-      "formacion": "4-2-3-1"
-    },
-    "Marrero": {
-      "probable": true,
-      "prob": 20,
-      "titular": false,
-      "equipo": "Real Sociedad",
-      "formacion": "4-2-3-1"
-    },
-    "Barrenetxea": {
-      "probable": true,
-      "prob": null,
-      "titular": false,
-      "equipo": "Real Sociedad",
-      "formacion": "4-2-3-1"
-    },
-    "Odriozola": {
-      "probable": true,
-      "prob": null,
-      "titular": false,
-      "equipo": "Real Sociedad",
-      "formacion": "4-2-3-1"
-    },
-    "Carrera": {
-      "probable": true,
-      "prob": null,
-      "titular": false,
-      "equipo": "Real Sociedad",
-      "formacion": "4-2-3-1"
-    },
-    "Beitia": {
-      "probable": true,
-      "prob": null,
-      "titular": false,
-      "equipo": "Real Sociedad",
-      "formacion": "4-2-3-1"
-    },
-    "Vlachodimos": {
-      "probable": true,
-      "prob": null,
-      "titular": true,
-      "equipo": "Sevilla",
-      "formacion": "4-2-3-1"
-    },
-    "Castrín": {
-      "probable": true,
-      "prob": null,
-      "titular": true,
-      "equipo": "Sevilla",
-      "formacion": "4-2-3-1"
-    },
-    "Suazo": {
-      "probable": true,
-      "prob": null,
-      "titular": true,
-      "equipo": "Sevilla",
-      "formacion": "4-2-3-1"
-    },
-    "Kike Salas": {
-      "probable": true,
-      "prob": null,
-      "titular": true,
-      "equipo": "Sevilla",
-      "formacion": "4-2-3-1"
-    },
-    "Félix Correia": {
-      "probable": true,
-      "prob": null,
-      "titular": true,
-      "equipo": "Sevilla",
-      "formacion": "4-2-3-1"
-    },
-    "Guridi": {
-      "probable": true,
-      "prob": null,
-      "titular": true,
-      "equipo": "Sevilla",
-      "formacion": "4-2-3-1"
-    },
-    "Agoume": {
-      "probable": true,
-      "prob": null,
-      "titular": true,
-      "equipo": "Sevilla",
-      "formacion": "4-2-3-1"
-    },
-    "Fofana": {
-      "probable": true,
-      "prob": null,
-      "titular": true,
-      "equipo": "Sevilla",
-      "formacion": "4-2-3-1"
-    },
-    "Stassin": {
-      "probable": true,
-      "prob": null,
-      "titular": true,
-      "equipo": "Sevilla",
-      "formacion": "4-2-3-1"
-    },
-    "Kochorashvili": {
-      "probable": true,
-      "prob": 50,
-      "titular": false,
-      "equipo": "Sevilla",
-      "formacion": "4-2-3-1"
-    },
-    "Ure": {
-      "probable": true,
-      "prob": 50,
-      "titular": false,
-      "equipo": "Sevilla",
-      "formacion": "4-2-3-1"
-    },
-    "Ejuke": {
-      "probable": true,
-      "prob": 40,
-      "titular": false,
-      "equipo": "Sevilla",
-      "formacion": "4-2-3-1"
-    },
-    "Sangante": {
-      "probable": true,
-      "prob": 40,
-      "titular": false,
-      "equipo": "Sevilla",
-      "formacion": "4-2-3-1"
-    },
-    "Julio Díaz": {
-      "probable": true,
-      "prob": 30,
-      "titular": false,
-      "equipo": "Sevilla",
-      "formacion": "4-2-3-1"
-    },
-    "Manu Bueno": {
-      "probable": true,
-      "prob": 30,
-      "titular": false,
-      "equipo": "Sevilla",
-      "formacion": "4-2-3-1"
-    },
-    "Guillén": {
-      "probable": true,
-      "prob": 20,
-      "titular": false,
-      "equipo": "Sevilla",
-      "formacion": "4-2-3-1"
-    },
-    "Fran González": {
-      "probable": true,
-      "prob": 10,
-      "titular": false,
-      "equipo": "Sevilla",
-      "formacion": "4-2-3-1"
-    },
-    "Carmona": {
-      "probable": true,
-      "prob": null,
-      "titular": false,
-      "equipo": "Sevilla",
-      "formacion": "4-2-3-1"
-    },
-    "Sierra": {
-      "probable": true,
-      "prob": null,
-      "titular": false,
-      "equipo": "Sevilla",
-      "formacion": "4-2-3-1"
-    },
-    "Marcão": {
-      "probable": true,
-      "prob": null,
-      "titular": false,
-      "equipo": "Sevilla",
-      "formacion": "4-2-3-1"
-    },
-    "Fortuño": {
-      "probable": true,
-      "prob": null,
-      "titular": true,
-      "equipo": "Espanyol",
-      "formacion": "3-5-2"
-    },
-    "Cabrera": {
-      "probable": true,
-      "prob": null,
-      "titular": true,
-      "equipo": "Espanyol",
-      "formacion": "3-5-2"
-    },
-    "El Hilali": {
-      "probable": true,
-      "prob": null,
-      "titular": true,
-      "equipo": "Espanyol",
-      "formacion": "3-5-2"
-    },
-    "Hartman": {
-      "probable": true,
-      "prob": null,
-      "titular": true,
-      "equipo": "Espanyol",
-      "formacion": "3-5-2"
-    },
-    "Edu Expósito": {
-      "probable": true,
-      "prob": null,
-      "titular": true,
-      "equipo": "Espanyol",
-      "formacion": "3-5-2"
-    },
-    "Dolan": {
-      "probable": true,
-      "prob": null,
-      "titular": true,
-      "equipo": "Espanyol",
-      "formacion": "3-5-2"
-    },
-    "Pere Milla": {
-      "probable": true,
-      "prob": null,
-      "titular": true,
-      "equipo": "Espanyol",
-      "formacion": "3-5-2"
-    },
-    "Hinojo": {
-      "probable": true,
-      "prob": 50,
-      "titular": false,
-      "equipo": "Espanyol",
-      "formacion": "3-5-2"
-    },
-    "Bryan": {
-      "probable": true,
-      "prob": 40,
-      "titular": false,
-      "equipo": "Espanyol",
-      "formacion": "3-5-2"
-    },
-    "Puado": {
-      "probable": true,
-      "prob": 40,
-      "titular": false,
-      "equipo": "Espanyol",
-      "formacion": "3-5-2"
-    },
-    "Marcos": {
-      "probable": true,
-      "prob": 40,
-      "titular": false,
-      "equipo": "Espanyol",
-      "formacion": "3-5-2"
-    },
-    "Moscardo": {
-      "probable": true,
-      "prob": 40,
-      "titular": false,
-      "equipo": "Espanyol",
-      "formacion": "3-5-2"
-    },
-    "Drkusic": {
-      "probable": true,
-      "prob": 40,
-      "titular": false,
-      "equipo": "Espanyol",
-      "formacion": "3-5-2"
-    },
-    "Gorosabel": {
-      "probable": true,
-      "prob": 30,
-      "titular": false,
-      "equipo": "Espanyol",
-      "formacion": "3-5-2"
-    },
-    "U. Núñez": {
-      "probable": true,
-      "prob": 30,
-      "titular": false,
-      "equipo": "Espanyol",
-      "formacion": "3-5-2"
-    },
-    "Peries": {
-      "probable": true,
-      "prob": 20,
-      "titular": false,
-      "equipo": "Espanyol",
-      "formacion": "3-5-2"
-    },
-    "Dmitrovic": {
-      "probable": true,
-      "prob": 10,
-      "titular": false,
-      "equipo": "Espanyol",
-      "formacion": "3-5-2"
-    },
-    "Riedel": {
-      "probable": true,
-      "prob": null,
-      "titular": false,
-      "equipo": "Espanyol",
-      "formacion": "3-5-2"
-    },
-    "Calatrava": {
-      "probable": true,
-      "prob": null,
-      "titular": false,
-      "equipo": "Espanyol",
-      "formacion": "3-5-2"
-    },
-    "Kike García": {
-      "probable": true,
-      "prob": null,
-      "titular": false,
-      "equipo": "Espanyol",
-      "formacion": "3-5-2"
-    },
-    "Valou": {
-      "probable": true,
-      "prob": null,
-      "titular": true,
-      "equipo": "Getafe",
-      "formacion": "5-3-2"
-    },
-    "Mojica": {
-      "probable": true,
-      "prob": null,
-      "titular": true,
-      "equipo": "Getafe",
-      "formacion": "5-3-2"
-    },
-    "Gudelj": {
-      "probable": true,
-      "prob": null,
-      "titular": true,
-      "equipo": "Getafe",
-      "formacion": "5-3-2"
-    },
-    "Mangala": {
-      "probable": true,
-      "prob": null,
-      "titular": true,
-      "equipo": "Getafe",
-      "formacion": "5-3-2"
-    },
-    "Enes Ünal": {
-      "probable": true,
-      "prob": null,
-      "titular": true,
-      "equipo": "Getafe",
-      "formacion": "5-3-2"
-    },
-    "Satriano": {
-      "probable": true,
-      "prob": null,
-      "titular": true,
-      "equipo": "Getafe",
-      "formacion": "5-3-2"
-    },
-    "Boselli": {
-      "probable": true,
-      "prob": 50,
-      "titular": false,
-      "equipo": "Getafe",
-      "formacion": "5-3-2"
-    },
-    "Femenia": {
-      "probable": true,
-      "prob": 50,
-      "titular": false,
-      "equipo": "Getafe",
-      "formacion": "5-3-2"
-    },
-    "Iván Azón": {
-      "probable": true,
-      "prob": 40,
-      "titular": false,
-      "equipo": "Getafe",
-      "formacion": "5-3-2"
-    },
-    "Risco": {
-      "probable": true,
-      "prob": 30,
-      "titular": false,
-      "equipo": "Getafe",
-      "formacion": "5-3-2"
-    },
-    "Mayoral": {
-      "probable": true,
-      "prob": 30,
-      "titular": false,
-      "equipo": "Getafe",
-      "formacion": "5-3-2"
-    },
-    "Carvajal": {
-      "probable": true,
-      "prob": 30,
-      "titular": false,
-      "equipo": "Getafe",
-      "formacion": "5-3-2"
-    },
-    "Davinchi": {
-      "probable": true,
-      "prob": 30,
-      "titular": false,
-      "equipo": "Getafe",
-      "formacion": "5-3-2"
-    },
-    "Sazonov": {
-      "probable": true,
-      "prob": 30,
-      "titular": false,
-      "equipo": "Getafe",
-      "formacion": "5-3-2"
-    },
-    "Abqar": {
-      "probable": true,
-      "prob": 20,
-      "titular": false,
-      "equipo": "Getafe",
-      "formacion": "5-3-2"
-    },
-    "Letácek": {
-      "probable": true,
-      "prob": 10,
-      "titular": false,
-      "equipo": "Getafe",
-      "formacion": "5-3-2"
-    },
-    "Djené": {
-      "probable": true,
-      "prob": null,
-      "titular": false,
-      "equipo": "Getafe",
-      "formacion": "5-3-2"
-    },
-    "Uche": {
-      "probable": true,
-      "prob": null,
-      "titular": false,
-      "equipo": "Getafe",
-      "formacion": "5-3-2"
+      "equipo": "Atletico Madrid",
+      "formacion": "4-3-3 (ofensivo)"
     }
   }
 }
