@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-02T19:40:46.794282+00:00",
+  "actualizado": "2026-12-03T23:15:55.937944+00:00",
   "roster_por_club": {
     "Alavés": {
       "Sivera": "POR",
@@ -86,8 +86,8 @@
       "Julián Álvarez": "DEL",
       "Jonathan David": "DEL",
       "Lookman": "DEL",
-      "Sorloth": "DEL",
       "Arnau Ortiz": "DEL",
+      "Sorloth": "DEL",
       "Miguel Cubo": "DEL"
     },
     "Barcelona": {
@@ -454,8 +454,8 @@
       "Dumfries": "DEF",
       "Éder Militão": "DEF",
       "Ferland Mendy": "DEF",
-      "Raúl Asencio": "DEF",
       "Diego Aguado": "DEF",
+      "Raúl Asencio": "DEF",
       "Manu Serrano": "DEF",
       "Arda Güler": "MED",
       "Bellingham": "MED",
@@ -497,6 +497,7 @@
       "Gorrotxategi": "MED",
       "Zakharyan": "MED",
       "Alex Marchal": "MED",
+      "Lebarbier": "MED",
       "Ibai Aguirre": "MED",
       "Pablo Marín": "MED",
       "Oyarzabal": "DEL",

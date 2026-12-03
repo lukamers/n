@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-02T19:41:21.726647+00:00",
+  "actualizado": "2026-12-03T23:16:33.569458+00:00",
   "jornada": 23,
   "jugadores": {
     "Remiro": {
@@ -156,13 +156,6 @@
       "equipo": "Real Sociedad",
       "formacion": "4-2-3-1"
     },
-    "Aramburu": {
-      "probable": true,
-      "prob": null,
-      "titular": false,
-      "equipo": "Real Sociedad",
-      "formacion": "4-2-3-1"
-    },
     "Barrenetxea": {
       "probable": true,
       "prob": null,
@@ -178,6 +171,13 @@
       "formacion": "4-2-3-1"
     },
     "Carrera": {
+      "probable": true,
+      "prob": null,
+      "titular": false,
+      "equipo": "Real Sociedad",
+      "formacion": "4-2-3-1"
+    },
+    "Aramburu": {
       "probable": true,
       "prob": null,
       "titular": false,
@@ -331,27 +331,6 @@
       "equipo": "Real Madrid",
       "formacion": "4-1-4-1"
     },
-    "Bellingham": {
-      "probable": true,
-      "prob": null,
-      "titular": false,
-      "equipo": "Real Madrid",
-      "formacion": "4-1-4-1"
-    },
-    "Endrick": {
-      "probable": true,
-      "prob": null,
-      "titular": false,
-      "equipo": "Real Madrid",
-      "formacion": "4-1-4-1"
-    },
-    "Konaté": {
-      "probable": true,
-      "prob": null,
-      "titular": false,
-      "equipo": "Real Madrid",
-      "formacion": "4-1-4-1"
-    },
     "Asencio": {
       "probable": true,
       "prob": null,
@@ -366,7 +345,28 @@
       "equipo": "Real Madrid",
       "formacion": "4-1-4-1"
     },
+    "Bellingham": {
+      "probable": true,
+      "prob": null,
+      "titular": false,
+      "equipo": "Real Madrid",
+      "formacion": "4-1-4-1"
+    },
     "Cestero": {
+      "probable": true,
+      "prob": null,
+      "titular": false,
+      "equipo": "Real Madrid",
+      "formacion": "4-1-4-1"
+    },
+    "Endrick": {
+      "probable": true,
+      "prob": null,
+      "titular": false,
+      "equipo": "Real Madrid",
+      "formacion": "4-1-4-1"
+    },
+    "Konaté": {
       "probable": true,
       "prob": null,
       "titular": false,
@@ -485,13 +485,6 @@
       "equipo": "Barcelona",
       "formacion": "4-3-3 (ofensivo)"
     },
-    "Fermín": {
-      "probable": true,
-      "prob": null,
-      "titular": false,
-      "equipo": "Barcelona",
-      "formacion": "4-3-3 (ofensivo)"
-    },
     "F. de Jong": {
       "probable": true,
       "prob": null,
@@ -500,13 +493,6 @@
       "formacion": "4-3-3 (ofensivo)"
     },
     "Abdelkarim Abdelkarim": {
-      "probable": true,
-      "prob": null,
-      "titular": false,
-      "equipo": "Barcelona",
-      "formacion": "4-3-3 (ofensivo)"
-    },
-    "Bernal": {
       "probable": true,
       "prob": null,
       "titular": false,
@@ -528,6 +514,20 @@
       "formacion": "4-3-3 (ofensivo)"
     },
     "Balde": {
+      "probable": true,
+      "prob": null,
+      "titular": false,
+      "equipo": "Barcelona",
+      "formacion": "4-3-3 (ofensivo)"
+    },
+    "Fermín": {
+      "probable": true,
+      "prob": null,
+      "titular": false,
+      "equipo": "Barcelona",
+      "formacion": "4-3-3 (ofensivo)"
+    },
+    "Bernal": {
       "probable": true,
       "prob": null,
       "titular": false,
@@ -646,13 +646,6 @@
       "equipo": "Atletico Madrid",
       "formacion": "4-3-3 (ofensivo)"
     },
-    "Pubill": {
-      "probable": true,
-      "prob": null,
-      "titular": false,
-      "equipo": "Atletico Madrid",
-      "formacion": "4-3-3 (ofensivo)"
-    },
     "Lookman": {
       "probable": true,
       "prob": null,
@@ -675,6 +668,13 @@
       "formacion": "4-3-3 (ofensivo)"
     },
     "Jorge Domínguez": {
+      "probable": true,
+      "prob": null,
+      "titular": false,
+      "equipo": "Atletico Madrid",
+      "formacion": "4-3-3 (ofensivo)"
+    },
+    "Pubill": {
       "probable": true,
       "prob": null,
       "titular": false,
