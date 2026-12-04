@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-03T23:17:01.655372+00:00",
+  "actualizado": "2026-12-04T12:29:27.479783+00:00",
   "calendario": {
     "Real Madrid": [
       {
@@ -27,10 +27,10 @@
         "hora": "13:00"
       },
       {
-        "rival": "Deportivo",
+        "rival": "Real Ávila",
         "local": false,
-        "fecha": "20/12",
-        "hora": "13:00"
+        "fecha": "16/12",
+        "hora": "07:00"
       }
     ],
     "Real Sociedad": [
@@ -59,10 +59,10 @@
         "hora": "10:30"
       },
       {
-        "rival": "Barcelona",
+        "rival": "Reus FC Reddis",
         "local": false,
-        "fecha": "19/12",
-        "hora": "13:00"
+        "fecha": "16/12",
+        "hora": "07:00"
       }
     ],
     "Atlético": [
@@ -91,10 +91,10 @@
         "hora": "06:00"
       },
       {
-        "rival": "Celta",
+        "rival": "Arosa SC",
         "local": false,
-        "fecha": "20/12",
-        "hora": "08:15"
+        "fecha": "16/12",
+        "hora": "13:00"
       }
     ],
     "Athletic": [
@@ -155,10 +155,10 @@
         "hora": "10:30"
       },
       {
-        "rival": "Real Sociedad",
-        "local": true,
-        "fecha": "19/12",
-        "hora": "13:00"
+        "rival": "Real Zaragoza",
+        "local": false,
+        "fecha": "16/12",
+        "hora": "07:00"
       }
     ],
     "Villarreal": [
@@ -280,7 +280,7 @@
         "rival": "Getafe",
         "local": false,
         "fecha": "20/12",
-        "hora": "10:00"
+        "hora": "10:30"
       },
       {
         "rival": "Valencia",
