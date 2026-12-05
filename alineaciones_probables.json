@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-04T12:28:57.547280+00:00",
+  "actualizado": "2026-12-05T05:39:41.435011+00:00",
   "jornada": 23,
   "jugadores": {
     "Remiro": {
@@ -499,6 +499,13 @@
       "equipo": "Barcelona",
       "formacion": "4-3-3 (ofensivo)"
     },
+    "Bernal": {
+      "probable": true,
+      "prob": null,
+      "titular": false,
+      "equipo": "Barcelona",
+      "formacion": "4-3-3 (ofensivo)"
+    },
     "Bardghji": {
       "probable": true,
       "prob": null,
@@ -521,13 +528,6 @@
       "formacion": "4-3-3 (ofensivo)"
     },
     "Fermín": {
-      "probable": true,
-      "prob": null,
-      "titular": false,
-      "equipo": "Barcelona",
-      "formacion": "4-3-3 (ofensivo)"
-    },
-    "Bernal": {
       "probable": true,
       "prob": null,
       "titular": false,
