@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-05T05:40:07.873948+00:00",
+  "actualizado": "2026-12-06T05:21:00.907901+00:00",
   "calendario": {
     "Real Madrid": [
       {
@@ -29,8 +29,8 @@
       {
         "rival": "Real Ávila",
         "local": false,
-        "fecha": "16/12",
-        "hora": "08:00"
+        "fecha": "17/12",
+        "hora": "14:00"
       }
     ],
     "Real Sociedad": [
@@ -39,12 +39,6 @@
         "local": false,
         "fecha": "Día",
         "hora": "Hora"
-      },
-      {
-        "rival": "Villarreal",
-        "local": false,
-        "fecha": "05/12",
-        "hora": "11:30"
       },
       {
         "rival": "Torreense",
@@ -62,7 +56,13 @@
         "rival": "Reus FC Reddis",
         "local": false,
         "fecha": "16/12",
-        "hora": "08:00"
+        "hora": "12:00"
+      },
+      {
+        "rival": "Barcelona",
+        "local": false,
+        "fecha": "19/12",
+        "hora": "14:00"
       }
     ],
     "Atlético": [
@@ -94,7 +94,7 @@
         "rival": "Arosa SC",
         "local": false,
         "fecha": "16/12",
-        "hora": "08:00"
+        "hora": "14:00"
       }
     ],
     "Athletic": [
@@ -125,8 +125,8 @@
       {
         "rival": "Granada CF",
         "local": false,
-        "fecha": "16/12",
-        "hora": "08:00"
+        "fecha": "17/12",
+        "hora": "14:00"
       }
     ],
     "Barcelona": [
@@ -135,12 +135,6 @@
         "local": false,
         "fecha": "Día",
         "hora": "Hora"
-      },
-      {
-        "rival": "Celta",
-        "local": true,
-        "fecha": "05/12",
-        "hora": "14:00"
       },
       {
         "rival": "Man City",
@@ -157,8 +151,14 @@
       {
         "rival": "Real Zaragoza",
         "local": false,
-        "fecha": "16/12",
-        "hora": "08:00"
+        "fecha": "15/12",
+        "hora": "14:00"
+      },
+      {
+        "rival": "Real Sociedad",
+        "local": true,
+        "fecha": "19/12",
+        "hora": "14:00"
       }
     ],
     "Villarreal": [
@@ -167,12 +167,6 @@
         "local": false,
         "fecha": "Día",
         "hora": "Hora"
-      },
-      {
-        "rival": "Real Sociedad",
-        "local": true,
-        "fecha": "05/12",
-        "hora": "11:30"
       },
       {
         "rival": "Sabah",
@@ -189,8 +183,14 @@
       {
         "rival": "Antequera CF",
         "local": false,
-        "fecha": "16/12",
-        "hora": "08:00"
+        "fecha": "15/12",
+        "hora": "14:00"
+      },
+      {
+        "rival": "Osasuna",
+        "local": false,
+        "fecha": "19/12",
+        "hora": "11:30"
       }
     ],
     "Espanyol": [
@@ -215,8 +215,8 @@
       {
         "rival": "Barcelona",
         "local": true,
-        "fecha": "03/01",
-        "hora": "11:00"
+        "fecha": "02/01",
+        "hora": "14:00"
       },
       {
         "rival": "Betis",
@@ -265,12 +265,6 @@
         "hora": "Hora"
       },
       {
-        "rival": "Rayo",
-        "local": false,
-        "fecha": "05/12",
-        "hora": "09:15"
-      },
-      {
         "rival": "Alavés",
         "local": true,
         "fecha": "12/12",
@@ -285,7 +279,13 @@
       {
         "rival": "Valencia",
         "local": true,
-        "fecha": "03/01",
+        "fecha": "02/01",
+        "hora": "09:15"
+      },
+      {
+        "rival": "Real Madrid",
+        "local": false,
+        "fecha": "10/01",
         "hora": "11:00"
       }
     ],
@@ -311,8 +311,8 @@
       {
         "rival": "CE Europa",
         "local": false,
-        "fecha": "16/12",
-        "hora": "08:00"
+        "fecha": "15/12",
+        "hora": "12:00"
       },
       {
         "rival": "Rayo",
@@ -344,7 +344,7 @@
         "rival": "Rayo Majadahonda",
         "local": false,
         "fecha": "16/12",
-        "hora": "08:00"
+        "hora": "14:00"
       },
       {
         "rival": "Villarreal",
@@ -359,12 +359,6 @@
         "local": false,
         "fecha": "Día",
         "hora": "Hora"
-      },
-      {
-        "rival": "Deportivo",
-        "local": true,
-        "fecha": "05/12",
-        "hora": "07:00"
       },
       {
         "rival": "Betis",
@@ -382,6 +376,12 @@
         "rival": "Athletic",
         "local": true,
         "fecha": "03/01",
+        "hora": "11:30"
+      },
+      {
+        "rival": "Atlético",
+        "local": false,
+        "fecha": "10/01",
         "hora": "11:00"
       }
     ],
@@ -391,12 +391,6 @@
         "local": false,
         "fecha": "Día",
         "hora": "Hora"
-      },
-      {
-        "rival": "Levante UD",
-        "local": true,
-        "fecha": "05/12",
-        "hora": "09:15"
       },
       {
         "rival": "Athletic",
@@ -414,6 +408,12 @@
         "rival": "Málaga CF",
         "local": true,
         "fecha": "20/12",
+        "hora": "07:00"
+      },
+      {
+        "rival": "Atlético",
+        "local": true,
+        "fecha": "02/01",
         "hora": "07:00"
       }
     ],
@@ -439,8 +439,8 @@
       {
         "rival": "Cartagena",
         "local": false,
-        "fecha": "16/12",
-        "hora": "08:00"
+        "fecha": "15/12",
+        "hora": "14:00"
       },
       {
         "rival": "Racing de Santander",
@@ -472,7 +472,7 @@
         "rival": "Sant Andreu",
         "local": false,
         "fecha": "16/12",
-        "hora": "08:00"
+        "hora": "14:00"
       },
       {
         "rival": "Espanyol",
@@ -498,7 +498,7 @@
         "rival": "Girona",
         "local": false,
         "fecha": "16/12",
-        "hora": "08:00"
+        "hora": "12:00"
       },
       {
         "rival": "Elche CF",
@@ -509,8 +509,8 @@
       {
         "rival": "Betis",
         "local": false,
-        "fecha": "03/01",
-        "hora": "11:00"
+        "fecha": "04/01",
+        "hora": "14:00"
       }
     ],
     "Betis": [
@@ -541,8 +541,8 @@
       {
         "rival": "Zamora",
         "local": false,
-        "fecha": "16/12",
-        "hora": "08:00"
+        "fecha": "15/12",
+        "hora": "12:00"
       }
     ],
     "Celta": [
@@ -551,12 +551,6 @@
         "local": false,
         "fecha": "Día",
         "hora": "Hora"
-      },
-      {
-        "rival": "Barcelona",
-        "local": false,
-        "fecha": "05/12",
-        "hora": "14:00"
       },
       {
         "rival": "Marsella",
@@ -575,6 +569,12 @@
         "local": true,
         "fecha": "20/12",
         "hora": "09:15"
+      },
+      {
+        "rival": "Deportivo",
+        "local": true,
+        "fecha": "03/01",
+        "hora": "14:00"
       }
     ],
     "Deportivo": [
@@ -583,12 +583,6 @@
         "local": false,
         "fecha": "Día",
         "hora": "Hora"
-      },
-      {
-        "rival": "Racing de Santander",
-        "local": false,
-        "fecha": "05/12",
-        "hora": "07:00"
       },
       {
         "rival": "Athletic",
@@ -600,12 +594,18 @@
         "rival": "CD Mirandés",
         "local": false,
         "fecha": "16/12",
-        "hora": "08:00"
+        "hora": "14:00"
       },
       {
         "rival": "Real Madrid",
         "local": true,
         "fecha": "20/12",
+        "hora": "14:00"
+      },
+      {
+        "rival": "Celta",
+        "local": false,
+        "fecha": "03/01",
         "hora": "14:00"
       }
     ],
@@ -638,7 +638,7 @@
         "rival": "Málaga CF",
         "local": false,
         "fecha": "03/01",
-        "hora": "11:00"
+        "hora": "11:30"
       }
     ]
   }
