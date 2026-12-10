@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-09T09:03:07.488359+00:00",
+  "actualizado": "2026-12-10T12:32:19.187551+00:00",
   "calendario": {
     "Real Madrid": [
       {
@@ -7,12 +7,6 @@
         "local": false,
         "fecha": "Día",
         "hora": "Hora"
-      },
-      {
-        "rival": "Arsenal",
-        "local": false,
-        "fecha": "09/12",
-        "hora": "12:00"
       },
       {
         "rival": "Osasuna",
@@ -31,6 +25,12 @@
         "local": false,
         "fecha": "20/12",
         "hora": "12:00"
+      },
+      {
+        "rival": "Getafe",
+        "local": true,
+        "fecha": "03/01",
+        "hora": "07:15"
       }
     ],
     "Real Sociedad": [
@@ -73,12 +73,6 @@
         "hora": "Hora"
       },
       {
-        "rival": "PSV",
-        "local": false,
-        "fecha": "09/12",
-        "hora": "12:00"
-      },
-      {
         "rival": "Valencia",
         "local": true,
         "fecha": "13/12",
@@ -95,6 +89,12 @@
         "local": false,
         "fecha": "20/12",
         "hora": "07:15"
+      },
+      {
+        "rival": "Rayo",
+        "local": false,
+        "fecha": "02/01",
+        "hora": "05:00"
       }
     ],
     "Athletic": [
@@ -103,12 +103,6 @@
         "local": false,
         "fecha": "Día",
         "hora": "Hora"
-      },
-      {
-        "rival": "Rayo",
-        "local": false,
-        "fecha": "09/12",
-        "hora": "12:00"
       },
       {
         "rival": "Deportivo",
@@ -127,6 +121,12 @@
         "local": true,
         "fecha": "21/12",
         "hora": "12:00"
+      },
+      {
+        "rival": "Racing de Santander",
+        "local": false,
+        "fecha": "03/01",
+        "hora": "09:30"
       }
     ],
     "Barcelona": [
@@ -393,12 +393,6 @@
         "hora": "Hora"
       },
       {
-        "rival": "Athletic",
-        "local": true,
-        "fecha": "09/12",
-        "hora": "12:00"
-      },
-      {
         "rival": "Villarreal",
         "local": false,
         "fecha": "12/12",
@@ -415,6 +409,12 @@
         "local": true,
         "fecha": "02/01",
         "hora": "05:00"
+      },
+      {
+        "rival": "Deportivo",
+        "local": false,
+        "fecha": "10/01",
+        "hora": "09:00"
       }
     ],
     "Sevilla": [
@@ -521,12 +521,6 @@
         "hora": "Hora"
       },
       {
-        "rival": "Como",
-        "local": true,
-        "fecha": "09/12",
-        "hora": "09:45"
-      },
-      {
         "rival": "Racing de Santander",
         "local": true,
         "fecha": "12/12",
@@ -542,6 +536,12 @@
         "rival": "Athletic",
         "local": false,
         "fecha": "21/12",
+        "hora": "12:00"
+      },
+      {
+        "rival": "Alavés",
+        "local": true,
+        "fecha": "04/01",
         "hora": "12:00"
       }
     ],
