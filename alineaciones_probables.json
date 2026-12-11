@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-10T12:31:50.305498+00:00",
+  "actualizado": "2026-12-11T13:12:27.538218+00:00",
   "jornada": 23,
   "jugadores": {
     "Remiro": {
@@ -170,13 +170,6 @@
       "equipo": "Real Sociedad",
       "formacion": "4-2-3-1"
     },
-    "Herrera": {
-      "probable": true,
-      "prob": null,
-      "titular": false,
-      "equipo": "Real Sociedad",
-      "formacion": "4-2-3-1"
-    },
     "Carrera": {
       "probable": true,
       "prob": null,
@@ -185,6 +178,13 @@
       "formacion": "4-2-3-1"
     },
     "Aramburu": {
+      "probable": true,
+      "prob": null,
+      "titular": false,
+      "equipo": "Real Sociedad",
+      "formacion": "4-2-3-1"
+    },
+    "Herrera": {
       "probable": true,
       "prob": null,
       "titular": false,
