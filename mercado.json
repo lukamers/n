@@ -1,1078 +1,1078 @@
 {
-  "actualizado": "2026-12-11T13:12:02.315936+00:00",
+  "actualizado": "2026-12-12T13:19:24.765561+00:00",
   "market": {
-    "Sivera": -240751,
-    "Cubo": -1721,
-    "Lookman": -239231,
-    "Vargas": -1792,
-    "Sangaré": -13538,
-    "Antañón": -1827,
-    "Ochieng": -7689,
-    "Morcillo": -15423,
-    "Fidalgo": -2707,
-    "Quagliata": 70899,
-    "Loureiro": 3709,
-    "Noubi": -57363,
-    "Comas": -1747,
-    "Tete Morente": -41644,
-    "Koski": -77427,
-    "Ximo": -26763,
-    "Burcio": -1850,
-    "Julio Díaz": -1660,
+    "Sivera": -240886,
+    "Cubo": -1020,
+    "Lookman": -227247,
+    "Vargas": -1088,
+    "Sangaré": -10893,
+    "Antañón": -1121,
+    "Ochieng": -6749,
+    "Morcillo": -13417,
+    "Fidalgo": -1966,
+    "Quagliata": 56638,
+    "Loureiro": -273,
+    "Noubi": -52654,
+    "Comas": -1045,
+    "Tete Morente": -38317,
+    "Koski": -112171,
+    "Ximo": -25059,
+    "Burcio": -1142,
+    "Julio Díaz": -962,
     "Álex Sánchez": 0,
-    "Freeman": 162691,
-    "Satriano": -232378,
-    "Romero": -121728,
-    "Boselli": -3917,
-    "Ángel Pérez": 1078595,
-    "Thiago": 4210,
-    "Cepeda": -44170,
-    "Barcia": -1968,
-    "Cestero": -1734,
-    "Eriksson": -2737,
-    "Rafa Rodríguez": -4978,
+    "Freeman": 115882,
+    "Satriano": -165355,
+    "Romero": -79288,
+    "Boselli": -3129,
+    "Ángel Pérez": 927562,
+    "Thiago": 6798,
+    "Cepeda": -43752,
+    "Barcia": -1256,
+    "Cestero": -1033,
+    "Eriksson": -1996,
+    "Rafa Rodríguez": -4147,
     "Ochoa": 0,
-    "Enríquez": -1796,
-    "Joaquín": -12449,
-    "Lobete": -1771,
-    "Jauregi": -1964,
-    "Haitam": -1646,
-    "Merino": -7980,
-    "Mantilla": -3379,
-    "Sainz-Maza": -1762,
-    "Hernando": -4366,
-    "Salinas": -16556,
-    "Maguette": -3694,
-    "Sergio Martínez": -2960,
-    "Lorenzo": -109522,
+    "Enríquez": -1092,
+    "Joaquín": -11318,
+    "Lobete": -1067,
+    "Jauregi": -1252,
+    "Haitam": -947,
+    "Merino": -7028,
+    "Mantilla": -2611,
+    "Sainz-Maza": -1059,
+    "Hernando": -3559,
+    "Salinas": -13057,
+    "Maguette": -2913,
+    "Sergio Martínez": -2208,
+    "Lorenzo": -83992,
     "Moussa": 0,
-    "Noé Carrillo": -2326,
-    "Eddahchouri Eddahchouri": -2371,
-    "Riki": -2235,
-    "Villares": -3209,
-    "Mella": -3535,
-    "Mario": -508731,
-    "Luismi": -123816,
-    "Bil Nsongo": -110581,
-    "Osorio": -2108,
-    "Pastor": -1631,
-    "Herrero": -188435,
-    "Carlos López": -1635,
-    "Puga": -9097,
-    "Murillo": -2225,
-    "Galilea": -24513,
-    "Recio": -38189,
+    "Noé Carrillo": -1600,
+    "Eddahchouri Eddahchouri": -1644,
+    "Riki": -1512,
+    "Villares": -2449,
+    "Mella": -2762,
+    "Mario": -404064,
+    "Luismi": -119992,
+    "Bil Nsongo": -86729,
+    "Osorio": -1392,
+    "Pastor": -933,
+    "Herrero": -180577,
+    "Carlos López": -936,
+    "Puga": -8100,
+    "Murillo": -1503,
+    "Galilea": -22899,
+    "Recio": -36879,
     "Montes": 0,
-    "Iñigo Vicente": -145087,
-    "Blázquez": -1892,
-    "Davinchi": -2972,
-    "Veiga": -342640,
+    "Iñigo Vicente": -102647,
+    "Blázquez": -1183,
+    "Davinchi": -2220,
+    "Veiga": -328289,
     "Corralejo": 0,
-    "Nacho Pérez": -5727,
-    "Sierra": -97597,
-    "Suazo": 283677,
-    "Echegoyen": -1719,
-    "Ryan": -153179,
-    "Vlachodimos": -200194,
-    "Oluwaseyi": 27084,
-    "Riedel": 74754,
-    "Carlos Soler": -473203,
-    "Cardoso": -1801,
-    "Ferrández Josan": -1886,
-    "Mendoza": -2348,
-    "Mikautadze": 1188086,
-    "Víctor García": -2337,
-    "Redondo": -18821,
-    "Rego": -3702,
-    "Esquivel": -1782,
-    "Ali Houary": -2443,
-    "Gorosabel": -2494,
-    "Joselu": -1769,
-    "Campos Cuñat Campos": -1880,
-    "Toljan": -4342,
-    "Carlos Espí": -66391,
-    "Cortés": -1785,
-    "Vertrouwd": -1950,
-    "Becerra": -1827,
-    "Radu": -544517,
-    "Rueda": -45500,
-    "Diangana": -1912,
+    "Nacho Pérez": -3743,
+    "Sierra": -93852,
+    "Suazo": 213539,
+    "Echegoyen": -1018,
+    "Ryan": -171472,
+    "Vlachodimos": -202235,
+    "Oluwaseyi": 26168,
+    "Riedel": 79991,
+    "Carlos Soler": -290728,
+    "Cardoso": -1096,
+    "Ferrández Josan": -1178,
+    "Mendoza": -1622,
+    "Mikautadze": 1054940,
+    "Víctor García": -1610,
+    "Redondo": -11906,
+    "Rego": -2922,
+    "Esquivel": -1077,
+    "Ali Houary": -1712,
+    "Gorosabel": -1762,
+    "Joselu": -1066,
+    "Campos Cuñat Campos": -1173,
+    "Toljan": -3535,
+    "Carlos Espí": -48478,
+    "Cortés": -1081,
+    "Vertrouwd": -1239,
+    "Becerra": -1121,
+    "Radu": -513313,
+    "Rueda": -34824,
+    "Diangana": -1203,
     "Selton": 0,
-    "Marchal": -1847,
-    "Carrera": -1781,
-    "Carlos Macià": 9268,
-    "Unai Santos": -1738,
-    "Oláiz": -1712,
-    "Aitor Mañas": -1688,
+    "Marchal": -1140,
+    "Carrera": -1078,
+    "Carlos Macià": 10562,
+    "Unai Santos": -1036,
+    "Oláiz": -1011,
+    "Aitor Mañas": -987,
     "Hierro": 0,
-    "Alemão": -3170,
-    "Laporte": 911117,
-    "Livakovic": -12574,
-    "Javier Hernández": 424079,
-    "Adam Boayar": -2635,
-    "Bardghji": -2569,
+    "Alemão": -2411,
+    "Laporte": 832875,
+    "Livakovic": -11438,
+    "Javier Hernández": 439891,
+    "Adam Boayar": -1898,
+    "Bardghji": -1834,
     "Taufik": 0,
     "Lebarbier": 0,
-    "Ballestero": 1154,
-    "Espart": -487783,
-    "Beitia": -1688,
-    "Arana": -1775,
-    "Ugrinic": -11489,
-    "Félix Correia": 474213,
-    "Revivo": -36919,
-    "Iván Azón": -28581,
-    "Ratkov": -5077,
-    "Del Castillo": -19559,
-    "Aarón": -4544,
-    "Belocian": 11372,
-    "Mujaid": -30015,
-    "t Elliott": -35628,
-    "Cáceres": -16780,
-    "Fofana": 910059,
-    "Lomónaco": -10255,
-    "Audero": -18396,
-    "Stassin": 14140,
-    "Jorge Domínguez": -3866,
-    "A. Traoré": -81520,
-    "Gabriel Jesús": -178588,
-    "Driouech": -4872,
-    "El Jmili Nizar": -2093,
-    "Parrott": -76641,
-    "Ndukwe": -13726,
-    "Musuayi": -2602,
-    "Prati": -7240,
-    "Van Oevelen": -2499,
-    "Jonathan David": 113924,
-    "Tape": -3530,
-    "Yeboah": -2220,
-    "Luque": 1283,
-    "M. Sarr": -2680,
-    "Mayol": -3949,
-    "Bouare": 4225,
-    "Cajuste": -10342,
-    "Pepe Bordalás": -16398,
-    "Quique Sánchez": -1799,
-    "Edin Terzic": -4224,
-    "Diego Simeone": -3748,
-    "Hansi Flick": -8176,
-    "Manuel Pellegrini": -3066,
-    "Claudio Giráldez": -2329,
-    "Antonio Hidalgo": -2071,
-    "Luis Castro": -1943,
-    "José Alberto López": -1834,
-    "Beñat San José": -2063,
-    "José Mourinho": -8140,
-    "Pellegrino Matarazzo": -2854,
-    "Luis García": -1799,
-    "Íñigo Pérez": -2324,
-    "Arrasate": -6102,
-    "Javier Aguirre": -4810,
+    "Ballestero": 1741,
+    "Espart": -454356,
+    "Beitia": -988,
+    "Arana": -1071,
+    "Ugrinic": -10107,
+    "Félix Correia": 464673,
+    "Revivo": -38422,
+    "Iván Azón": -26805,
+    "Ratkov": -4241,
+    "Del Castillo": -18145,
+    "Aarón": -3730,
+    "Belocian": 7897,
+    "Mujaid": -24740,
+    "t Elliott": -33569,
+    "Cáceres": -19639,
+    "Fofana": 804460,
+    "Lomónaco": -9213,
+    "Audero": -20804,
+    "Stassin": 16585,
+    "Jorge Domínguez": -3078,
+    "A. Traoré": -72904,
+    "Gabriel Jesús": -127974,
+    "Driouech": -4044,
+    "El Jmili Nizar": -1377,
+    "Parrott": -67352,
+    "Ndukwe": -12544,
+    "Musuayi": -1865,
+    "Prati": -6317,
+    "Van Oevelen": -1766,
+    "Jonathan David": 172906,
+    "Tape": -2757,
+    "Yeboah": -1498,
+    "Luque": -1264,
+    "M. Sarr": -4310,
+    "Mayol": -3159,
+    "Bouare": 2525,
+    "Cajuste": -9296,
+    "Pepe Bordalás": -15109,
+    "Quique Sánchez": -1094,
+    "Edin Terzic": -3422,
+    "Diego Simeone": -2966,
+    "Hansi Flick": -7216,
+    "Manuel Pellegrini": -2311,
+    "Claudio Giráldez": -1603,
+    "Antonio Hidalgo": -1355,
+    "Luis Castro": -1232,
+    "José Alberto López": -1128,
+    "Beñat San José": -1349,
+    "José Mourinho": -7181,
+    "Pellegrino Matarazzo": -2107,
+    "Luis García": -1094,
+    "Íñigo Pérez": -1599,
+    "Arrasate": -5226,
+    "Javier Aguirre": -3984,
     "Imga": 0,
-    "Peries": -8839,
-    "Álex Santiago": -4169,
-    "Guliashvili": -2218,
-    "Valentini": -5345,
-    "Marcos": -6578,
-    "Sazonov": -2059,
-    "Mangala": -21053,
-    "Andrés García": 49072,
-    "Pedro Felipe": -2511,
-    "Y. Diomande": 861925,
-    "Sangante": -21082,
-    "Grimaldo": 263382,
-    "Mikel Rodriguez": -3787,
-    "Ede": -10896,
-    "Asp Jensen": -10040,
-    "Buonanotte": -9245,
-    "Fer Niño": -510049,
-    "Zabiri": -412460,
-    "Ure": -70290,
-    "Drkusic": -6325,
-    "Angeliño": -15999,
-    "Gulacsi": -130832,
-    "Hartman": 17190,
-    "Canales": 316112,
-    "te Chupete": -83711,
-    "Larrubia": -140998,
-    "Hernández Yeremay": -495143,
-    "Dumfries": -104655,
-    "Cucurella": -119979,
-    "Moscardo": -6531,
-    "Konaté": -215267,
-    "Aubameyang": 1301547,
-    "Calatrava": -16843,
-    "Hjulmand": -211498,
-    "Bernardo Silva": -88305,
-    "Amatucci": 35233,
-    "De Haas": -57901,
-    "Dieng": -3978,
-    "José Ángel": -1738,
-    "Adeyemi": 1174108,
-    "Bernal": -50048,
-    "Francho": -5849,
-    "Tsitaishvili": -2833,
-    "Rodri": 1461233,
-    "Louis-Jean Johaneko": -3407,
-    "Gordon": 1398579,
-    "Abdelkarim Abdelkarim": -5680,
-    "Hugo Pérez": -2046,
-    "Kochorashvili": 24235,
-    "Sato": -14250,
-    "Fariñas": -9091,
-    "Gerenabarrena": -31101,
-    "Marc Santos": -1819,
-    "Guillén": -3751,
-    "Kang-In Lee": 71975,
-    "Dubasin": -29241,
-    "Ortiz": -2297,
-    "Bayindir": -2550,
-    "Faye": -3583,
-    "Kevin Sánchez": -1832,
-    "Barzic": -1782,
-    "Ponce": -2276,
-    "Padilla": -1931,
-    "Bigas": -4074,
-    "Hinojo": -17365,
-    "Gorrotxategi": 17493,
-    "Pathé Ciss": 238072,
-    "Isi": 133389,
-    "Nteka": -2340,
-    "Cárdenas": -2856,
-    "Unai López": -781423,
-    "Álvaro García": 117126,
-    "De Frutos": 446930,
-    "Balliu": -1904,
-    "De Tomás": -2498,
-    "Dimitrievski": 15567,
-    "Valentín": -10438,
-    "Lejeune": 237252,
-    "Camello": -776489,
-    "Courtois": -509348,
-    "Carvajal": -130719,
-    "Militão": -76126,
-    "Bellingham": 1130187,
-    "Vinicius": -1230608,
-    "Ratiu": 240890,
-    "Iker Muñoz": -5449,
-    "Camavinga": 366783,
-    "Oroz": 151967,
-    "Moleiro": 1375039,
-    "Valles": -518406,
-    "Copete": 74314,
-    "Maffeo": -10311,
-    "Herrera": -46015,
-    "Torró": -3052,
-    "Moncayola": 48643,
-    "Kike Barja": -3328,
-    "Herrando": -2980,
-    "Areso": -14666,
-    "Aitor": -8797,
-    "Rubén G.": 124741,
-    "Moi Gómez": -196625,
-    "Budimir": -664319,
-    "Ibáñez": 628,
-    "Mojica": -68694,
-    "Catena": 71619,
-    "Goes Rodrygo": -3751,
-    "Lunin": -2880,
-    "Bryan": -158236,
-    "Marcão": -1720,
-    "Marrero": -2163,
-    "Urko": -11296,
-    "Dmitrovic": -207917,
-    "Pedrosa": -1329,
-    "Gudelj": -22382,
-    "Mariano": 22919,
-    "Manu Bueno": -1784,
-    "Turrientes": -24234,
-    "Diakhaby": -5940,
-    "Canós": -1675,
-    "Oriol Rey": -11652,
-    "Duro": -26026,
-    "Almeida": -2749,
-    "Rivero": -1671,
-    "Gayà": 38811,
-    "Diego López": -2238,
-    "Le Normand": -53839,
-    "Pacheco": -3368,
-    "Remiro": -188491,
-    "Tchouaméni": -745396,
-    "Ceballos": -121080,
-    "Fran García": -27021,
-    "Brahim": -21501,
-    "Rüdiger": 71547,
-    "Mendy": -1755,
-    "Güler": 320683,
-    "Odriozola": -1705,
-    "Sadiq": -5598,
-    "Aihen": -2040,
-    "Zubeldia": -63677,
-    "Barrenetxea": -319767,
-    "Marín": -2053,
-    "Oyarzabal": 294314,
-    "Zakharyan": -1875,
-    "Kubo": -94484,
-    "Olasagasti": 157339,
-    "S. Cardona": -28544,
-    "Villar": -57666,
-    "Foulquier": -2331,
-    "Resurrección Koke": -80448,
-    "Agirrezabala": -182999,
-    "R. de Galarreta": 7876,
-    "Yuri": -678544,
-    "Villalibre": -7000,
-    "Prados": -2026,
-    "Egiluz": -1644,
-    "Lemar": 32553,
-    "N. Williams": -903628,
-    "Oblak": -456597,
-    "M. Llorente": -571199,
-    "Galán": -59382,
-    "Barrios": -333867,
-    "Riquelme": -88767,
-    "Cancelo": 75470,
-    "Balde": -45636,
-    "Gavi": 121890,
-    "Guruzeta": -17190,
-    "I. Williams": -154636,
-    "Raphinha": 1022757,
-    "Rebbach": -10127,
-    "Abqar": -7631,
-    "Guevara": -1894,
-    "Blanco": 5069,
-    "Rioja": -39616,
-    "Tenaglia": 233845,
-    "Kike García": -2808,
-    "Guridi": -25112,
-    "Protesoni": -2556,
-    "Sancet": 324096,
-    "Diallo": -1851,
-    "Adrián": -1863,
-    "Pubill": 411893,
-    "Unai Simón": -189767,
-    "Paredes": 81669,
-    "Yeray": -34941,
-    "Berenguer": 1949350,
-    "González Pedri": -2477113,
-    "A. Christensen": -57044,
-    "Boyé": -695629,
-    "Aleñá": -7906,
-    "Aspas": -30956,
-    "Iván Villar": -1842,
-    "Swedberg": 55420,
-    "Miguel": -2703,
-    "Sotelo": -2187,
-    "Djené": -220416,
-    "Enes Ünal": -58274,
-    "Carmona": -3734,
-    "U. Núñez": -41319,
-    "Soria": -255093,
-    "Diego Rico": 3822,
-    "Mayoral": -2910,
-    "Iglesias": 580863,
-    "Arnau": 22011,
-    "Iván Martín": -23178,
-    "Eric Garcia": 463337,
-    "Dotor": -78185,
-    "Starfelt": -23736,
-    "M. Alonso": -247406,
-    "Guido": -60335,
-    "F. de Jong": -417065,
-    "Koundé": 216562,
-    "Yamal": -2872286,
-    "Casadó": 55685,
-    "Cubarsí": 51898,
-    "Fermín": 2095271,
-    "Bellerín": -154457,
-    "Abde": 1246419,
-    "Chust": -43432,
-    "Ayoze": -38930,
-    "Bartra": -175376,
-    "Juan Cruz": -15218,
-    "Marc Roca": 116891,
-    "Alarcón Isco": 1245966,
-    "Ruibal": -2355,
-    "Navarro": -425578,
-    "Pepelu": 1094700,
-    "Jesús Vázquez": -3462,
-    "Garcés": -1713,
-    "Pablo Ramón": -51473,
-    "Sannadi": -1654,
-    "Antony": -1064006,
-    "El-Abdellaoui": -2180,
-    "Lago": -237881,
-    "Valera": -62337,
-    "Asencio": -4034,
-    "Buchanan": -156191,
-    "Cucho": 346929,
-    "Román": 4205,
-    "Valou": -1710,
-    "Niño": -44801,
-    "Rayane": -1869,
-    "Roberto": 639879,
+    "Peries": -7853,
+    "Álex Santiago": 4800,
+    "Guliashvili": -1496,
+    "Valentini": -4498,
+    "Marcos": -5681,
+    "Sazonov": -1344,
+    "Mangala": -9503,
+    "Andrés García": 85299,
+    "Pedro Felipe": -1778,
+    "Y. Diomande": 637123,
+    "Sangante": -19606,
+    "Grimaldo": 152780,
+    "Mikel Rodriguez": -3004,
+    "Ede": -9827,
+    "Asp Jensen": -9005,
+    "Buonanotte": -8243,
+    "Fer Niño": -295983,
+    "Zabiri": -492655,
+    "Ure": -64405,
+    "Drkusic": -6300,
+    "Angeliño": -14726,
+    "Gulacsi": -122445,
+    "Hartman": 21470,
+    "Canales": 272311,
+    "te Chupete": -77680,
+    "Larrubia": -102364,
+    "Hernández Yeremay": -415050,
+    "Dumfries": -85730,
+    "Cucurella": 72838,
+    "Moscardo": -5636,
+    "Konaté": 25745,
+    "Aubameyang": 1040233,
+    "Calatrava": -15536,
+    "Hjulmand": -137684,
+    "Bernardo Silva": -11724,
+    "Amatucci": 29907,
+    "De Haas": -55309,
+    "Dieng": -3186,
+    "José Ángel": -1035,
+    "Adeyemi": 1092192,
+    "Bernal": -38860,
+    "Francho": -4983,
+    "Tsitaishvili": -2088,
+    "Rodri": 1210497,
+    "Louis-Jean Johaneko": -2639,
+    "Gordon": 1207171,
+    "Abdelkarim Abdelkarim": -4820,
+    "Hugo Pérez": -1332,
+    "Kochorashvili": 28894,
+    "Sato": -13047,
+    "Fariñas": -8095,
+    "Gerenabarrena": -30845,
+    "Marc Santos": -1113,
+    "Guillén": -2969,
+    "Kang-In Lee": 198999,
+    "Dubasin": -27439,
+    "Ortiz": -1572,
+    "Bayindir": -1816,
+    "Faye": -2807,
+    "Kevin Sánchez": -1125,
+    "Barzic": -1078,
+    "Ponce": -1552,
+    "Padilla": -1220,
+    "Bigas": -3278,
+    "Hinojo": -16038,
+    "Gorrotxategi": 16305,
+    "Pathé Ciss": 260938,
+    "Isi": 138884,
+    "Nteka": -1613,
+    "Cárdenas": -2110,
+    "Unai López": -919231,
+    "Álvaro García": 152001,
+    "De Frutos": 478316,
+    "Balliu": -1196,
+    "De Tomás": -1766,
+    "Dimitrievski": -2477,
+    "Valentín": -9387,
+    "Lejeune": 255020,
+    "Camello": -625581,
+    "Courtois": -498801,
+    "Carvajal": -123745,
+    "Militão": -68764,
+    "Bellingham": 610624,
+    "Vinicius": -896202,
+    "Ratiu": 263608,
+    "Iker Muñoz": -4598,
+    "Camavinga": 437386,
+    "Oroz": 146664,
+    "Moleiro": 1152238,
+    "Valles": -495114,
+    "Copete": 70729,
+    "Maffeo": -7869,
+    "Herrera": -65987,
+    "Torró": -2298,
+    "Moncayola": 46275,
+    "Kike Barja": -2562,
+    "Herrando": -2227,
+    "Areso": -13446,
+    "Aitor": -7812,
+    "Rubén G.": 141710,
+    "Moi Gómez": -181328,
+    "Budimir": -614874,
+    "Ibáñez": 40590,
+    "Mojica": -49941,
+    "Catena": 76336,
+    "Goes Rodrygo": -2969,
+    "Lunin": -2131,
+    "Bryan": -131358,
+    "Marcão": -1018,
+    "Marrero": -1443,
+    "Urko": -10212,
+    "Dmitrovic": -200627,
+    "Pedrosa": -4168,
+    "Gudelj": -17434,
+    "Mariano": 9349,
+    "Manu Bueno": -1081,
+    "Turrientes": -8313,
+    "Diakhaby": -5070,
+    "Canós": -975,
+    "Oriol Rey": -10553,
+    "Duro": -21762,
+    "Almeida": -2006,
+    "Rivero": -971,
+    "Gayà": 50948,
+    "Diego López": -1515,
+    "Le Normand": -28002,
+    "Pacheco": -2601,
+    "Remiro": -186055,
+    "Tchouaméni": -656303,
+    "Ceballos": -134270,
+    "Fran García": -5450,
+    "Brahim": -18885,
+    "Rüdiger": 21337,
+    "Mendy": -1053,
+    "Güler": -385150,
+    "Odriozola": -1005,
+    "Sadiq": -1042,
+    "Aihen": -1325,
+    "Zubeldia": -59476,
+    "Barrenetxea": -300807,
+    "Marín": -1338,
+    "Oyarzabal": 249892,
+    "Zakharyan": -1167,
+    "Kubo": -4910,
+    "Olasagasti": 171198,
+    "S. Cardona": -23061,
+    "Villar": -32620,
+    "Foulquier": -1605,
+    "Resurrección Koke": -29396,
+    "Agirrezabala": -233979,
+    "R. de Galarreta": 34434,
+    "Yuri": -259838,
+    "Villalibre": -6088,
+    "Prados": -1312,
+    "Egiluz": -946,
+    "Lemar": 27090,
+    "N. Williams": -874484,
+    "Oblak": -459760,
+    "M. Llorente": -407334,
+    "Galán": -41221,
+    "Barrios": -159257,
+    "Riquelme": -67930,
+    "Cancelo": 197895,
+    "Balde": -38626,
+    "Gavi": 115934,
+    "Guruzeta": -15870,
+    "I. Williams": -100981,
+    "Raphinha": 624736,
+    "Rebbach": -5002,
+    "Abqar": -6692,
+    "Guevara": -1185,
+    "Blanco": 22570,
+    "Rioja": -28624,
+    "Tenaglia": 256017,
+    "Kike García": -2062,
+    "Guridi": -19806,
+    "Protesoni": -1820,
+    "Sancet": 363060,
+    "Diallo": -1144,
+    "Adrián": -1155,
+    "Pubill": 416696,
+    "Unai Simón": -109908,
+    "Paredes": 205089,
+    "Yeray": -28532,
+    "Berenguer": 1607586,
+    "González Pedri": -2349080,
+    "A. Christensen": -54693,
+    "Boyé": -592588,
+    "Aleñá": -6957,
+    "Aspas": -29085,
+    "Iván Villar": -1136,
+    "Swedberg": 78216,
+    "Miguel": -1962,
+    "Sotelo": -1468,
+    "Djené": -209435,
+    "Enes Ünal": -34299,
+    "Carmona": -2952,
+    "U. Núñez": -35817,
+    "Soria": -318806,
+    "Diego Rico": 6843,
+    "Mayoral": -2160,
+    "Iglesias": 511116,
+    "Arnau": 32663,
+    "Iván Martín": -17046,
+    "Eric Garcia": 607664,
+    "Dotor": -74241,
+    "Starfelt": -20262,
+    "M. Alonso": -200252,
+    "Guido": -21670,
+    "F. de Jong": -401470,
+    "Koundé": 209718,
+    "Yamal": -2974692,
+    "Casadó": 62553,
+    "Cubarsí": 319252,
+    "Fermín": 1858821,
+    "Bellerín": -83032,
+    "Abde": 1142315,
+    "Chust": -47500,
+    "Ayoze": 2952,
+    "Bartra": -6337,
+    "Juan Cruz": -13976,
+    "Marc Roca": 319552,
+    "Alarcón Isco": 1028454,
+    "Ruibal": -1628,
+    "Navarro": -233953,
+    "Pepelu": 755732,
+    "Jesús Vázquez": -2692,
+    "Garcés": -1011,
+    "Pablo Ramón": -48634,
+    "Sannadi": -956,
+    "Antony": -1152737,
+    "El-Abdellaoui": -1460,
+    "Lago": -201294,
+    "Valera": 9047,
+    "Asencio": -3239,
+    "Buchanan": -186260,
+    "Cucho": 365423,
+    "Román": 26144,
+    "Valou": -1009,
+    "Niño": -46869,
+    "Rayane": -1162,
+    "Roberto": 556752,
     "Yáñez": 0,
-    "Otorbi": -3773,
-    "Berrocal": -2091,
-    "Jon Martín": -97492,
-    "Aramburu": 3793,
-    "Luiz Junior": -72944,
-    "Logan Costa": 74987,
-    "Fran Pérez": -1774,
-    "Lo Celso": -78258,
-    "Córdoba": -2414,
-    "Szczesny": -3096,
-    "Alfon": -4083,
-    "Risco": -1745,
-    "Pelayo": -1920,
-    "Óskarsson": -57154,
-    "Pau Navarro": -22651,
-    "Etta Eyong": -12853,
-    "Osambela": -1743,
+    "Otorbi": -2990,
+    "Berrocal": -1375,
+    "Jon Martín": -91011,
+    "Aramburu": 13761,
+    "Luiz Junior": -69278,
+    "Logan Costa": 71022,
+    "Fran Pérez": -1071,
+    "Lo Celso": -72486,
+    "Córdoba": -1685,
+    "Szczesny": -2339,
+    "Alfon": -3288,
+    "Risco": -1043,
+    "Pelayo": -1210,
+    "Óskarsson": -36542,
+    "Pau Navarro": -21112,
+    "Etta Eyong": -8722,
+    "Osambela": -1040,
     "D. Aguado": 0,
-    "Hugo Álvarez": -47724,
-    "Jutglà": -111094,
-    "Huijsen": 638548,
-    "Alexander-Arnold": -92003,
-    "Castro Jonny": -9701,
-    "Rincón": 42246,
-    "Luiz Felipe": -2952,
-    "Hancko": -436768,
-    "Martim Neto": -2487,
-    "Iván Romero": -30563,
-    "Valentín Gómez": -55526,
-    "Deossa": 228282,
-    "Junior": -3154,
-    "Dituro": -284544,
-    "Dolan": -54979,
-    "Pablo Martínez": -36602,
-    "Jorge Cabello": -1786,
-    "De la Fuente": 116881,
-    "Fran González": -1742,
-    "Arguibide": -9281,
+    "Hugo Álvarez": -30607,
+    "Jutglà": -64800,
+    "Huijsen": 340592,
+    "Alexander-Arnold": -81438,
+    "Castro Jonny": 16352,
+    "Rincón": 39354,
+    "Luiz Felipe": -2201,
+    "Hancko": -268078,
+    "Martim Neto": -1755,
+    "Iván Romero": -19424,
+    "Valentín Gómez": -45434,
+    "Deossa": 303542,
+    "Junior": -2396,
+    "Dituro": -193679,
+    "Dolan": -63366,
+    "Pablo Martínez": -29276,
+    "Jorge Cabello": -1082,
+    "De la Fuente": 102029,
+    "Fran González": -1040,
+    "Arguibide": -8277,
     "Mariezkurrena": 0,
-    "Castrín": 145811,
-    "Aznou": -2492,
-    "Diatta": -1693,
-    "Pablo García": -71855,
-    "Aguado": -7908,
-    "Requena": 3260,
-    "Youssef": -2800,
-    "Bambo": -1876,
-    "Febas": -66826,
-    "Á. Núñez": -19810,
-    "Santiago": -1688,
-    "Kumbulla": -3845,
-    "Iturbe": -1792,
-    "Javi Rodríguez": -66686,
-    "Calero": -2560,
-    "Moriba": -63618,
-    "Agoume": 694872,
-    "Guedes": -155917,
-    "Fort": -26789,
-    "Fornals": -647713,
-    "Juanmi": -1700,
-    "Joan Garcia": 331574,
-    "Cabrera": 464276,
-    "Puado": -11211,
-    "Lozano": 10055,
-    "Durán": -6714,
-    "Jofre": -1913,
-    "Edu Expósito": -436756,
-    "El Hilali": -801641,
-    "Rubén Sánchez": -1723,
-    "Batalla": -47413,
-    "Fortuño": 93591,
-    "Femenia": -3700,
-    "Hugo González": -46346,
-    "Tárrega": 232057,
-    "Comesaña": -22193,
-    "Gerard": -120940,
-    "Foyth": -62699,
-    "Sörloth": -52967,
-    "Baena": -2254670,
-    "Terrats": -316733,
-    "Giuliano": 478608,
-    "Denis Suárez": 21720,
-    "Mandi": -20539,
-    "Akhomach": -93857,
-    "Altimira": -9272,
-    "Manu Sánchez": -18619,
-    "Raúl García": -4566,
-    "Kike Salas": 1197609,
-    "Pere Milla": -3013,
-    "Boyomo": -4413,
-    "Jauregizar": -50148,
-    "L. Sucic": 1338966,
-    "Álvaro": -3719,
-    "Novoa": -1823,
-    "Letácek": -1743,
-    "Uche": -13836,
-    "Alvarez": 98403,
-    "Pedro Díaz": -3558,
-    "Leo Román": -170560,
-    "Mario Martín": -5125,
-    "Olmo": 581121,
-    "Musso": -3963,
-    "Toni Martinez": 102434,
-    "Martín": 45191,
-    "Natan": -1248058,
-    "Raul Moro": 91228,
-    "Éder Sarabia": -8335,
-    "Bretones": -62342,
-    "Mbappé": -533268,
-    "Andrés Martín": -55860,
-    "Ejuke": 16218,
-    "Peque": -4360,
-    "Sergio Gómez": 1386,
-    "Carreira": -56453,
-    "Endrick": -21985,
-    "Pépé": -279400,
-    "Djaló": -1865,
-    "Rosier": 77152,
-    "Mouriño": 36442,
-    "Serrano": -1808,
-    "Raba": -3273,
-    "Conde": -2776,
-    "Danjuma": 89948,
-    "Pape Gueye": 445019,
-    "Losada": -2514
+    "Castrín": 179704,
+    "Aznou": -1760,
+    "Diatta": -992,
+    "Pablo García": -67705,
+    "Aguado": -6959,
+    "Requena": 2342,
+    "Youssef": -2055,
+    "Bambo": -1168,
+    "Febas": -47395,
+    "Á. Núñez": -18385,
+    "Santiago": -988,
+    "Kumbulla": -3059,
+    "Iturbe": -1088,
+    "Javi Rodríguez": -59420,
+    "Calero": -1824,
+    "Moriba": 1573,
+    "Agoume": 731694,
+    "Guedes": -165087,
+    "Fort": -23118,
+    "Fornals": -1262057,
+    "Juanmi": -999,
+    "Joan Garcia": 312795,
+    "Cabrera": 459368,
+    "Puado": -5648,
+    "Lozano": 8626,
+    "Durán": -3667,
+    "Jofre": -1204,
+    "Edu Expósito": -260950,
+    "El Hilali": -716915,
+    "Rubén Sánchez": -1021,
+    "Batalla": -44146,
+    "Fortuño": 87397,
+    "Femenia": -2920,
+    "Hugo González": -38394,
+    "Tárrega": 291000,
+    "Comesaña": -12651,
+    "Gerard": -114600,
+    "Foyth": -49085,
+    "Sörloth": -50037,
+    "Baena": -2567026,
+    "Terrats": -290159,
+    "Giuliano": 508017,
+    "Denis Suárez": 19248,
+    "Mandi": -13771,
+    "Akhomach": -80101,
+    "Altimira": -9096,
+    "Manu Sánchez": -17243,
+    "Raúl García": -3751,
+    "Kike Salas": 965986,
+    "Pere Milla": -810,
+    "Boyomo": 19058,
+    "Jauregizar": -42900,
+    "L. Sucic": 1113879,
+    "Álvaro": -2938,
+    "Novoa": -1117,
+    "Letácek": -1041,
+    "Uche": -12650,
+    "Alvarez": -190932,
+    "Pedro Díaz": -1762,
+    "Leo Román": -171699,
+    "Mario Martín": -4288,
+    "Olmo": 790567,
+    "Musso": -3171,
+    "Toni Martinez": 137922,
+    "Martín": 97126,
+    "Natan": -1333821,
+    "Raul Moro": 96341,
+    "Éder Sarabia": -7369,
+    "Bretones": -55424,
+    "Mbappé": -698373,
+    "Andrés Martín": -53221,
+    "Ejuke": 23790,
+    "Peque": -3552,
+    "Sergio Gómez": -15088,
+    "Carreira": -40706,
+    "Endrick": -20472,
+    "Pépé": -201981,
+    "Djaló": -1157,
+    "Rosier": 72315,
+    "Mouriño": 48105,
+    "Serrano": -1103,
+    "Raba": -2508,
+    "Conde": -2032,
+    "Danjuma": 94717,
+    "Pape Gueye": 415010,
+    "Losada": -1780
   },
   "valores": {
-    "Sivera": 23549188,
-    "Cubo": 699783,
-    "Lookman": 9039114,
-    "Vargas": 701487,
-    "Sangaré": 2261510,
-    "Antañón": 702312,
-    "Ochieng": 843009,
-    "Morcillo": 1368134,
-    "Fidalgo": 723445,
-    "Quagliata": 3811617,
-    "Loureiro": 1656841,
-    "Noubi": 2357153,
-    "Comas": 700408,
-    "Tete Morente": 1797828,
-    "Koski": 34831382,
-    "Ximo": 1300771,
-    "Burcio": 702854,
-    "Julio Díaz": 698335,
+    "Sivera": 23308302,
+    "Cubo": 698763,
+    "Lookman": 8811867,
+    "Vargas": 700399,
+    "Sangaré": 2250617,
+    "Antañón": 701191,
+    "Ochieng": 836260,
+    "Morcillo": 1354717,
+    "Fidalgo": 721479,
+    "Quagliata": 3868255,
+    "Loureiro": 1656568,
+    "Noubi": 2304499,
+    "Comas": 699363,
+    "Tete Morente": 1759511,
+    "Koski": 34719211,
+    "Ximo": 1275712,
+    "Burcio": 701712,
+    "Julio Díaz": 697373,
     "Álex Sánchez": 602324,
-    "Freeman": 13984801,
-    "Satriano": 16113427,
-    "Romero": 13360207,
-    "Boselli": 752505,
-    "Ángel Pérez": 52607089,
-    "Thiago": 1260114,
-    "Cepeda": 3283101,
-    "Barcia": 705698,
-    "Cestero": 700109,
-    "Eriksson": 724188,
-    "Rafa Rodríguez": 777964,
+    "Freeman": 14100683,
+    "Satriano": 15948072,
+    "Romero": 13280919,
+    "Boselli": 749376,
+    "Ángel Pérez": 53534651,
+    "Thiago": 1266912,
+    "Cepeda": 3239349,
+    "Barcia": 704442,
+    "Cestero": 699076,
+    "Eriksson": 722192,
+    "Rafa Rodríguez": 773817,
     "Ochoa": 3513040,
-    "Enríquez": 701583,
-    "Joaquín": 957254,
-    "Lobete": 700971,
-    "Jauregi": 705596,
-    "Haitam": 697974,
-    "Merino": 849994,
-    "Mantilla": 739576,
-    "Sainz-Maza": 700764,
-    "Hernando": 763261,
-    "Salinas": 2103413,
-    "Maguette": 747114,
-    "Sergio Martínez": 729493,
-    "Lorenzo": 5133831,
+    "Enríquez": 700491,
+    "Joaquín": 945936,
+    "Lobete": 699904,
+    "Jauregi": 704344,
+    "Haitam": 697027,
+    "Merino": 842966,
+    "Mantilla": 736965,
+    "Sainz-Maza": 699705,
+    "Hernando": 759702,
+    "Salinas": 2090356,
+    "Maguette": 744201,
+    "Sergio Martínez": 727285,
+    "Lorenzo": 5049839,
     "Moussa": 401498,
-    "Noé Carrillo": 714291,
-    "Eddahchouri Eddahchouri": 715402,
-    "Riki": 712092,
-    "Villares": 735516,
-    "Mella": 743332,
-    "Mario": 44023190,
-    "Luismi": 7088939,
-    "Bil Nsongo": 13014479,
-    "Osorio": 709090,
-    "Pastor": 697621,
-    "Herrero": 9448870,
-    "Carlos López": 697703,
-    "Puga": 876796,
-    "Murillo": 711871,
-    "Galilea": 1246765,
-    "Recio": 1767080,
+    "Noé Carrillo": 712691,
+    "Eddahchouri Eddahchouri": 713758,
+    "Riki": 710580,
+    "Villares": 733067,
+    "Mella": 740570,
+    "Mario": 43619126,
+    "Luismi": 6968947,
+    "Bil Nsongo": 12927750,
+    "Osorio": 707698,
+    "Pastor": 696688,
+    "Herrero": 9268293,
+    "Carlos López": 696767,
+    "Puga": 868696,
+    "Murillo": 710368,
+    "Galilea": 1223866,
+    "Recio": 1730201,
     "Montes": 602319,
-    "Iñigo Vicente": 20212214,
-    "Blázquez": 703877,
-    "Davinchi": 729801,
-    "Veiga": 12857454,
+    "Iñigo Vicente": 20109567,
+    "Blázquez": 702694,
+    "Davinchi": 727581,
+    "Veiga": 12529165,
     "Corralejo": 602248,
-    "Nacho Pérez": 1516502,
-    "Sierra": 4017808,
-    "Suazo": 12863827,
-    "Echegoyen": 699732,
-    "Ryan": 14457183,
-    "Vlachodimos": 16810544,
-    "Oluwaseyi": 977351,
-    "Riedel": 2938707,
-    "Carlos Soler": 43219803,
-    "Cardoso": 701700,
-    "Ferrández Josan": 703744,
-    "Mendoza": 714830,
-    "Mikautadze": 51224573,
-    "Víctor García": 714544,
-    "Redondo": 3646054,
-    "Rego": 747340,
-    "Esquivel": 701223,
-    "Ali Houary": 717097,
-    "Gorosabel": 718353,
-    "Joselu": 700933,
-    "Campos Cuñat Campos": 703610,
-    "Toljan": 762676,
-    "Carlos Espí": 4569295,
-    "Cortés": 701329,
-    "Vertrouwd": 705261,
-    "Becerra": 702312,
-    "Radu": 33196573,
-    "Rueda": 3141669,
-    "Diangana": 704358,
+    "Nacho Pérez": 1512759,
+    "Sierra": 3923956,
+    "Suazo": 13077366,
+    "Echegoyen": 698714,
+    "Ryan": 14285711,
+    "Vlachodimos": 16608309,
+    "Oluwaseyi": 1003519,
+    "Riedel": 3018698,
+    "Carlos Soler": 42929075,
+    "Cardoso": 700604,
+    "Ferrández Josan": 702566,
+    "Mendoza": 713208,
+    "Mikautadze": 52279513,
+    "Víctor García": 712934,
+    "Redondo": 3634148,
+    "Rego": 744418,
+    "Esquivel": 700146,
+    "Ali Houary": 715385,
+    "Gorosabel": 716591,
+    "Joselu": 699867,
+    "Campos Cuñat Campos": 702437,
+    "Toljan": 759141,
+    "Carlos Espí": 4520817,
+    "Cortés": 700248,
+    "Vertrouwd": 704022,
+    "Becerra": 701191,
+    "Radu": 32683260,
+    "Rueda": 3106845,
+    "Diangana": 703155,
     "Selton": 602257,
-    "Marchal": 702796,
-    "Carrera": 701233,
-    "Carlos Macià": 834299,
-    "Unai Santos": 700201,
-    "Oláiz": 699562,
-    "Aitor Mañas": 698969,
+    "Marchal": 701656,
+    "Carrera": 700155,
+    "Carlos Macià": 844861,
+    "Unai Santos": 699165,
+    "Oláiz": 698551,
+    "Aitor Mañas": 697982,
     "Hierro": 602257,
-    "Alemão": 734576,
-    "Laporte": 32015329,
-    "Livakovic": 960243,
-    "Javier Hernández": 22102879,
-    "Adam Boayar": 721738,
-    "Bardghji": 720132,
+    "Alemão": 732165,
+    "Laporte": 32848204,
+    "Livakovic": 948805,
+    "Javier Hernández": 22542770,
+    "Adam Boayar": 719840,
+    "Bardghji": 718298,
     "Taufik": 602316,
     "Lebarbier": 602234,
-    "Ballestero": 630764,
-    "Espart": 21212384,
-    "Beitia": 698984,
-    "Arana": 701065,
-    "Ugrinic": 934216,
-    "Félix Correia": 23836245,
-    "Revivo": 14085365,
-    "Iván Azón": 1344415,
-    "Ratkov": 780322,
-    "Del Castillo": 1127915,
-    "Aarón": 767544,
-    "Belocian": 1263540,
-    "Mujaid": 1525192,
-    "t Elliott": 1513526,
-    "Cáceres": 1366444,
-    "Fofana": 47639478,
-    "Lomónaco": 904615,
-    "Audero": 4277409,
-    "Stassin": 3449683,
-    "Jorge Domínguez": 751242,
-    "A. Traoré": 3675118,
-    "Gabriel Jesús": 14043202,
-    "Driouech": 775384,
-    "El Jmili Nizar": 708708,
-    "Parrott": 7060591,
-    "Ndukwe": 987889,
-    "Musuayi": 720921,
-    "Prati": 832227,
-    "Van Oevelen": 718437,
-    "Jonathan David": 30681119,
-    "Tape": 743214,
-    "Yeboah": 711754,
-    "Luque": 901759,
-    "M. Sarr": 2156077,
-    "Mayol": 753262,
-    "Bouare": 728663,
-    "Cajuste": 906686,
-    "Pepe Bordalás": 1052006,
-    "Quique Sánchez": 701642,
-    "Edin Terzic": 759831,
-    "Diego Simeone": 748450,
-    "Hansi Flick": 854698,
-    "Manuel Pellegrini": 732061,
-    "Claudio Giráldez": 714364,
-    "Antonio Hidalgo": 708177,
-    "Luis Castro": 705096,
-    "José Alberto López": 702503,
-    "Beñat San José": 708012,
-    "José Mourinho": 853821,
-    "Pellegrino Matarazzo": 726967,
-    "Luis García": 701642,
-    "Íñigo Pérez": 714276,
-    "Arrasate": 804943,
-    "Javier Aguirre": 773895,
+    "Ballestero": 632505,
+    "Espart": 20758028,
+    "Beitia": 697996,
+    "Arana": 699994,
+    "Ugrinic": 924109,
+    "Félix Correia": 24300918,
+    "Revivo": 14046943,
+    "Iván Azón": 1317610,
+    "Ratkov": 776081,
+    "Del Castillo": 1109770,
+    "Aarón": 763814,
+    "Belocian": 1271437,
+    "Mujaid": 1500452,
+    "t Elliott": 1479957,
+    "Cáceres": 1346805,
+    "Fofana": 48443938,
+    "Lomónaco": 895402,
+    "Audero": 4256605,
+    "Stassin": 3466268,
+    "Jorge Domínguez": 748164,
+    "A. Traoré": 3602214,
+    "Gabriel Jesús": 13915228,
+    "Driouech": 771340,
+    "El Jmili Nizar": 707331,
+    "Parrott": 6993239,
+    "Ndukwe": 975345,
+    "Musuayi": 719056,
+    "Prati": 825910,
+    "Van Oevelen": 716671,
+    "Jonathan David": 30854025,
+    "Tape": 740457,
+    "Yeboah": 710256,
+    "Luque": 900495,
+    "M. Sarr": 2151767,
+    "Mayol": 750103,
+    "Bouare": 731188,
+    "Cajuste": 897390,
+    "Pepe Bordalás": 1036897,
+    "Quique Sánchez": 700548,
+    "Edin Terzic": 756409,
+    "Diego Simeone": 745484,
+    "Hansi Flick": 847482,
+    "Manuel Pellegrini": 729750,
+    "Claudio Giráldez": 712761,
+    "Antonio Hidalgo": 706822,
+    "Luis Castro": 703864,
+    "José Alberto López": 701375,
+    "Beñat San José": 706663,
+    "José Mourinho": 846640,
+    "Pellegrino Matarazzo": 724860,
+    "Luis García": 700548,
+    "Íñigo Pérez": 712677,
+    "Arrasate": 799717,
+    "Javier Aguirre": 769911,
     "Imga": 1000000,
-    "Peries": 870625,
-    "Álex Santiago": 1465542,
-    "Guliashvili": 711684,
-    "Valentini": 786744,
-    "Marcos": 816327,
-    "Sazonov": 707889,
-    "Mangala": 3223967,
-    "Andrés García": 9421950,
-    "Pedro Felipe": 718739,
-    "Y. Diomande": 113163150,
-    "Sangante": 1164454,
-    "Grimaldo": 114754313,
-    "Mikel Rodriguez": 749386,
-    "Ede": 919966,
-    "Asp Jensen": 899421,
-    "Buonanotte": 880377,
-    "Fer Niño": 29272677,
-    "Zabiri": 90962400,
-    "Ure": 3037823,
-    "Drkusic": 835372,
-    "Angeliño": 1042445,
-    "Gulacsi": 14527047,
-    "Hartman": 1319220,
-    "Canales": 15784533,
-    "te Chupete": 3529587,
-    "Larrubia": 8751415,
-    "Hernández Yeremay": 25089643,
-    "Dumfries": 5562859,
-    "Cucurella": 53817474,
-    "Moscardo": 815197,
-    "Konaté": 41651926,
-    "Aubameyang": 80106573,
-    "Calatrava": 1062700,
-    "Hjulmand": 10649017,
-    "Bernardo Silva": 25645046,
-    "Amatucci": 5057717,
-    "De Haas": 2488643,
-    "Dieng": 753952,
-    "José Ángel": 700169,
-    "Adeyemi": 38284033,
-    "Bernal": 2444102,
-    "Francho": 798876,
-    "Tsitaishvili": 726491,
-    "Rodri": 75507794,
-    "Louis-Jean Johaneko": 740262,
-    "Gordon": 68342294,
-    "Abdelkarim Abdelkarim": 794797,
-    "Hugo Pérez": 707600,
-    "Kochorashvili": 1502487,
-    "Sato": 1000476,
-    "Fariñas": 876660,
-    "Gerenabarrena": 1569706,
-    "Marc Santos": 702123,
-    "Guillén": 748516,
-    "Kang-In Lee": 59820564,
-    "Dubasin": 1360275,
-    "Ortiz": 713590,
-    "Bayindir": 719693,
-    "Faye": 744464,
-    "Kevin Sánchez": 702425,
-    "Barzic": 701243,
-    "Ponce": 713093,
-    "Padilla": 704796,
-    "Bigas": 756251,
-    "Hinojo": 1075244,
-    "Gorrotxategi": 1009235,
-    "Pathé Ciss": 12733468,
-    "Isi": 5438465,
-    "Nteka": 714628,
-    "Cárdenas": 727038,
-    "Unai López": 42204374,
-    "Álvaro García": 7555488,
-    "De Frutos": 23191294,
-    "Balliu": 704187,
-    "De Tomás": 718451,
-    "Dimitrievski": 16261822,
-    "Valentín": 908973,
-    "Lejeune": 17891129,
-    "Camello": 41443422,
-    "Courtois": 49604372,
-    "Carvajal": 4834298,
-    "Militão": 4126746,
-    "Bellingham": 165439919,
-    "Vinicius": 99578442,
-    "Ratiu": 18591740,
-    "Iker Muñoz": 789237,
-    "Camavinga": 7426952,
-    "Oroz": 3258808,
-    "Moleiro": 64608207,
-    "Valles": 42543724,
-    "Copete": 1485103,
-    "Maffeo": 2424747,
-    "Herrera": 7643787,
-    "Torró": 731740,
-    "Moncayola": 3761705,
-    "Kike Barja": 738341,
-    "Herrando": 729972,
-    "Areso": 1010441,
-    "Aitor": 869599,
-    "Rubén G.": 21981466,
-    "Moi Gómez": 8306727,
-    "Budimir": 69079471,
-    "Ibáñez": 16764961,
-    "Mojica": 4982209,
-    "Catena": 19318774,
-    "Goes Rodrygo": 748516,
-    "Lunin": 727578,
-    "Bryan": 8362738,
-    "Marcão": 699746,
-    "Marrero": 710377,
-    "Urko": 929588,
-    "Dmitrovic": 8445211,
-    "Pedrosa": 2590094,
-    "Gudelj": 1728770,
-    "Mariano": 11960320,
-    "Manu Bueno": 701306,
-    "Turrientes": 1939406,
-    "Diakhaby": 801041,
-    "Canós": 698664,
-    "Oriol Rey": 938129,
-    "Duro": 1298699,
-    "Almeida": 724432,
-    "Rivero": 698575,
-    "Gayà": 4356081,
-    "Diego López": 712174,
-    "Le Normand": 4610951,
-    "Pacheco": 739326,
-    "Remiro": 13563077,
-    "Tchouaméni": 31112282,
-    "Ceballos": 5597436,
-    "Fran García": 16919134,
-    "Brahim": 1404646,
-    "Rüdiger": 13091972,
-    "Mendy": 700611,
-    "Güler": 158006366,
-    "Odriozola": 699418,
-    "Sadiq": 1122824,
-    "Aihen": 707415,
-    "Zubeldia": 2372793,
-    "Barrenetxea": 11790737,
-    "Marín": 707746,
-    "Oyarzabal": 53146070,
-    "Zakharyan": 703464,
-    "Kubo": 7149115,
-    "Olasagasti": 9317045,
-    "S. Cardona": 1568694,
-    "Villar": 6871219,
-    "Foulquier": 714407,
-    "Resurrección Koke": 10074624,
-    "Agirrezabala": 16332395,
-    "R. de Galarreta": 6790164,
-    "Yuri": 30580958,
-    "Villalibre": 826481,
-    "Prados": 707100,
-    "Egiluz": 697931,
-    "Lemar": 4567139,
-    "N. Williams": 96879285,
-    "Oblak": 38488536,
-    "M. Llorente": 52617466,
-    "Galán": 3583736,
-    "Barrios": 45297177,
-    "Riquelme": 9036697,
-    "Cancelo": 32563853,
-    "Balde": 2155905,
-    "Gavi": 3762284,
-    "Guruzeta": 1071034,
-    "I. Williams": 33986427,
-    "Raphinha": 183258980,
-    "Rebbach": 2254921,
-    "Abqar": 841601,
-    "Guevara": 703914,
-    "Blanco": 11710612,
-    "Rioja": 3326826,
-    "Tenaglia": 18715696,
-    "Kike García": 725853,
-    "Guridi": 1436460,
-    "Protesoni": 719796,
-    "Sancet": 22631217,
-    "Diallo": 702883,
-    "Adrián": 703166,
-    "Pubill": 37080075,
-    "Unai Simón": 32439440,
-    "Paredes": 17723923,
-    "Yeray": 1776157,
-    "Berenguer": 79775864,
-    "González Pedri": 100273142,
-    "A. Christensen": 2165012,
-    "Boyé": 26025280,
-    "Aleñá": 848229,
-    "Aspas": 1401408,
-    "Iván Villar": 702680,
-    "Swedberg": 1739947,
-    "Miguel": 723346,
-    "Sotelo": 710980,
-    "Djené": 8057199,
-    "Enes Ünal": 4862125,
-    "Carmona": 748102,
-    "U. Núñez": 1734348,
-    "Soria": 19118037,
-    "Diego Rico": 784034,
-    "Mayoral": 728295,
-    "Iglesias": 26908235,
-    "Arnau": 1867365,
-    "Iván Martín": 3688933,
-    "Eric Garcia": 43476757,
-    "Dotor": 2892366,
-    "Starfelt": 1228128,
-    "M. Alonso": 17434162,
-    "Guido": 8239662,
-    "F. de Jong": 16264866,
-    "Koundé": 11974423,
-    "Yamal": 158260974,
-    "Casadó": 2596434,
-    "Cubarsí": 49771781,
-    "Fermín": 132764465,
-    "Bellerín": 10821243,
-    "Abde": 59081679,
-    "Chust": 7256402,
-    "Ayoze": 18808756,
-    "Bartra": 45653094,
-    "Juan Cruz": 1023695,
-    "Marc Roca": 43580972,
-    "Alarcón Isco": 94849215,
-    "Ruibal": 714985,
-    "Navarro": 23133583,
-    "Pepelu": 83209920,
-    "Jesús Vázquez": 741584,
-    "Garcés": 699569,
-    "Pablo Ramón": 2375095,
-    "Sannadi": 698196,
-    "Antony": 45804563,
-    "El-Abdellaoui": 710801,
-    "Lago": 18403235,
-    "Valera": 20828562,
-    "Asencio": 755270,
-    "Buchanan": 10238081,
-    "Cucho": 22825690,
-    "Román": 4789134,
-    "Valou": 699514,
-    "Niño": 8319922,
-    "Rayane": 703333,
-    "Roberto": 52123358,
+    "Peries": 862772,
+    "Álex Santiago": 1470342,
+    "Guliashvili": 710188,
+    "Valentini": 782246,
+    "Marcos": 810646,
+    "Sazonov": 706545,
+    "Mangala": 3214464,
+    "Andrés García": 9507249,
+    "Pedro Felipe": 716961,
+    "Y. Diomande": 113800273,
+    "Sangante": 1144848,
+    "Grimaldo": 114907093,
+    "Mikel Rodriguez": 746382,
+    "Ede": 910139,
+    "Asp Jensen": 890416,
+    "Buonanotte": 872134,
+    "Fer Niño": 28976694,
+    "Zabiri": 90469745,
+    "Ure": 2973418,
+    "Drkusic": 829072,
+    "Angeliño": 1027719,
+    "Gulacsi": 14404602,
+    "Hartman": 1340690,
+    "Canales": 16056844,
+    "te Chupete": 3451907,
+    "Larrubia": 8649051,
+    "Hernández Yeremay": 24674593,
+    "Dumfries": 5477129,
+    "Cucurella": 53890312,
+    "Moscardo": 809561,
+    "Konaté": 41677671,
+    "Aubameyang": 81146806,
+    "Calatrava": 1047164,
+    "Hjulmand": 10511333,
+    "Bernardo Silva": 25633322,
+    "Amatucci": 5087624,
+    "De Haas": 2433334,
+    "Dieng": 750766,
+    "José Ángel": 699134,
+    "Adeyemi": 39376225,
+    "Bernal": 2405242,
+    "Francho": 793893,
+    "Tsitaishvili": 724403,
+    "Rodri": 76718291,
+    "Louis-Jean Johaneko": 737623,
+    "Gordon": 69549465,
+    "Abdelkarim Abdelkarim": 789977,
+    "Hugo Pérez": 706268,
+    "Kochorashvili": 1531381,
+    "Sato": 987429,
+    "Fariñas": 868565,
+    "Gerenabarrena": 1538861,
+    "Marc Santos": 701010,
+    "Guillén": 745547,
+    "Kang-In Lee": 60019563,
+    "Dubasin": 1332836,
+    "Ortiz": 712018,
+    "Bayindir": 717877,
+    "Faye": 741657,
+    "Kevin Sánchez": 701300,
+    "Barzic": 700165,
+    "Ponce": 711541,
+    "Padilla": 703576,
+    "Bigas": 752973,
+    "Hinojo": 1059206,
+    "Gorrotxategi": 1025540,
+    "Pathé Ciss": 12994406,
+    "Isi": 5577349,
+    "Nteka": 713015,
+    "Cárdenas": 724928,
+    "Unai López": 41285143,
+    "Álvaro García": 7707489,
+    "De Frutos": 23669610,
+    "Balliu": 702991,
+    "De Tomás": 716685,
+    "Dimitrievski": 16259345,
+    "Valentín": 899586,
+    "Lejeune": 18146149,
+    "Camello": 40817841,
+    "Courtois": 49105571,
+    "Carvajal": 4710553,
+    "Militão": 4057982,
+    "Bellingham": 166050543,
+    "Vinicius": 98682240,
+    "Ratiu": 18855348,
+    "Iker Muñoz": 784639,
+    "Camavinga": 7864338,
+    "Oroz": 3405472,
+    "Moleiro": 65760445,
+    "Valles": 42048610,
+    "Copete": 1555832,
+    "Maffeo": 2416878,
+    "Herrera": 7577800,
+    "Torró": 729442,
+    "Moncayola": 3807980,
+    "Kike Barja": 735779,
+    "Herrando": 727745,
+    "Areso": 996995,
+    "Aitor": 861787,
+    "Rubén G.": 22123176,
+    "Moi Gómez": 8125399,
+    "Budimir": 68464597,
+    "Ibáñez": 16805551,
+    "Mojica": 4932268,
+    "Catena": 19395110,
+    "Goes Rodrygo": 745547,
+    "Lunin": 725447,
+    "Bryan": 8231380,
+    "Marcão": 698728,
+    "Marrero": 708934,
+    "Urko": 919376,
+    "Dmitrovic": 8244584,
+    "Pedrosa": 2585926,
+    "Gudelj": 1711336,
+    "Mariano": 11969669,
+    "Manu Bueno": 700225,
+    "Turrientes": 1931093,
+    "Diakhaby": 795971,
+    "Canós": 697689,
+    "Oriol Rey": 927576,
+    "Duro": 1276937,
+    "Almeida": 722426,
+    "Rivero": 697604,
+    "Gayà": 4407029,
+    "Diego López": 710659,
+    "Le Normand": 4582949,
+    "Pacheco": 736725,
+    "Remiro": 13377022,
+    "Tchouaméni": 30455979,
+    "Ceballos": 5463166,
+    "Fran García": 16913684,
+    "Brahim": 1385761,
+    "Rüdiger": 13113309,
+    "Mendy": 699558,
+    "Güler": 157621216,
+    "Odriozola": 698413,
+    "Sadiq": 1121782,
+    "Aihen": 706090,
+    "Zubeldia": 2313317,
+    "Barrenetxea": 11489930,
+    "Marín": 706408,
+    "Oyarzabal": 53395962,
+    "Zakharyan": 702297,
+    "Kubo": 7144205,
+    "Olasagasti": 9488243,
+    "S. Cardona": 1545633,
+    "Villar": 6838599,
+    "Foulquier": 712802,
+    "Resurrección Koke": 10045228,
+    "Agirrezabala": 16098416,
+    "R. de Galarreta": 6824598,
+    "Yuri": 30321120,
+    "Villalibre": 820393,
+    "Prados": 705788,
+    "Egiluz": 696985,
+    "Lemar": 4594229,
+    "N. Williams": 96004801,
+    "Oblak": 38028776,
+    "M. Llorente": 52210132,
+    "Galán": 3542515,
+    "Barrios": 45137920,
+    "Riquelme": 8968767,
+    "Cancelo": 32761748,
+    "Balde": 2117279,
+    "Gavi": 3878218,
+    "Guruzeta": 1055164,
+    "I. Williams": 33885446,
+    "Raphinha": 183883716,
+    "Rebbach": 2249919,
+    "Abqar": 834909,
+    "Guevara": 702729,
+    "Blanco": 11733182,
+    "Rioja": 3298202,
+    "Tenaglia": 18971713,
+    "Kike García": 723791,
+    "Guridi": 1416654,
+    "Protesoni": 717976,
+    "Sancet": 22994277,
+    "Diallo": 701739,
+    "Adrián": 702011,
+    "Pubill": 37496771,
+    "Unai Simón": 32329532,
+    "Paredes": 17929012,
+    "Yeray": 1747625,
+    "Berenguer": 81383450,
+    "González Pedri": 97924062,
+    "A. Christensen": 2110319,
+    "Boyé": 25432692,
+    "Aleñá": 841272,
+    "Aspas": 1372323,
+    "Iván Villar": 701544,
+    "Swedberg": 1818163,
+    "Miguel": 721384,
+    "Sotelo": 709512,
+    "Djené": 7847764,
+    "Enes Ünal": 4827826,
+    "Carmona": 745150,
+    "U. Núñez": 1698531,
+    "Soria": 18799231,
+    "Diego Rico": 790877,
+    "Mayoral": 726135,
+    "Iglesias": 27419351,
+    "Arnau": 1900028,
+    "Iván Martín": 3671887,
+    "Eric Garcia": 44084421,
+    "Dotor": 2818125,
+    "Starfelt": 1207866,
+    "M. Alonso": 17233910,
+    "Guido": 8217992,
+    "F. de Jong": 15863396,
+    "Koundé": 12184141,
+    "Yamal": 155286282,
+    "Casadó": 2658987,
+    "Cubarsí": 50091033,
+    "Fermín": 134623286,
+    "Bellerín": 10738211,
+    "Abde": 60223994,
+    "Chust": 7208902,
+    "Ayoze": 18811708,
+    "Bartra": 45646757,
+    "Juan Cruz": 1009719,
+    "Marc Roca": 43900524,
+    "Alarcón Isco": 95877669,
+    "Ruibal": 713357,
+    "Navarro": 22899630,
+    "Pepelu": 83965652,
+    "Jesús Vázquez": 738892,
+    "Garcés": 698558,
+    "Pablo Ramón": 2326461,
+    "Sannadi": 697240,
+    "Antony": 44651826,
+    "El-Abdellaoui": 709341,
+    "Lago": 18201941,
+    "Valera": 20837609,
+    "Asencio": 752031,
+    "Buchanan": 10051821,
+    "Cucho": 23191113,
+    "Román": 4815278,
+    "Valou": 698505,
+    "Niño": 8273053,
+    "Rayane": 702171,
+    "Roberto": 52680110,
     "Yáñez": 702606,
-    "Otorbi": 749049,
-    "Berrocal": 708674,
-    "Jon Martín": 17950506,
-    "Aramburu": 4222486,
-    "Luiz Junior": 2932437,
-    "Logan Costa": 1135651,
-    "Fran Pérez": 701074,
-    "Lo Celso": 2912835,
-    "Córdoba": 716416,
-    "Szczesny": 732761,
-    "Alfon": 756482,
-    "Risco": 700358,
-    "Pelayo": 704538,
-    "Óskarsson": 5616222,
-    "Pau Navarro": 1202101,
-    "Etta Eyong": 2069685,
-    "Osambela": 700303,
+    "Otorbi": 746059,
+    "Berrocal": 707299,
+    "Jon Martín": 17859495,
+    "Aramburu": 4236247,
+    "Luiz Junior": 2863159,
+    "Logan Costa": 1206673,
+    "Fran Pérez": 700003,
+    "Lo Celso": 2840349,
+    "Córdoba": 714731,
+    "Szczesny": 730422,
+    "Alfon": 753194,
+    "Risco": 699315,
+    "Pelayo": 703328,
+    "Óskarsson": 5579680,
+    "Pau Navarro": 1180989,
+    "Etta Eyong": 2060963,
+    "Osambela": 699263,
     "D. Aguado": 774109,
-    "Hugo Álvarez": 3501087,
-    "Jutglà": 7745945,
-    "Huijsen": 73166236,
-    "Alexander-Arnold": 4865939,
-    "Castro Jonny": 8348177,
-    "Rincón": 2585464,
-    "Luiz Felipe": 729317,
-    "Hancko": 55147279,
-    "Martim Neto": 718157,
-    "Iván Romero": 5452923,
-    "Valentín Gómez": 3732341,
-    "Deossa": 9139872,
-    "Junior": 734183,
-    "Dituro": 14311586,
-    "Dolan": 5558739,
-    "Pablo Martínez": 2104335,
-    "Jorge Cabello": 701347,
-    "De la Fuente": 9478329,
-    "Fran González": 700294,
-    "Arguibide": 881222,
+    "Hugo Álvarez": 3470480,
+    "Jutglà": 7681145,
+    "Huijsen": 73506828,
+    "Alexander-Arnold": 4784501,
+    "Castro Jonny": 8364529,
+    "Rincón": 2624818,
+    "Luiz Felipe": 727116,
+    "Hancko": 54879201,
+    "Martim Neto": 716402,
+    "Iván Romero": 5433499,
+    "Valentín Gómez": 3686907,
+    "Deossa": 9443414,
+    "Junior": 731787,
+    "Dituro": 14117907,
+    "Dolan": 5495373,
+    "Pablo Martínez": 2075059,
+    "Jorge Cabello": 700265,
+    "De la Fuente": 9580358,
+    "Fran González": 699254,
+    "Arguibide": 872945,
     "Mariezkurrena": 677966,
-    "Castrín": 10808653,
-    "Aznou": 718288,
-    "Diatta": 699098,
-    "Pablo García": 2911055,
-    "Aguado": 848263,
-    "Requena": 943743,
-    "Youssef": 725671,
-    "Bambo": 703499,
-    "Febas": 3108998,
-    "Á. Núñez": 1133926,
-    "Santiago": 698985,
-    "Kumbulla": 750776,
-    "Iturbe": 701480,
-    "Javi Rodríguez": 5652569,
-    "Calero": 719893,
-    "Moriba": 21097014,
-    "Agoume": 29938258,
-    "Guedes": 25438946,
-    "Fort": 1316608,
-    "Fornals": 54596977,
-    "Juanmi": 699276,
-    "Joan Garcia": 46320335,
-    "Cabrera": 29699166,
-    "Puado": 1163629,
-    "Lozano": 846240,
-    "Durán": 1054497,
-    "Jofre": 704388,
-    "Edu Expósito": 50027656,
-    "El Hilali": 31737114,
-    "Rubén Sánchez": 699816,
-    "Batalla": 1841348,
-    "Fortuño": 7705743,
-    "Femenia": 747294,
-    "Hugo González": 2167465,
-    "Tárrega": 11092797,
-    "Comesaña": 4464092,
-    "Gerard": 8567127,
-    "Foyth": 4618842,
-    "Sörloth": 2006207,
-    "Baena": 111505573,
-    "Terrats": 12237168,
-    "Giuliano": 62964324,
-    "Denis Suárez": 1830342,
-    "Mandi": 4202651,
-    "Akhomach": 6138728,
-    "Altimira": 1238448,
-    "Manu Sánchez": 1105355,
-    "Raúl García": 768075,
-    "Kike Salas": 55196806,
-    "Pere Milla": 887900,
-    "Boyomo": 6747655,
-    "Jauregizar": 2140329,
-    "L. Sucic": 56260261,
-    "Álvaro": 747750,
-    "Novoa": 702212,
-    "Letácek": 700312,
-    "Uche": 990549,
-    "Alvarez": 98002041,
-    "Pedro Díaz": 746321,
-    "Leo Román": 15110994,
-    "Mario Martín": 781487,
-    "Olmo": 51575495,
-    "Musso": 753568,
-    "Toni Martinez": 5811568,
-    "Martín": 42160129,
-    "Natan": 51683067,
-    "Raul Moro": 2459665,
-    "Éder Sarabia": 858527,
-    "Bretones": 2294411,
-    "Mbappé": 182527686,
-    "Andrés Martín": 2079994,
-    "Ejuke": 2108260,
-    "Peque": 763092,
-    "Sergio Gómez": 7561506,
-    "Carreira": 4085984,
-    "Endrick": 1186103,
-    "Pépé": 19292706,
-    "Djaló": 703227,
-    "Rosier": 2283915,
-    "Mouriño": 4316030,
-    "Serrano": 701868,
-    "Raba": 737004,
-    "Conde": 725103,
-    "Danjuma": 3594586,
-    "Pape Gueye": 19727841,
-    "Losada": 718798
+    "Castrín": 10988357,
+    "Aznou": 716528,
+    "Diatta": 698106,
+    "Pablo García": 2843350,
+    "Aguado": 841304,
+    "Requena": 946085,
+    "Youssef": 723616,
+    "Bambo": 702331,
+    "Febas": 3061603,
+    "Á. Núñez": 1115541,
+    "Santiago": 697997,
+    "Kumbulla": 747717,
+    "Iturbe": 700392,
+    "Javi Rodríguez": 5593149,
+    "Calero": 718069,
+    "Moriba": 21098587,
+    "Agoume": 30669952,
+    "Guedes": 25273859,
+    "Fort": 1293490,
+    "Fornals": 53334920,
+    "Juanmi": 698277,
+    "Joan Garcia": 46633130,
+    "Cabrera": 30158534,
+    "Puado": 1157981,
+    "Lozano": 854866,
+    "Durán": 1050830,
+    "Jofre": 703184,
+    "Edu Expósito": 49766706,
+    "El Hilali": 31020199,
+    "Rubén Sánchez": 698795,
+    "Batalla": 1797202,
+    "Fortuño": 7793140,
+    "Femenia": 744374,
+    "Hugo González": 2129071,
+    "Tárrega": 11383797,
+    "Comesaña": 4451441,
+    "Gerard": 8452527,
+    "Foyth": 4569757,
+    "Sörloth": 1956170,
+    "Baena": 108938547,
+    "Terrats": 11947009,
+    "Giuliano": 63472341,
+    "Denis Suárez": 1849590,
+    "Mandi": 4188880,
+    "Akhomach": 6058627,
+    "Altimira": 1229352,
+    "Manu Sánchez": 1088112,
+    "Raúl García": 764324,
+    "Kike Salas": 56162792,
+    "Pere Milla": 887090,
+    "Boyomo": 6766713,
+    "Jauregizar": 2097429,
+    "L. Sucic": 57374140,
+    "Álvaro": 744812,
+    "Novoa": 701095,
+    "Letácek": 699271,
+    "Uche": 977899,
+    "Alvarez": 97811109,
+    "Pedro Díaz": 744559,
+    "Leo Román": 14939295,
+    "Mario Martín": 777199,
+    "Olmo": 52366062,
+    "Musso": 750397,
+    "Toni Martinez": 5949490,
+    "Martín": 42257255,
+    "Natan": 50349246,
+    "Raul Moro": 2556006,
+    "Éder Sarabia": 851158,
+    "Bretones": 2238987,
+    "Mbappé": 181829313,
+    "Andrés Martín": 2026773,
+    "Ejuke": 2132050,
+    "Peque": 759540,
+    "Sergio Gómez": 7546418,
+    "Carreira": 4045278,
+    "Endrick": 1165631,
+    "Pépé": 19090725,
+    "Djaló": 702070,
+    "Rosier": 2356230,
+    "Mouriño": 4364135,
+    "Serrano": 700765,
+    "Raba": 734496,
+    "Conde": 723071,
+    "Danjuma": 3689303,
+    "Pape Gueye": 20142851,
+    "Losada": 717018
   },
   "puntos": {
     "R. de Galarreta": 56,
@@ -1427,27 +1427,27 @@
     "Fort": 19,
     "Marín": 3,
     "Dani Díaz": 0,
-    "Guridi": 32,
-    "Vlachodimos": 87,
-    "Agoume": 71,
+    "Guridi": 34,
+    "Vlachodimos": 96,
+    "Agoume": 78,
     "Carmona": 8,
-    "Kike Salas": 82,
-    "Peque": 31,
+    "Kike Salas": 92,
+    "Peque": 33,
     "Manu Bueno": 11,
     "Fran González": 0,
-    "Ejuke": 57,
-    "Suazo": 68,
+    "Ejuke": 59,
+    "Suazo": 75,
     "Guillén": 2,
-    "Castrín": 62,
+    "Castrín": 71,
     "Sierra": 49,
     "Julio Díaz": 6,
     "Sangante": 18,
     "Ure": 35,
-    "Kochorashvili": 36,
+    "Kochorashvili": 42,
     "Alfon": 7,
-    "Félix Correia": 84,
-    "Fofana": 82,
-    "Stassin": 37,
+    "Félix Correia": 89,
+    "Fofana": 86,
+    "Stassin": 43,
     "Marcão": 0,
     "Gayà": 48,
     "Dimitrievski": 103,
@@ -1476,30 +1476,30 @@
     "t Elliott": 8,
     "Blázquez": 2,
     "Copete": 35,
-    "Bigas": 6,
-    "Ferrández Josan": 15,
+    "Bigas": 8,
+    "Ferrández Josan": 21,
     "Ponce": 6,
-    "Villar": 55,
-    "Tete Morente": 42,
-    "Fer Niño": 77,
-    "Valera": 72,
-    "Chust": 59,
-    "Dituro": 80,
+    "Villar": 60,
+    "Tete Morente": 48,
+    "Fer Niño": 81,
+    "Valera": 78,
+    "Chust": 66,
+    "Dituro": 92,
     "Iturbe": 0,
-    "Aguado": 23,
+    "Aguado": 29,
     "Buonanotte": 26,
-    "Sangaré": 45,
-    "Martim Neto": 37,
+    "Sangaré": 55,
+    "Martim Neto": 42,
     "Barzic": 6,
     "Ali Houary": 2,
-    "Redondo": 58,
+    "Redondo": 61,
     "Cepeda": 61,
-    "Morcillo": 45,
-    "Diangana": 16,
-    "Osorio": 22,
+    "Morcillo": 47,
+    "Diangana": 18,
+    "Osorio": 24,
     "Lemar": 50,
     "Rubén Sánchez": 22,
-    "Revivo": 70,
+    "Revivo": 76,
     "Lomónaco": 0,
     "Bambo": 0,
     "Gerard": 51,
@@ -2111,148 +2111,148 @@
   },
   "tendencias": {
     "Sivera": [
-      -240751,
-      -466529,
-      -678047,
-      -1619657,
-      -2945748,
-      -8759299
+      -240886,
+      -481637,
+      -707415,
+      -1664956,
+      -2836988,
+      -8735668
     ],
     "Cubo": [
-      -1721,
-      -2529,
-      -3638,
-      1347,
-      17935,
-      82400
+      -1020,
+      -2741,
+      -3549,
+      -730,
+      12389,
+      79018
     ],
     "Lookman": [
-      -239231,
-      -482038,
-      -729655,
-      -1736569,
-      -3731514,
-      -9491003
+      -227247,
+      -466478,
+      -709285,
+      -1702929,
+      -3666593,
+      -9305488
     ],
     "Vargas": [
-      -1792,
-      -2674,
-      -3860,
-      784,
-      16623,
-      78312
+      -1088,
+      -2880,
+      -3762,
+      -1270,
+      11129,
+      75094
     ],
     "Sangaré": [
-      -13538,
-      -33905,
-      -58366,
-      -51878,
-      131569,
-      -54435
+      -10893,
+      -24431,
+      -44798,
+      -92828,
+      133693,
+      -54613
     ],
     "Antañón": [
-      -1827,
-      -2744,
-      -3967,
-      510,
-      15986,
-      76324
+      -1121,
+      -2948,
+      -3865,
+      -1533,
+      10518,
+      73186
     ],
     "Ochieng": [
-      -7689,
-      -14713,
-      -22297,
-      -46026,
-      -92479,
-      -261765
+      -6749,
+      -14438,
+      -21462,
+      -46208,
+      -93609,
+      -251380
     ],
     "Morcillo": [
-      -15423,
-      -36336,
-      -59408,
-      -130999,
-      -179871,
-      -284709
+      -13417,
+      -28840,
+      -49753,
+      -133850,
+      -191563,
+      -294040
     ],
     "Fidalgo": [
-      -2707,
-      -4542,
-      -6720,
-      -6479,
-      -306,
-      25542
+      -1966,
+      -4673,
+      -6508,
+      -8242,
+      -5122,
+      24435
     ],
     "Quagliata": [
-      70899,
-      131216,
-      200546,
-      269864,
-      -82385,
-      -567130
+      56638,
+      127537,
+      187854,
+      376718,
+      4445,
+      -470737
     ],
     "Loureiro": [
-      3709,
-      -3746,
-      -7688,
-      -46470,
-      -33803,
-      442558
+      -273,
+      3436,
+      -4019,
+      -40493,
+      -44527,
+      404345
     ],
     "Noubi": [
-      -57363,
-      -118539,
-      -183396,
-      -443623,
-      -928811,
-      -2361022
+      -52654,
+      -110017,
+      -171193,
+      -433482,
+      -924222,
+      -2294314
     ],
     "Comas": [
-      -1747,
-      -2582,
-      -3719,
-      1141,
-      17455,
-      80900
+      -1045,
+      -2792,
+      -3627,
+      -927,
+      11928,
+      77578
     ],
     "Tete Morente": [
-      -41644,
-      -85980,
-      -132697,
-      -317597,
-      -668992,
-      -1587981
+      -38317,
+      -79961,
+      -124297,
+      -313384,
+      -661619,
+      -1554563
     ],
     "Koski": [
-      -77427,
-      -242516,
-      -295865,
-      457537,
-      510417,
-      -4934224
+      -112171,
+      -189598,
+      -354687,
+      -47688,
+      841332,
+      -4487291
     ],
     "Ximo": [
-      -26763,
-      -53655,
-      -81935,
-      -197438,
-      -445041,
-      -1171161
+      -25059,
+      -51822,
+      -78714,
+      -191563,
+      -432398,
+      -1139279
     ],
     "Burcio": [
-      -1850,
-      -2791,
-      -4038,
-      331,
-      15568,
-      75020
+      -1142,
+      -2992,
+      -3933,
+      -1704,
+      10117,
+      71934
     ],
     "Julio Díaz": [
-      -1660,
-      -2405,
-      -3448,
-      1828,
-      19056,
-      85887
+      -962,
+      -2622,
+      -3367,
+      -268,
+      13465,
+      82366
     ],
     "Álex Sánchez": [
       0,
@@ -2263,92 +2263,92 @@
       0
     ],
     "Freeman": [
-      162691,
-      302322,
-      464760,
-      852043,
-      1071377,
-      -198451
+      115882,
+      278573,
+      418204,
+      872758,
+      1175420,
+      -51440
     ],
     "Satriano": [
-      -232378,
-      -505419,
-      -807853,
-      -1703781,
-      -2833489,
-      -4431590
+      -165355,
+      -397733,
+      -670774,
+      -1751891,
+      -2872939,
+      -4681327
     ],
     "Romero": [
-      -121728,
-      -282326,
-      -445862,
-      -241398,
-      -313963,
-      -4825608
+      -79288,
+      -201016,
+      -361614,
+      -483986,
+      -296454,
+      -4447743
     ],
     "Boselli": [
-      -3917,
-      -7013,
-      -10505,
-      -5272,
-      17999,
-      54890
+      -3129,
+      -7046,
+      -10142,
+      -17469,
+      12450,
+      51115
     ],
     "Ángel Pérez": [
-      1078595,
-      2331041,
-      3781177,
-      9308952,
-      18295688,
-      18785183
+      927562,
+      2006157,
+      3258603,
+      8991311,
+      18715083,
+      20330221
     ],
     "Thiago": [
-      4210,
-      -414,
-      -6339,
-      -55349,
-      -117419,
-      -274767
+      6798,
+      11008,
+      6384,
+      -36272,
+      -110125,
+      -255240
     ],
     "Cepeda": [
-      -44170,
-      -94681,
-      -146752,
-      -332073,
-      -532979,
-      -378449
+      -43752,
+      -87922,
+      -138433,
+      -338623,
+      -573323,
+      -447794
     ],
     "Barcia": [
-      -1968,
-      -3032,
-      -4408,
-      -609,
-      13378,
-      68195
+      -1256,
+      -3224,
+      -4288,
+      -2607,
+      8015,
+      65382
     ],
     "Cestero": [
-      -1734,
-      -2556,
-      -3679,
-      1241,
-      17687,
-      81619
+      -1033,
+      -2767,
+      -3589,
+      -831,
+      12151,
+      78269
     ],
     "Eriksson": [
-      -2737,
-      -4604,
-      -6816,
-      -6723,
-      -874,
-      23764
+      -1996,
+      -4733,
+      -6600,
+      -8477,
+      -5668,
+      22728
     ],
     "Rafa Rodríguez": [
-      -4978,
-      -9179,
-      -13822,
-      -24512,
-      -42337,
-      -105467
+      -4147,
+      -9125,
+      -13326,
+      -25554,
+      -45472,
+      -101334
     ],
     "Ochoa": [
       0,
@@ -2359,108 +2359,108 @@
       0
     ],
     "Enríquez": [
-      -1796,
-      -2682,
-      -3872,
-      752,
-      16550,
-      78082
+      -1092,
+      -2888,
+      -3774,
+      -1301,
+      11059,
+      74873
     ],
     "Joaquín": [
-      -12449,
-      -24432,
-      -37181,
-      -83816,
-      -180558,
-      -536303
+      -11318,
+      -23767,
+      -35750,
+      -82485,
+      -178164,
+      -514936
     ],
     "Lobete": [
-      -1771,
-      -2630,
-      -3792,
-      954,
-      17020,
-      79546
+      -1067,
+      -2838,
+      -3697,
+      -1106,
+      11511,
+      76279
     ],
     "Jauregi": [
-      -1964,
-      -3024,
-      -4395,
-      -576,
-      13454,
-      68432
+      -1252,
+      -3216,
+      -4276,
+      -2575,
+      8088,
+      65610
     ],
     "Haitam": [
-      -1646,
-      -2375,
-      -3402,
-      1945,
-      19331,
-      86751
+      -947,
+      -2593,
+      -3322,
+      -155,
+      13730,
+      83196
     ],
     "Merino": [
-      -7980,
-      -15307,
-      -23207,
-      -48337,
-      -97866,
-      -278553
+      -7028,
+      -15008,
+      -22335,
+      -48426,
+      -98780,
+      -267496
     ],
     "Mantilla": [
-      -3379,
-      -5914,
-      -8822,
-      -11816,
-      -12743,
-      -13223
+      -2611,
+      -5990,
+      -8525,
+      -13365,
+      -17061,
+      -12779
     ],
     "Sainz-Maza": [
-      -1762,
-      -2612,
-      -3765,
-      1022,
-      17180,
-      80044
+      -1059,
+      -2821,
+      -3671,
+      -1041,
+      11664,
+      76757
     ],
     "Hernando": [
-      -4366,
-      -7929,
-      -11907,
-      -19648,
-      -30999,
-      -70131
+      -3559,
+      -7925,
+      -11488,
+      -20885,
+      -34588,
+      -67411
     ],
     "Salinas": [
-      -16556,
-      -43513,
-      -73331,
-      -131838,
-      -100699,
-      -586649
+      -13057,
+      -29613,
+      -56570,
+      -164643,
+      -98622,
+      -557680
     ],
     "Maguette": [
-      -3694,
-      -6556,
-      -9804,
-      -14309,
-      -18554,
-      -31335
+      -2913,
+      -6607,
+      -9469,
+      -15759,
+      -22640,
+      -30167
     ],
     "Sergio Martínez": [
-      -2960,
-      -5057,
-      -7509,
-      -8481,
-      -4972,
-      11001
+      -2208,
+      -5168,
+      -7265,
+      -10164,
+      -9601,
+      10476
     ],
     "Lorenzo": [
-      -109522,
-      -228043,
-      -357760,
-      -808585,
-      -1622874,
-      -3327888
+      -83992,
+      -193514,
+      -312035,
+      -800481,
+      -1628729,
+      -3277382
     ],
     "Moussa": [
       0,
@@ -2471,132 +2471,132 @@
       0
     ],
     "Noé Carrillo": [
-      -2326,
-      -3763,
-      -5527,
-      -3451,
-      6752,
-      47542
+      -1600,
+      -3926,
+      -5363,
+      -5335,
+      1653,
+      45555
     ],
     "Eddahchouri Eddahchouri": [
-      -2371,
-      -3857,
-      -5672,
-      -3818,
-      5896,
-      44872
+      -1644,
+      -4015,
+      -5501,
+      -5687,
+      832,
+      42992
     ],
     "Riki": [
-      -2235,
-      -3577,
-      -5242,
-      -2725,
-      8445,
-      52821
+      -1512,
+      -3747,
+      -5089,
+      -4638,
+      3279,
+      50623
     ],
     "Villares": [
-      -3209,
-      -5568,
-      -8292,
-      -10471,
-      -9610,
-      -3463
+      -2449,
+      -5658,
+      -8017,
+      -12074,
+      -14054,
+      -3410
     ],
     "Mella": [
-      -3535,
-      -6233,
-      -9310,
-      -13057,
-      -15636,
-      -22244
+      -2762,
+      -6297,
+      -8995,
+      -14557,
+      -19839,
+      -21440
     ],
     "Mario": [
-      -508731,
-      -1177992,
-      -1899130,
-      -4924500,
-      -11236183,
-      -7355086
+      -404064,
+      -912795,
+      -1582056,
+      -4635926,
+      -10818283,
+      -9189839
     ],
     "Luismi": [
-      -123816,
-      -263256,
-      -409356,
-      -938734,
-      -1786245,
-      -3773807
+      -119992,
+      -243808,
+      -383248,
+      -940856,
+      -1824688,
+      -3731826
     ],
     "Bil Nsongo": [
-      -110581,
-      -231749,
-      -366272,
-      -871937,
-      -1709459,
-      -59926
+      -86729,
+      -197310,
+      -318478,
+      -873726,
+      -1675926,
+      -423775
     ],
     "Osorio": [
-      -2108,
-      -3320,
-      -4849,
-      -1730,
-      10762,
-      60038
+      -1392,
+      -3500,
+      -4712,
+      -3683,
+      5503,
+      57551
     ],
     "Pastor": [
-      -1631,
-      -2345,
-      -3356,
-      2062,
-      19602,
-      87596
+      -933,
+      -2564,
+      -3278,
+      -43,
+      13990,
+      84007
     ],
     "Herrero": [
-      -188435,
-      -402761,
-      -632093,
-      -1449005,
-      -2876454,
-      -6106923
+      -180577,
+      -369012,
+      -583338,
+      -1445509,
+      -2864547,
+      -6021592
     ],
     "Carlos López": [
-      -1635,
-      -2351,
-      -3366,
-      2035,
-      19542,
-      87406
+      -936,
+      -2571,
+      -3287,
+      -68,
+      13932,
+      83825
     ],
     "Puga": [
-      -9097,
-      -17586,
-      -26698,
-      -57201,
-      -118527,
-      -340666
+      -8100,
+      -17197,
+      -25686,
+      -56935,
+      -118614,
+      -327124
     ],
     "Murillo": [
-      -2225,
-      -3557,
-      -5212,
-      -2651,
-      8618,
-      53355
+      -1503,
+      -3728,
+      -5060,
+      -4567,
+      3445,
+      51136
     ],
     "Galilea": [
-      -24513,
-      -49061,
-      -74899,
-      -179576,
-      -403753,
-      -1033739
+      -22899,
+      -47412,
+      -71960,
+      -174415,
+      -392431,
+      -1009125
     ],
     "Recio": [
-      -38189,
-      -79941,
-      -124520,
-      -293768,
-      -566876,
-      -1306326
+      -36879,
+      -75068,
+      -116820,
+      -294272,
+      -578234,
+      -1275337
     ],
     "Montes": [
       0,
@@ -2607,36 +2607,36 @@
       0
     ],
     "Iñigo Vicente": [
-      -145087,
-      -357994,
-      -549256,
-      -294279,
-      1689903,
-      -2085756
+      -102647,
+      -247734,
+      -460641,
+      -635525,
+      1661186,
+      -1838161
     ],
     "Blázquez": [
-      -1892,
-      -2877,
-      -4171,
-      14781,
-      72565,
-      0
+      -1183,
+      -3075,
+      -4060,
+      -2029,
+      9362,
+      69578
     ],
     "Davinchi": [
-      -2972,
-      -5082,
-      -7548,
-      -8581,
-      -5204,
-      10272
+      -2220,
+      -5192,
+      -7302,
+      -10260,
+      -9824,
+      9776
     ],
     "Veiga": [
-      -342640,
-      -687301,
-      -1044687,
-      -2509322,
-      -4758796,
-      -7671255
+      -328289,
+      -670929,
+      -1015590,
+      -2453955,
+      -4964481,
+      -7803697
     ],
     "Corralejo": [
       0,
@@ -2647,236 +2647,236 @@
       0
     ],
     "Nacho Pérez": [
-      -5727,
-      -13124,
-      -26899,
-      -50176,
-      20996,
-      316731
+      -3743,
+      -9470,
+      -16867,
+      -61963,
+      6085,
+      286851
     ],
     "Sierra": [
-      -97597,
-      -192632,
-      -294771,
-      -726896,
-      -1555771,
-      -4128955
+      -93852,
+      -191449,
+      -286484,
+      -706973,
+      -1532090,
+      -4015565
     ],
     "Suazo": [
-      283677,
-      562284,
-      821938,
-      1075848,
-      2108003,
-      3854767
+      213539,
+      497216,
+      775823,
+      1191702,
+      2159462,
+      3928102
     ],
     "Echegoyen": [
-      -1719,
-      -2524,
-      -3630,
-      1364,
-      17974,
-      82520
+      -1018,
+      -2737,
+      -3542,
+      -713,
+      12426,
+      79134
     ],
     "Ryan": [
-      -153179,
-      -335135,
-      -525837,
-      -1224247,
-      -2296847,
-      -3670665
+      -171472,
+      -324651,
+      -506607,
+      -1235047,
+      -2266889,
+      -3809148
     ],
     "Vlachodimos": [
-      -200194,
-      -416646,
-      -638638,
-      -1498254,
-      -2762665,
-      -6689008
+      -202235,
+      -402429,
+      -618881,
+      -1504267,
+      -2723471,
+      -6645333
     ],
     "Oluwaseyi": [
-      27084,
-      44073,
-      61345,
-      112105,
-      191436,
-      279088
+      26168,
+      53252,
+      70241,
+      115371,
+      201714,
+      306130
     ],
     "Riedel": [
-      74754,
-      153782,
-      217025,
-      404540,
-      134889,
-      -718062
+      79991,
+      154745,
+      233773,
+      465023,
+      268526,
+      -554482
     ],
     "Carlos Soler": [
-      -473203,
-      -1146522,
-      -2013274,
-      -5563715,
-      -11568910,
-      -4422758
+      -290728,
+      -763931,
+      -1437250,
+      -5031885,
+      -11312191,
+      -5307889
     ],
     "Cardoso": [
-      -1801,
-      -2692,
-      -3887,
-      714,
-      16461,
-      77803
+      -1096,
+      -2897,
+      -3788,
+      -1337,
+      10974,
+      74606
     ],
     "Ferrández Josan": [
-      -1886,
-      -2866,
-      -4154,
-      37,
-      14884,
-      72885
+      -1178,
+      -3064,
+      -4044,
+      -1987,
+      9460,
+      69884
     ],
     "Mendoza": [
-      -2348,
-      -3809,
-      -5598,
-      -3630,
-      6336,
-      46245
+      -1622,
+      -3970,
+      -5431,
+      -5508,
+      1254,
+      44310
     ],
     "Mikautadze": [
-      1188086,
-      2493070,
-      3906882,
-      8897480,
-      12798832,
-      5512026
+      1054940,
+      2243026,
+      3548010,
+      8940487,
+      14001797,
+      6926100
     ],
     "Víctor García": [
-      -2337,
-      -3785,
-      -5561,
-      -3536,
-      6556,
-      46931
+      -1610,
+      -3947,
+      -5395,
+      -5417,
+      1465,
+      44969
     ],
     "Redondo": [
-      -18821,
-      -51733,
-      -87719,
-      -145744,
-      171006,
-      1503786
+      -11906,
+      -30727,
+      -63639,
+      -170464,
+      67401,
+      1402027
     ],
     "Rego": [
-      -3702,
-      -6574,
-      -9833,
-      -14384,
-      -18730,
-      -31883
+      -2922,
+      -6624,
+      -9496,
+      -15831,
+      -22809,
+      -30693
     ],
     "Esquivel": [
-      -1782,
-      -2652,
-      -3826,
-      870,
-      16825,
-      78939
+      -1077,
+      -2859,
+      -3729,
+      -1187,
+      11324,
+      75696
     ],
     "Ali Houary": [
-      -2443,
-      -4002,
-      -5893,
-      -4379,
-      4589,
-      40798
+      -1712,
+      -4155,
+      -5714,
+      -6226,
+      -423,
+      39081
     ],
     "Gorosabel": [
-      -2494,
-      -4108,
-      -6056,
-      -4793,
-      3624,
-      37784
+      -1762,
+      -4256,
+      -5870,
+      -6623,
+      -1349,
+      36188
     ],
     "Joselu": [
-      -1769,
-      -2627,
-      -3788,
-      966,
-      17050,
-      79640
+      -1066,
+      -2835,
+      -3693,
+      -1095,
+      11539,
+      76369
     ],
     "Campos Cuñat Campos": [
-      -1880,
-      -2853,
-      -4135,
-      83,
-      14988,
-      73211
+      -1173,
+      -3053,
+      -4026,
+      -1943,
+      9560,
+      70197
     ],
     "Toljan": [
-      -4342,
-      -7879,
-      -11831,
-      -19455,
-      -30549,
-      -68728
+      -3535,
+      -7877,
+      -11414,
+      -20699,
+      -34155,
+      -66064
     ],
     "Carlos Espí": [
-      -66391,
-      -143861,
-      -214935,
-      -498006,
-      -990005,
-      -2824758
+      -48478,
+      -114869,
+      -192339,
+      -493711,
+      -982497,
+      -2706019
     ],
     "Cortés": [
-      -1785,
-      -2660,
-      -3838,
-      837,
-      16746,
-      78692
+      -1081,
+      -2866,
+      -3741,
+      -1218,
+      11248,
+      75460
     ],
     "Vertrouwd": [
-      -1950,
-      -2995,
-      -4351,
-      -464,
-      13713,
-      69239
+      -1239,
+      -3189,
+      -4234,
+      -2468,
+      8336,
+      66384
     ],
     "Becerra": [
-      -1827,
-      -2744,
-      -3967,
-      510,
-      15986,
-      76324
+      -1121,
+      -2948,
+      -3865,
+      -1533,
+      10518,
+      73186
     ],
     "Radu": [
-      -544517,
-      -1154925,
-      -1758744,
-      -4275637,
-      -8685272,
-      -15925740
+      -513313,
+      -1057830,
+      -1668238,
+      -4081825,
+      -8673696,
+      -16047217
     ],
     "Rueda": [
-      -45500,
-      -106850,
-      -176525,
-      -451419,
-      -906336,
-      -1690184
+      -34824,
+      -80324,
+      -141674,
+      -422468,
+      -898102,
+      -1683104
     ],
     "Diangana": [
-      -1912,
-      -2918,
-      -4233,
-      -165,
-      14411,
-      71412
+      -1203,
+      -3115,
+      -4121,
+      -2181,
+      9006,
+      68470
     ],
     "Selton": [
       0,
@@ -2887,52 +2887,52 @@
       0
     ],
     "Marchal": [
-      -1847,
-      -2785,
-      -4030,
-      351,
-      15613,
-      75159
+      -1140,
+      -2987,
+      -3925,
+      -1685,
+      10160,
+      72068
     ],
     "Carrera": [
-      -1781,
-      -2652,
-      -3826,
-      868,
-      16819,
-      78918
+      -1078,
+      -2859,
+      -3730,
+      -1189,
+      11317,
+      75676
     ],
     "Carlos Macià": [
-      9268,
-      10686,
-      6320,
-      -4577,
-      -32564,
-      48708
+      10562,
+      19830,
+      21248,
+      5892,
+      -19128,
+      50856
     ],
     "Unai Santos": [
-      -1738,
-      -2564,
-      -3691,
-      1209,
-      17615,
-      81400
+      -1036,
+      -2774,
+      -3600,
+      -861,
+      12082,
+      78059
     ],
     "Oláiz": [
-      -1712,
-      -2510,
-      -3609,
-      1419,
-      18105,
-      82933
+      -1011,
+      -2723,
+      -3521,
+      -660,
+      12552,
+      79530
     ],
     "Aitor Mañas": [
-      -1688,
-      -2460,
-      -3532,
-      1615,
-      18562,
-      84351
+      -987,
+      -2675,
+      -3447,
+      -472,
+      12991,
+      80892
     ],
     "Hierro": [
       0,
@@ -2943,52 +2943,52 @@
       0
     ],
     "Alemão": [
-      -3170,
-      -5488,
-      -8170,
-      -10159,
-      -8883,
-      -1200
+      -2411,
+      -5581,
+      -7899,
+      -11775,
+      -13356,
+      -1237
     ],
     "Laporte": [
-      911117,
-      1534540,
-      2236339,
-      2425009,
-      -109475,
-      -2111072
+      832875,
+      1743992,
+      2367415,
+      3521128,
+      964677,
+      -863746
     ],
     "Livakovic": [
-      -12574,
-      -24686,
-      -37570,
-      -84803,
-      -182861,
-      -543486
+      -11438,
+      -24012,
+      -36124,
+      -83433,
+      -180375,
+      -521832
     ],
     "Javier Hernández": [
-      424079,
-      807651,
-      1178460,
-      1918961,
-      -411034,
-      -4709131
+      439891,
+      863970,
+      1247542,
+      2542366,
+      249906,
+      -4035978
     ],
     "Adam Boayar": [
-      -2635,
-      -4396,
-      -6497,
-      -5914,
-      1011,
-      29644
+      -1898,
+      -4533,
+      -6294,
+      -7700,
+      -3858,
+      28373
     ],
     "Bardghji": [
-      -2569,
-      -4259,
-      -6288,
-      -5383,
-      2250,
-      33508
+      -1834,
+      -4403,
+      -6093,
+      -7190,
+      -2669,
+      32082
     ],
     "Taufik": [
       0,
@@ -3007,436 +3007,436 @@
       0
     ],
     "Ballestero": [
-      1154,
-      3342,
-      5354,
-      24175,
-      28448,
-      28448
+      1741,
+      2895,
+      5083,
+      21186,
+      30189,
+      30189
     ],
     "Espart": [
-      -487783,
-      -1000890,
-      -1507569,
-      -3542966,
-      -7789401,
-      -21138306
+      -454356,
+      -942139,
+      -1455246,
+      -3447688,
+      -7596792,
+      -20534905
     ],
     "Beitia": [
-      -1688,
-      -2461,
-      -3533,
-      1612,
-      18553,
-      84321
+      -988,
+      -2676,
+      -3449,
+      -475,
+      12982,
+      80863
     ],
     "Arana": [
-      -1775,
-      -2637,
-      -3804,
-      924,
-      16948,
-      79322
+      -1071,
+      -2846,
+      -3708,
+      -1135,
+      11442,
+      76064
     ],
     "Ugrinic": [
-      -11489,
-      -22471,
-      -34179,
-      -76194,
-      -162794,
-      -480940
+      -10107,
+      -21596,
+      -32578,
+      -74879,
+      -160821,
+      -461498
     ],
     "Félix Correia": [
-      474213,
-      969458,
-      1480783,
-      3543468,
-      6809129,
-      13488132
+      464673,
+      938886,
+      1434131,
+      3473621,
+      6942687,
+      13426367
     ],
     "Revivo": [
-      -36919,
-      -105108,
-      -185653,
-      -162663,
-      1272111,
-      5588005
+      -38422,
+      -75341,
+      -143530,
+      -265484,
+      948492,
+      5240504
     ],
     "Iván Azón": [
-      -28581,
-      -57367,
-      -87620,
-      -211874,
-      -472359,
-      -1279854
+      -26805,
+      -55386,
+      -84172,
+      -205421,
+      -464077,
+      -1240893
     ],
     "Ratkov": [
-      -5077,
-      -9380,
-      -14130,
-      -25293,
-      -44155,
-      -111138
+      -4241,
+      -9318,
+      -13621,
+      -26303,
+      -47217,
+      -106777
     ],
     "Del Castillo": [
-      -19559,
-      -38949,
-      -59414,
-      -140264,
-      -312127,
-      -944285
+      -18145,
+      -37704,
+      -57094,
+      -136676,
+      -304470,
+      -907817
     ],
     "Aarón": [
-      -4544,
-      -8293,
-      -12465,
-      -17818,
-      -29979,
-      -72119
+      -3730,
+      -8274,
+      -12023,
+      -22245,
+      -33608,
+      -69319
     ],
     "Belocian": [
-      11372,
-      20229,
-      31445,
-      62628,
-      137624,
-      26871
+      7897,
+      19269,
+      28126,
+      57527,
+      142019,
+      47327
     ],
     "Mujaid": [
-      -30015,
-      -65419,
-      -102184,
-      -241468,
-      -428168,
-      -544730
+      -24740,
+      -54755,
+      -90159,
+      -239953,
+      -442778,
+      -554958
     ],
     "t Elliott": [
-      -35628,
-      -71754,
-      -109653,
-      -261119,
-      -589778,
-      -1561113
+      -33569,
+      -69197,
+      -105323,
+      -255918,
+      -577614,
+      -1518817
     ],
     "Cáceres": [
-      -16780,
-      -39867,
-      -65264,
-      -162172,
-      -328389,
-      -638227
+      -19639,
+      -36419,
+      -59506,
+      -167030,
+      -336979,
+      -645007
     ],
     "Fofana": [
-      910059,
-      1608057,
-      2425754,
-      5421567,
-      9984777,
-      7076882
+      804460,
+      1714519,
+      2412517,
+      5497442,
+      10742028,
+      8271866
     ],
     "Lomónaco": [
-      -10255,
-      -19953,
-      -30322,
-      -66402,
-      -139972,
-      -409806
+      -9213,
+      -19468,
+      -29166,
+      -65768,
+      -139202,
+      -393499
     ],
     "Audero": [
-      -18396,
-      -39871,
-      -46658,
-      -49064,
-      -29712,
-      -584107
+      -20804,
+      -39200,
+      -60675,
+      -75621,
+      -8437,
+      -564843
     ],
     "Stassin": [
-      14140,
-      5203,
-      -23121,
-      -262985,
-      -683184,
-      -1744501
+      16585,
+      30725,
+      21788,
+      -216083,
+      -619373,
+      -1635606
     ],
     "Jorge Domínguez": [
-      -3866,
-      -6907,
-      -10342,
-      -15674,
-      -21735,
-      -41255
+      -3078,
+      -6944,
+      -9985,
+      -17069,
+      -25694,
+      -39690
     ],
     "A. Traoré": [
-      -81520,
-      -169401,
-      -259434,
-      -589816,
-      -1174686,
-      -2198738
+      -72904,
+      -154424,
+      -242305,
+      -598840,
+      -1175045,
+      -2221289
     ],
     "Gabriel Jesús": [
-      -178588,
-      -421279,
-      -710845,
-      -1693230,
-      -4055789,
-      -10511888
+      -127974,
+      -306562,
+      -549253,
+      -1645648,
+      -3867493,
+      -10168845
     ],
     "Driouech": [
-      -4872,
-      -8961,
-      -13488,
-      -23660,
-      -40349,
-      -99271
+      -4044,
+      -8916,
+      -13005,
+      -24736,
+      -43564,
+      -95386
     ],
     "El Jmili Nizar": [
-      -2093,
-      -3288,
-      -4800,
-      -1603,
-      11058,
-      60960
+      -1377,
+      -3470,
+      -4665,
+      -3562,
+      5787,
+      58436
     ],
     "Parrott": [
-      -76641,
-      -190037,
-      -284376,
-      -877363,
-      -2113288,
-      -4570861
+      -67352,
+      -143993,
+      -257389,
+      -788004,
+      -2029578,
+      -4437562
     ],
     "Ndukwe": [
-      -13726,
-      -27038,
-      -41172,
-      -93947,
-      -204173,
-      -251639
+      -12544,
+      -26270,
+      -39582,
+      -92212,
+      -200835,
+      -269386
     ],
     "Musuayi": [
-      -2602,
-      -4327,
-      -6391,
-      -5643,
-      1642,
-      31614
+      -1865,
+      -4467,
+      -6192,
+      -7439,
+      -3252,
+      30264
     ],
     "Prati": [
-      -7240,
-      -13795,
-      -20892,
-      -42460,
-      -84168,
-      -157130
+      -6317,
+      -13557,
+      -20112,
+      -42783,
+      -85629,
+      -158020
     ],
     "Van Oevelen": [
-      -2499,
-      -4116,
-      -6068,
-      -4823,
-      3555,
-      37579
+      -1766,
+      -4265,
+      -5882,
+      -6653,
+      -1416,
+      35990
     ],
     "Jonathan David": [
-      113924,
-      83341,
-      125734,
-      -1428911,
-      -6831759,
-      -23762377
+      172906,
+      286830,
+      256247,
+      -769123,
+      -5877472,
+      -22250569
     ],
     "Tape": [
-      -3530,
-      -6223,
-      -9295,
-      -13017,
-      -15544,
-      -21960
+      -2757,
+      -6287,
+      -8980,
+      -14519,
+      -19751,
+      -21167
     ],
     "Yeboah": [
-      -2220,
-      -3547,
-      -5197,
-      -2613,
-      8707,
-      53636
+      -1498,
+      -3718,
+      -5045,
+      -4530,
+      3531,
+      51406
     ],
     "Luque": [
-      1283,
-      -2842,
-      -5319,
-      -3038,
-      44344,
-      183740
+      -1264,
+      19,
+      -4106,
+      -14651,
+      14525,
+      184140
     ],
     "M. Sarr": [
-      -2680,
-      -17706,
-      -46951,
-      -204813,
-      -448577,
-      -1441317
+      -4310,
+      -6990,
+      -22016,
+      -177101,
+      -433544,
+      -1355494
     ],
     "Mayol": [
-      -3949,
-      -7078,
-      -10604,
-      -16340,
-      -23290,
-      -46106
+      -3159,
+      -7108,
+      -10237,
+      -17709,
+      -27187,
+      -44347
     ],
     "Bouare": [
-      4225,
-      7879,
-      8784,
-      13342,
-      24345,
-      68100
+      2525,
+      6750,
+      10404,
+      15486,
+      23243,
+      69991
     ],
     "Cajuste": [
-      -10342,
-      -20130,
-      -30593,
-      -67089,
-      -141572,
-      -414789
+      -9296,
+      -19638,
+      -29426,
+      -66428,
+      -140738,
+      -398283
     ],
     "Pepe Bordalás": [
-      -16398,
-      -32493,
-      -49526,
-      -115157,
-      -253606,
-      -763996
+      -15109,
+      -31507,
+      -47602,
+      -112573,
+      -248291,
+      -733522
     ],
     "Quique Sánchez": [
-      -1799,
-      -2687,
-      -3880,
-      733,
-      16505,
-      77938
+      -1094,
+      -2893,
+      -3781,
+      -1319,
+      11016,
+      74735
     ],
     "Edin Terzic": [
-      -4224,
-      -7638,
-      -11461,
-      -18515,
-      -28356,
-      -61888
+      -3422,
+      -7646,
+      -11060,
+      -19797,
+      -32051,
+      -59498
     ],
     "Diego Simeone": [
-      -3748,
-      -6668,
-      -9977,
-      -14749,
-      -19582,
-      -34541
+      -2966,
+      -6714,
+      -9634,
+      -16181,
+      -23627,
+      -33244
     ],
     "Hansi Flick": [
-      -8176,
-      -15707,
-      -23819,
-      -49893,
-      -101493,
-      -289860
+      -7216,
+      -15392,
+      -22923,
+      -49919,
+      -102261,
+      -278351
     ],
     "Manuel Pellegrini": [
-      -3066,
-      -5275,
-      -7843,
-      -9330,
-      -6948,
-      4839
+      -2311,
+      -5377,
+      -7586,
+      -10979,
+      -11499,
+      4560
     ],
     "Claudio Giráldez": [
-      -2329,
-      -3769,
-      -5537,
-      -3476,
-      6694,
-      47360
+      -1603,
+      -3932,
+      -5372,
+      -5359,
+      1598,
+      45380
     ],
     "Antonio Hidalgo": [
-      -2071,
-      -3243,
-      -4731,
-      -1428,
-      11467,
-      62234
+      -1355,
+      -3426,
+      -4598,
+      -3393,
+      6180,
+      59660
     ],
     "Luis Castro": [
-      -1943,
-      -2981,
-      -4330,
-      -410,
-      13841,
-      69635
+      -1232,
+      -3175,
+      -4213,
+      -2416,
+      8459,
+      66765
     ],
     "José Alberto López": [
-      -1834,
-      -2759,
-      -3991,
-      449,
-      15842,
-      75872
+      -1128,
+      -2962,
+      -3887,
+      -1591,
+      10380,
+      72752
     ],
     "Beñat San José": [
-      -2063,
-      -3227,
-      -4708,
-      -1372,
-      11596,
-      62633
+      -1349,
+      -3412,
+      -4576,
+      -3340,
+      6304,
+      60042
     ],
     "José Mourinho": [
-      -8140,
-      -15633,
-      -23706,
-      -49603,
-      -100817,
-      -287754
+      -7181,
+      -15321,
+      -22814,
+      -49641,
+      -101613,
+      -276329
     ],
     "Pellegrino Matarazzo": [
-      -2854,
-      -4841,
-      -7179,
-      -7645,
-      -3022,
-      17076
+      -2107,
+      -4961,
+      -6948,
+      -9361,
+      -7730,
+      16308
     ],
     "Luis García": [
-      -1799,
-      -2687,
-      -3880,
-      733,
-      16505,
-      77938
+      -1094,
+      -2893,
+      -3781,
+      -1319,
+      11016,
+      74735
     ],
     "Íñigo Pérez": [
-      -2324,
-      -3761,
-      -5525,
-      -3445,
-      6766,
-      47581
+      -1599,
+      -3923,
+      -5360,
+      -5329,
+      1667,
+      45593
     ],
     "Arrasate": [
-      -6102,
-      -11474,
-      -17337,
-      -33434,
-      -63131,
-      -170292
+      -5226,
+      -11328,
+      -16700,
+      -34119,
+      -65434,
+      -163565
     ],
     "Javier Aguirre": [
-      -4810,
-      -8834,
-      -13293,
-      -23166,
-      -39198,
-      -95687
+      -3984,
+      -8794,
+      -12818,
+      -24262,
+      -42458,
+      -91945
     ],
     "Imga": [
       0,
@@ -3447,1940 +3447,1940 @@
       0
     ],
     "Peries": [
-      -8839,
-      -17061,
-      -25894,
-      -55162,
-      -113772,
-      -328131
+      -7853,
+      -16692,
+      -24914,
+      -54977,
+      -114049,
+      -315091
     ],
     "Álex Santiago": [
-      -4169,
-      -8495,
-      -13121,
-      -64597,
-      -176855,
-      -716201
+      4800,
+      631,
+      -3695,
+      -48815,
+      -159999,
+      -659795
     ],
     "Guliashvili": [
-      -2218,
-      -3542,
-      -5189,
-      -2590,
-      8761,
-      53803
+      -1496,
+      -3714,
+      -5038,
+      -4509,
+      3582,
+      51565
     ],
     "Valentini": [
-      -5345,
-      -9927,
-      -14967,
-      -27416,
-      -49104,
-      -61625
+      -4498,
+      -9843,
+      -14425,
+      -28342,
+      -51968,
+      -67169
     ],
     "Marcos": [
-      -6578,
-      -12444,
-      -18822,
-      -37203,
-      -71915,
-      -197660
+      -5681,
+      -12259,
+      -18125,
+      -37737,
+      -73866,
+      -189838
     ],
     "Sazonov": [
-      -2059,
-      -3218,
-      -4693,
-      -1334,
-      11687,
-      62920
+      -1344,
+      -3403,
+      -4562,
+      -3303,
+      6391,
+      60318
     ],
     "Mangala": [
-      -21053,
-      -64243,
-      -118075,
-      -220071,
-      -448607,
-      -1261928
+      -9503,
+      -30556,
+      -73746,
+      -250625,
+      -404670,
+      -1211134
     ],
     "Andrés García": [
-      49072,
-      85788,
-      123286,
-      720320,
-      1518114,
-      982255
+      85299,
+      134371,
+      171087,
+      595315,
+      1536602,
+      1094661
     ],
     "Pedro Felipe": [
-      -2511,
-      -4140,
-      -6106,
-      -4921,
-      3395,
-      36991
+      -1778,
+      -4289,
+      -5918,
+      -6747,
+      -1569,
+      35426
     ],
     "Y. Diomande": [
-      861925,
-      1804193,
-      2935306,
-      5282091,
-      -2706107,
-      -12376014
+      637123,
+      1499048,
+      2441316,
+      5890196,
+      -667328,
+      -13050516
     ],
     "Sangante": [
-      -21082,
-      -42058,
-      -64175,
-      -152350,
-      -340295,
-      -898855
+      -19606,
+      -40688,
+      -61664,
+      -148278,
+      -331511,
+      -873086
     ],
     "Grimaldo": [
-      263382,
-      811337,
-      1611778,
-      6726155,
-      21721916,
-      17875225
+      152780,
+      416162,
+      964117,
+      5573585,
+      20071218,
+      19443479
     ],
     "Mikel Rodriguez": [
-      -3787,
-      -6748,
-      -10099,
-      -15059,
-      -20304,
-      -36793
+      -3004,
+      -6791,
+      -9752,
+      -16479,
+      -24320,
+      -35407
     ],
     "Ede": [
-      -10896,
-      -21260,
-      -32323,
-      -71481,
-      -151808,
-      -446693
+      -9827,
+      -20723,
+      -31087,
+      -70644,
+      -150564,
+      -428911
     ],
     "Asp Jensen": [
-      -10040,
-      -19512,
-      -29646,
-      -64685,
-      -135968,
-      -397322
+      -9005,
+      -19045,
+      -28517,
+      -64120,
+      -135358,
+      -381514
     ],
     "Buonanotte": [
-      -9245,
-      -17891,
-      -27164,
-      -58386,
-      -121289,
-      -351564
+      -8243,
+      -17488,
+      -26134,
+      -58072,
+      -121265,
+      -337586
     ],
     "Fer Niño": [
-      -510049,
-      -1074279,
-      -1684415,
-      -3764025,
-      -7242916,
-      -16273483
+      -295983,
+      -806032,
+      -1370262,
+      -3720389,
+      -7157438,
+      -15785549
     ],
     "Zabiri": [
-      -412460,
-      -412544,
-      -84349,
-      4224400,
-      19497777,
-      39457536
+      -492655,
+      -905115,
+      -905199,
+      2019209,
+      17451409,
+      37266266
     ],
     "Ure": [
-      -70290,
-      -147133,
-      -227993,
-      -525525,
-      -1133674,
-      -2840204
+      -64405,
+      -134695,
+      -211538,
+      -521987,
+      -1116700,
+      -2767049
     ],
     "Drkusic": [
-      -6325,
-      -12974,
-      -20167,
-      -42165,
-      -84815,
-      -231608
+      -6300,
+      -12625,
+      -19274,
+      -42357,
+      -86108,
+      -222711
     ],
     "Angeliño": [
-      -15999,
-      -31679,
-      -48280,
-      -111995,
-      -246235,
-      -737010
+      -14726,
+      -30725,
+      -46405,
+      -109537,
+      -241214,
+      -707615
     ],
     "Gulacsi": [
-      -130832,
-      -253089,
-      -412256,
-      -944232,
-      -776414,
-      -976403
+      -122445,
+      -253277,
+      -375534,
+      -973664,
+      -998033,
+      -1106820
     ],
     "Hartman": [
-      17190,
-      20611,
-      15193,
-      39163,
-      236161,
-      285662
+      21470,
+      38660,
+      42081,
+      18720,
+      230661,
+      321417
     ],
     "Canales": [
-      316112,
-      549789,
-      836393,
-      1546903,
-      1992472,
-      2431876
+      272311,
+      588423,
+      822100,
+      1788617,
+      2091118,
+      2796699
     ],
     "te Chupete": [
-      -83711,
-      -173081,
-      -265660,
-      -638810,
-      -1362750,
-      -3383243
+      -77680,
+      -161391,
+      -250761,
+      -627329,
+      -1337698,
+      -3297219
     ],
     "Larrubia": [
-      -140998,
-      -311483,
-      -483340,
-      -802457,
-      -1090884,
-      -2722875
+      -102364,
+      -243362,
+      -413847,
+      -904124,
+      -1117923,
+      -2721115
     ],
     "Hernández Yeremay": [
-      -495143,
-      -1055048,
-      -1637385,
-      -3608146,
-      -7006147,
-      -14242553
+      -415050,
+      -910193,
+      -1470098,
+      -3702607,
+      -6996823,
+      -14196826
     ],
     "Dumfries": [
-      -104655,
-      -239137,
-      -380663,
-      -966548,
-      -2103997,
-      -5358726
+      -85730,
+      -190385,
+      -324867,
+      -903229,
+      -2030789,
+      -5180393
     ],
     "Cucurella": [
-      -119979,
-      -509459,
-      -978513,
-      -3406118,
-      -8859239,
-      5647709
+      72838,
+      -47141,
+      -436621,
+      -2786786,
+      -8378830,
+      3857539
     ],
     "Moscardo": [
-      -6531,
-      -12348,
-      -18675,
-      -36829,
-      -71042,
-      -194943
+      -5636,
+      -12167,
+      -17984,
+      -37378,
+      -73029,
+      -187230
     ],
     "Konaté": [
-      -215267,
-      -648352,
-      -1358784,
-      -5642071,
-      -10744370,
-      623115
+      25745,
+      -189522,
+      -622607,
+      -4452920,
+      -10700761,
+      -677205
     ],
     "Aubameyang": [
-      1301547,
-      2709421,
-      4532100,
-      11399522,
-      11633837,
-      20785696
+      1040233,
+      2341780,
+      3749654,
+      11510517,
+      13666144,
+      19673927
     ],
     "Calatrava": [
-      -16843,
-      -33402,
-      -50918,
-      -118692,
-      -261849,
-      -745792
+      -15536,
+      -32379,
+      -48938,
+      -115966,
+      -256203,
+      -723782
     ],
     "Hjulmand": [
-      -211498,
-      -477742,
-      -752193,
-      -1767251,
-      -3500660,
-      -7365642
+      -137684,
+      -349182,
+      -615426,
+      -1686120,
+      -3438591,
+      -7284874
     ],
     "Bernardo Silva": [
-      -88305,
-      -531239,
-      -1015166,
-      -2531767,
-      -4785372,
-      462624
+      -11724,
+      -100029,
+      -542963,
+      -2343159,
+      -4597254,
+      -308639
     ],
     "Amatucci": [
-      35233,
-      37160,
-      31824,
-      -117083,
-      -659532,
-      -1814447
+      29907,
+      65140,
+      67067,
+      -35511,
+      -536056,
+      -1708519
     ],
     "De Haas": [
-      -57901,
-      -123099,
-      -190664,
-      -458464,
-      -948551,
-      -2196824
+      -55309,
+      -113210,
+      -178408,
+      -450088,
+      -942731,
+      -2154500
     ],
     "Dieng": [
-      -3978,
-      -7137,
-      -10695,
-      -16570,
-      -23824,
-      -47765
+      -3186,
+      -7164,
+      -10323,
+      -17929,
+      -27699,
+      -45939
     ],
     "José Ángel": [
-      -1738,
-      -2562,
-      -3688,
-      1219,
-      17639,
-      81473
+      -1035,
+      -2773,
+      -3597,
+      -852,
+      12105,
+      78129
     ],
     "Adeyemi": [
-      1174108,
-      2398902,
-      3448648,
-      6248690,
-      2767755,
-      -9128511
+      1092192,
+      2266300,
+      3491094,
+      6829922,
+      4425006,
+      -7001050
     ],
     "Bernal": [
-      -50048,
-      -110193,
-      -174502,
-      -430808,
-      -930306,
-      -2361981
+      -38860,
+      -88908,
+      -149053,
+      -407914,
+      -901584,
+      -2286838
     ],
     "Francho": [
-      -5849,
-      -10958,
-      -16547,
-      -31429,
-      -58457,
-      -155717
+      -4983,
+      -10832,
+      -15941,
+      -32194,
+      -60947,
+      -149573
     ],
     "Tsitaishvili": [
-      -2833,
-      -4800,
-      -7116,
-      -7486,
-      -2652,
-      18227
+      -2088,
+      -4921,
+      -6888,
+      -9209,
+      -7374,
+      17413
     ],
     "Rodri": [
-      1461233,
-      2842943,
-      4508058,
-      11300480,
-      19850463,
-      -802501
+      1210497,
+      2671730,
+      4053440,
+      11247322,
+      21147085,
+      2220467
     ],
     "Louis-Jean Johaneko": [
-      -3407,
-      -5972,
-      -8911,
-      -12041,
-      -13271,
-      -14871
+      -2639,
+      -6046,
+      -8611,
+      -13582,
+      -17569,
+      -14362
     ],
     "Gordon": [
-      1398579,
-      2805487,
-      4707109,
-      10804390,
-      13364754,
-      2080248
+      1207171,
+      2605750,
+      4012658,
+      10858763,
+      14746965,
+      4382973
     ],
     "Abdelkarim Abdelkarim": [
-      -5680,
-      -10612,
-      -16016,
-      -30081,
-      -55315,
-      -145921
+      -4820,
+      -10500,
+      -15432,
+      -30900,
+      -57931,
+      -140169
     ],
     "Hugo Pérez": [
-      -2046,
-      -3193,
-      -4655,
-      -1238,
-      11911,
-      63619
+      -1332,
+      -3378,
+      -4525,
+      -3210,
+      6606,
+      60989
     ],
     "Kochorashvili": [
-      24235,
-      28685,
-      20385,
-      -107927,
-      -361527,
-      -1131047
+      28894,
+      53129,
+      57579,
+      -48240,
+      -303133,
+      -1038605
     ],
     "Sato": [
-      -14250,
-      -28109,
-      -42812,
-      -98112,
-      -213877,
-      -640163
+      -13047,
+      -27297,
+      -41156,
+      -96209,
+      -210150,
+      -614641
     ],
     "Fariñas": [
-      -9091,
-      -17576,
-      -26681,
-      -57158,
-      -118424,
-      -115525
+      -8095,
+      -17186,
+      -25671,
+      -56894,
+      -118516,
+      -136522
     ],
     "Gerenabarrena": [
-      -31101,
-      -48898,
-      -69263,
-      -165503,
-      -300021,
-      -490733
+      -30845,
+      -61946,
+      -79743,
+      -183321,
+      -310298,
+      -512738
     ],
     "Marc Santos": [
-      -1819,
-      -2728,
-      -3942,
-      574,
-      16133,
-      76782
+      -1113,
+      -2932,
+      -3841,
+      -1471,
+      10660,
+      73626
     ],
     "Guillén": [
-      -3751,
-      -6674,
-      -9986,
-      -14772,
-      -19633,
-      -34702
+      -2969,
+      -6720,
+      -9643,
+      -16203,
+      -23676,
+      -33399
     ],
     "Kang-In Lee": [
-      71975,
-      -25723,
-      62772,
-      3065736,
-      6849918,
-      -5313245
+      198999,
+      270974,
+      173276,
+      2411140,
+      7300270,
+      -3936600
     ],
     "Dubasin": [
-      -29241,
-      -58716,
-      -89686,
-      -212230,
-      -456215,
-      -1075669
+      -27439,
+      -56680,
+      -86155,
+      -210457,
+      -450203,
+      -1055310
     ],
     "Ortiz": [
-      -2297,
-      -3704,
-      -5437,
-      -3220,
-      7292,
-      49223
+      -1572,
+      -3869,
+      -5276,
+      -5114,
+      2172,
+      47169
     ],
     "Bayindir": [
-      -2550,
-      -4222,
-      -6231,
-      -5238,
-      2588,
-      34556
+      -1816,
+      -4366,
+      -6038,
+      -7051,
+      -2344,
+      33089
     ],
     "Faye": [
-      -3583,
-      -6330,
-      -9459,
-      -13433,
-      -16510,
-      -24969
+      -2807,
+      -6390,
+      -9137,
+      -14918,
+      -20678,
+      -24056
     ],
     "Kevin Sánchez": [
-      -1832,
-      -2754,
-      -3982,
-      474,
-      15901,
-      76058
+      -1125,
+      -2957,
+      -3879,
+      -1567,
+      10437,
+      72931
     ],
     "Barzic": [
-      -1782,
-      -2653,
-      -3828,
-      864,
-      16812,
-      78894
+      -1078,
+      -2860,
+      -3731,
+      -1193,
+      11311,
+      75653
     ],
     "Ponce": [
-      -2276,
-      -3661,
-      -5371,
-      -3055,
-      7675,
-      50418
+      -1552,
+      -3828,
+      -5213,
+      -4955,
+      2540,
+      48316
     ],
     "Padilla": [
-      -1931,
-      -2956,
-      -4291,
-      -312,
-      14071,
-      70354
+      -1220,
+      -3151,
+      -4176,
+      -2322,
+      8680,
+      67455
     ],
     "Bigas": [
-      -4074,
-      -7331,
-      -10993,
-      -17329,
-      -25594,
-      -53287
+      -3278,
+      -7352,
+      -10609,
+      -18658,
+      -29398,
+      -51240
     ],
     "Hinojo": [
-      -17365,
-      -34469,
-      -52553,
-      -102235,
-      -123102,
-      -376145
+      -16038,
+      -33403,
+      -50507,
+      -119951,
+      -138726,
+      -361184
     ],
     "Gorrotxategi": [
-      17493,
-      21068,
-      18803,
-      -6599,
-      -25400,
-      -105346
+      16305,
+      33798,
+      37373,
+      11770,
+      -10879,
+      -71515
     ],
     "Pathé Ciss": [
-      238072,
-      500092,
-      779749,
-      1630771,
-      2550545,
-      930811
+      260938,
+      499010,
+      761030,
+      1710968,
+      2908555,
+      1339381
     ],
     "Isi": [
-      133389,
-      250955,
-      363689,
-      737594,
-      1252840,
-      7468
+      138884,
+      272273,
+      389839,
+      791888,
+      1438048,
+      246955
     ],
     "Nteka": [
-      -2340,
-      -3792,
-      -5572,
-      -3564,
-      6491,
-      46730
+      -1613,
+      -3953,
+      -5405,
+      -5443,
+      1403,
+      44776
     ],
     "Cárdenas": [
-      -2856,
-      -4847,
-      -7188,
-      -7668,
-      -3075,
-      16908
+      -2110,
+      -4966,
+      -6957,
+      -9384,
+      -7781,
+      16146
     ],
     "Unai López": [
-      -781423,
-      -478942,
-      156214,
-      2486032,
-      6632952,
-      12596986
+      -919231,
+      -1700654,
+      -1398173,
+      984112,
+      5449933,
+      11045127
     ],
     "Álvaro García": [
-      117126,
-      269422,
-      386850,
-      665257,
-      482415,
-      -2245975
+      152001,
+      269127,
+      421423,
+      783739,
+      703001,
+      -1839281
     ],
     "De Frutos": [
-      446930,
-      904022,
-      1477690,
-      3608819,
-      5949563,
-      7974013
+      478316,
+      925246,
+      1382338,
+      3755027,
+      6379544,
+      8313207
     ],
     "Balliu": [
-      -1904,
-      -2903,
-      -4211,
-      -109,
-      14542,
-      71820
+      -1196,
+      -3100,
+      -4099,
+      -2127,
+      9132,
+      68862
     ],
     "De Tomás": [
-      -2498,
-      -4115,
-      -6068,
-      -4825,
-      3879,
-      38186
+      -1766,
+      -4264,
+      -5881,
+      -6654,
+      -1104,
+      36574
     ],
     "Dimitrievski": [
-      15567,
-      72816,
-      133950,
-      -139139,
-      11742,
-      -962099
+      -2477,
+      13090,
+      70339,
+      -32138,
+      -34412,
+      -825189
     ],
     "Valentín": [
-      -10438,
-      -20325,
-      -30891,
-      -67846,
-      -143336,
-      -420282
+      -9387,
+      -19825,
+      -29712,
+      -67154,
+      -142431,
+      -403556
     ],
     "Lejeune": [
-      237252,
-      451857,
-      796049,
-      1794475,
-      2997541,
-      3759120
+      255020,
+      492272,
+      706877,
+      1900810,
+      3331975,
+      3941045
     ],
     "Camello": [
-      -776489,
-      -1591455,
-      -2463621,
-      -6600896,
-      -14914839,
-      -14249647
+      -625581,
+      -1402070,
+      -2217036,
+      -6106961,
+      -14627448,
+      -15845122
     ],
     "Courtois": [
-      -509348,
-      -1110441,
-      -1772322,
-      -4073409,
-      -9015701,
-      -5909612
+      -498801,
+      -1008149,
+      -1609242,
+      -3964184,
+      -8986060,
+      -7424813
     ],
     "Carvajal": [
-      -130719,
-      -262856,
-      -399002,
-      -954546,
-      -2040481,
-      -4320300
+      -123745,
+      -254464,
+      -386601,
+      -934153,
+      -2006857,
+      -4278192
     ],
     "Militão": [
-      -76126,
-      -157034,
-      -238173,
-      -492790,
-      -966598,
-      -2125065
+      -68764,
+      -144890,
+      -225798,
+      -520331,
+      -965952,
+      -2112871
     ],
     "Bellingham": [
-      1130187,
-      2386800,
-      3367896,
-      9474654,
-      2651657,
-      20015726
+      610624,
+      1740811,
+      2997424,
+      9121902,
+      2166703,
+      18702771
     ],
     "Vinicius": [
-      -1230608,
-      -2491930,
-      -3293293,
-      -760147,
-      8193785,
-      41884548
+      -896202,
+      -2126810,
+      -3388132,
+      -2549754,
+      5730478,
+      39172084
     ],
     "Ratiu": [
-      240890,
-      571427,
-      881928,
-      1896551,
-      2718723,
-      5055946
+      263608,
+      504498,
+      835035,
+      2002971,
+      3091899,
+      5032903
     ],
     "Iker Muñoz": [
-      -5449,
-      -10139,
-      -15292,
-      -28242,
-      -51028,
-      -132559
+      -4598,
+      -10047,
+      -14737,
+      -29135,
+      -53815,
+      -127342
     ],
     "Camavinga": [
-      366783,
-      612629,
-      825631,
-      1604376,
-      1631161,
-      1894825
+      437386,
+      804169,
+      1050015,
+      1802732,
+      2014806,
+      2370465
     ],
     "Oroz": [
-      151967,
-      274294,
-      425986,
-      701993,
-      1059329,
-      898604
+      146664,
+      298631,
+      420958,
+      787341,
+      1153425,
+      1102139
     ],
     "Moleiro": [
-      1375039,
-      2611564,
-      3936715,
-      5041010,
-      917946,
-      -12297713
+      1152238,
+      2527277,
+      3763802,
+      6770798,
+      2282090,
+      -9693184
     ],
     "Valles": [
-      -518406,
-      -1041540,
-      -1561139,
-      -3208714,
-      -5315767,
-      -10605338
+      -495114,
+      -1013520,
+      -1536654,
+      -3314831,
+      -5458124,
+      -10797585
     ],
     "Copete": [
-      74314,
-      148177,
-      224169,
-      385756,
-      647044,
-      831984
+      70729,
+      145043,
+      218906,
+      406912,
+      684970,
+      901781
     ],
     "Maffeo": [
-      -10311,
-      -32306,
-      -57199,
-      -224590,
-      -433220,
-      -867913
+      -7869,
+      -18180,
+      -40175,
+      -196779,
+      -457369,
+      -812629
     ],
     "Herrera": [
-      -46015,
-      -115261,
-      -161054,
-      -496647,
-      -1036412,
-      -2755236
+      -65987,
+      -112002,
+      -181248,
+      -475444,
+      -1020738,
+      -2589614
     ],
     "Torró": [
-      -3052,
-      -5247,
-      -7800,
-      -9221,
-      -6696,
-      5618
+      -2298,
+      -5350,
+      -7545,
+      -10875,
+      -11257,
+      5308
     ],
     "Moncayola": [
-      48643,
-      86447,
-      133046,
-      197016,
-      272073,
-      -48933
+      46275,
+      94918,
+      132722,
+      201652,
+      317704,
+      36672
     ],
     "Kike Barja": [
-      -3328,
-      -5809,
-      -8661,
-      -11407,
-      -11790,
-      -10254
+      -2562,
+      -5890,
+      -8371,
+      -12973,
+      -16147,
+      -9929
     ],
     "Herrando": [
-      -2980,
-      -5098,
-      -7571,
-      -8640,
-      -5340,
-      9854
+      -2227,
+      -5207,
+      -7325,
+      -10316,
+      -9955,
+      9375
     ],
     "Areso": [
-      -14666,
-      -28957,
-      -44111,
-      -101408,
-      -221561,
-      -664114
+      -13446,
+      -28112,
+      -42403,
+      -99374,
+      -217527,
+      -637635
     ],
     "Aitor": [
-      -8797,
-      -16975,
-      -25761,
-      -54821,
-      -112979,
-      -310718
+      -7812,
+      -16609,
+      -24787,
+      -54650,
+      -113288,
+      -309252
     ],
     "Rubén G.": [
-      124741,
-      210251,
-      369653,
-      1276100,
-      4083988,
-      7971048
+      141710,
+      266451,
+      351961,
+      1110919,
+      3927719,
+      7868761
     ],
     "Moi Gómez": [
-      -196625,
-      -404048,
-      -604551,
-      -964528,
-      312190,
-      3152132
+      -181328,
+      -377953,
+      -585376,
+      -1222424,
+      -64429,
+      2804566
     ],
     "Budimir": [
-      -664319,
-      -1228316,
-      -1643972,
-      -1981550,
-      2452943,
-      1609454
+      -614874,
+      -1279193,
+      -1843190,
+      -2716295,
+      1072500,
+      1828650
     ],
     "Ibáñez": [
-      628,
-      -119521,
-      -318210,
-      -673485,
-      -946123,
-      -3663169
+      40590,
+      41218,
+      -78931,
+      -687271,
+      -710187,
+      -3380785
     ],
     "Mojica": [
-      -68694,
-      -156324,
-      -261614,
-      -578295,
-      -1108758,
-      -3323163
+      -49941,
+      -118635,
+      -206265,
+      -601107,
+      -1066459,
+      -3184247
     ],
     "Catena": [
-      71619,
-      106956,
-      172152,
-      -394740,
-      -2385037,
-      -1327907
+      76336,
+      147955,
+      183292,
+      -199469,
+      -1867565,
+      -1576375
     ],
     "Goes Rodrygo": [
-      -3751,
-      -6674,
-      -9986,
-      -14772,
-      -19633,
-      -34702
+      -2969,
+      -6720,
+      -9643,
+      -16203,
+      -23676,
+      -33399
     ],
     "Lunin": [
-      -2880,
-      -4894,
-      -7259,
-      -7847,
-      -3493,
-      15607
+      -2131,
+      -5011,
+      -7025,
+      -9555,
+      -8181,
+      14898
     ],
     "Bryan": [
-      -158236,
-      -341717,
-      -541432,
-      -1157656,
-      -2244747,
-      -5607029
+      -131358,
+      -289594,
+      -473075,
+      -1220697,
+      -2195352,
+      -5491232
     ],
     "Marcão": [
-      -1720,
-      -2526,
-      -3633,
-      1359,
-      17966,
-      82494
+      -1018,
+      -2738,
+      -3544,
+      -717,
+      12419,
+      79109
     ],
     "Marrero": [
-      -2163,
-      -3429,
-      -5017,
-      -2156,
-      9770,
-      56942
+      -1443,
+      -3606,
+      -4872,
+      -4092,
+      4551,
+      54580
     ],
     "Urko": [
-      -11296,
-      -22078,
-      -33576,
-      -74664,
-      -159229,
-      -469823
+      -10212,
+      -21508,
+      -32290,
+      -73700,
+      -157688,
+      -451115
     ],
     "Dmitrovic": [
-      -207917,
-      -428761,
-      -649672,
-      -1571441,
-      -3321779,
-      -8386752
+      -200627,
+      -408544,
+      -629388,
+      -1531476,
+      -3266992,
+      -8192534
     ],
     "Pedrosa": [
-      -1329,
-      -6230,
-      -9293,
-      -18963,
-      -23006,
-      -525806
+      -4168,
+      -5497,
+      -10398,
+      -37313,
+      7666,
+      -497867
     ],
     "Gudelj": [
-      -22382,
-      -53105,
-      -86560,
-      -187974,
-      -377226,
-      -1299000
+      -17434,
+      -39816,
+      -70539,
+      -200739,
+      -359713,
+      -1237617
     ],
     "Mariano": [
-      22919,
-      -13312,
-      -61049,
-      -18178,
-      72827,
-      -3332916
+      9349,
+      32268,
+      -3963,
+      -145521,
+      270725,
+      -3092331
     ],
     "Manu Bueno": [
-      -1784,
-      -2658,
-      -3835,
-      845,
-      16764,
-      78745
+      -1081,
+      -2865,
+      -3739,
+      -1212,
+      11265,
+      75510
     ],
     "Turrientes": [
-      -24234,
-      -61292,
-      -98708,
-      -257224,
-      -528861,
-      -880907
+      -8313,
+      -32547,
+      -69605,
+      -233039,
+      -509110,
+      -867759
     ],
     "Diakhaby": [
-      -5940,
-      -11142,
-      -16829,
-      -32146,
-      -60128,
-      -160924
+      -5070,
+      -11010,
+      -16212,
+      -32882,
+      -62551,
+      -154572
     ],
     "Canós": [
-      -1675,
-      -2434,
-      -3492,
-      1717,
-      18798,
-      85090
+      -975,
+      -2650,
+      -3409,
+      -374,
+      13218,
+      81601
     ],
     "Oriol Rey": [
-      -11652,
-      -22805,
-      -34689,
-      -77489,
-      -161153,
-      -469736
+      -10553,
+      -22205,
+      -33358,
+      -76411,
+      -159535,
+      -454050
     ],
     "Duro": [
-      -26026,
-      -52801,
-      -80959,
-      -175813,
-      -316005,
-      -1010660
+      -21762,
+      -47788,
+      -74563,
+      -182282,
+      -306117,
+      -976483
     ],
     "Almeida": [
-      -2749,
-      -4626,
-      -6849,
-      -6807,
-      -1067,
-      23170
+      -2006,
+      -4755,
+      -6632,
+      -8557,
+      -5853,
+      22158
     ],
     "Rivero": [
-      -1671,
-      -2426,
-      -3480,
-      1747,
-      18869,
-      85308
+      -971,
+      -2642,
+      -3397,
+      -345,
+      13286,
+      81811
     ],
     "Gayà": [
-      38811,
-      60333,
-      74080,
-      -105685,
-      -326064,
-      -1792717
+      50948,
+      89759,
+      111281,
+      -25685,
+      -256846,
+      -1590323
     ],
     "Diego López": [
-      -2238,
-      -3583,
-      -5252,
-      -2752,
-      8382,
-      52623
+      -1515,
+      -3753,
+      -5098,
+      -4664,
+      3219,
+      50433
     ],
     "Le Normand": [
-      -53839,
-      -123626,
-      -205384,
-      -381034,
-      -445047,
-      -750584
+      -28002,
+      -81841,
+      -151628,
+      -402727,
+      -538959,
+      -660735
     ],
     "Pacheco": [
-      -3368,
-      -5892,
-      -8788,
-      -11730,
-      -12545,
-      -12613
+      -2601,
+      -5969,
+      -8493,
+      -13283,
+      -16871,
+      -12193
     ],
     "Remiro": [
-      -188491,
-      -383887,
-      -610775,
-      -1632432,
-      -3591157,
-      -7045923
+      -186055,
+      -374546,
+      -569942,
+      -1557879,
+      -3532726,
+      -6988917
     ],
     "Tchouaméni": [
-      -745396,
-      -1533386,
-      -2353837,
-      -4389849,
-      -5503123,
-      -5328235
+      -656303,
+      -1401699,
+      -2189689,
+      -4844574,
+      -6576907,
+      -6348508
     ],
     "Ceballos": [
-      -121080,
-      -186306,
-      -240457,
-      -662843,
-      -1607544,
-      -2546181
+      -134270,
+      -255350,
+      -320576,
+      -676721,
+      -1607208,
+      -2770370
     ],
     "Fran García": [
-      -27021,
-      -179429,
-      -361887,
-      -1398759,
-      -3420208,
-      -2652687
+      -5450,
+      -32471,
+      -184879,
+      -1173535,
+      -3279500,
+      -2738954
     ],
     "Brahim": [
-      -21501,
-      -49852,
-      -79832,
-      -200401,
-      -384178,
-      -1014358
+      -18885,
+      -40386,
+      -68737,
+      -192705,
+      -380135,
+      -989359
     ],
     "Rüdiger": [
-      71547,
-      122453,
-      186656,
-      622692,
-      -617969,
-      -6111096
+      21337,
+      92884,
+      143790,
+      466370,
+      -328710,
+      -5653350
     ],
     "Mendy": [
-      -1755,
-      -2599,
-      -3745,
-      1073,
-      17299,
-      80416
+      -1053,
+      -2808,
+      -3652,
+      -992,
+      11778,
+      77114
     ],
     "Güler": [
-      320683,
-      744287,
-      1541132,
-      6262063,
-      6768109,
-      20797609
+      -385150,
+      -64467,
+      359137,
+      4884029,
+      6525995,
+      18000194
     ],
     "Odriozola": [
-      -1705,
-      -2497,
-      -3589,
-      1468,
-      18218,
-      83280
+      -1005,
+      -2710,
+      -3502,
+      -613,
+      12661,
+      79864
     ],
     "Sadiq": [
-      -5598,
-      -17949,
-      -31099,
-      -86560,
-      -141502,
-      -114605
+      -1042,
+      -6640,
+      -18991,
+      -81739,
+      -146741,
+      -117208
     ],
     "Aihen": [
-      -2040,
-      -3179,
-      -4633,
-      -1178,
-      12052,
-      64062
+      -1325,
+      -3365,
+      -4504,
+      -3153,
+      6741,
+      61414
     ],
     "Zubeldia": [
-      -63677,
-      -128931,
-      -195380,
-      -415984,
-      -775224,
-      -1081343
+      -59476,
+      -123153,
+      -188407,
+      -430384,
+      -811070,
+      -1106669
     ],
     "Barrenetxea": [
-      -319767,
-      -643409,
-      -974705,
-      -2327220,
-      -4994915,
-      -13131729
+      -300807,
+      -620574,
+      -944216,
+      -2280191,
+      -4912445,
+      -12796012
     ],
     "Marín": [
-      -2053,
-      -3205,
-      -4674,
-      -1285,
-      11799,
-      63275
+      -1338,
+      -3391,
+      -4543,
+      -3256,
+      6499,
+      60659
     ],
     "Oyarzabal": [
-      294314,
-      795050,
-      1271099,
-      3914494,
-      7799168,
-      3957279
+      249892,
+      544206,
+      1044942,
+      3627081,
+      7608659,
+      5142684
     ],
     "Zakharyan": [
-      -1875,
-      -2842,
-      -4117,
-      131,
-      15101,
-      73563
+      -1167,
+      -3042,
+      -4009,
+      -1897,
+      9668,
+      70535
     ],
     "Kubo": [
-      -94484,
-      -210071,
-      -348661,
-      -740803,
-      -1309914,
-      -2661353
+      -4910,
+      -99394,
+      -214981,
+      -742054,
+      -1218113,
+      -2557142
     ],
     "Olasagasti": [
-      157339,
-      299369,
-      423241,
-      991801,
-      2438880,
-      3502579
+      171198,
+      328537,
+      470567,
+      985784,
+      2481406,
+      3611161
     ],
     "S. Cardona": [
-      -28544,
-      -63218,
-      -101125,
-      -250162,
-      -519338,
-      -1267460
+      -23061,
+      -51605,
+      -86279,
+      -240236,
+      -506825,
+      -1231214
     ],
     "Villar": [
-      -57666,
-      -141736,
-      -246464,
-      -585321,
-      -860171,
-      -1980360
+      -32620,
+      -90286,
+      -174356,
+      -601027,
+      -903078,
+      -1834037
     ],
     "Foulquier": [
-      -2331,
-      -3773,
-      -5543,
-      -3491,
-      6661,
-      47257
+      -1605,
+      -3936,
+      -5378,
+      -5374,
+      1566,
+      45281
     ],
     "Resurrección Koke": [
-      -80448,
-      -206181,
-      -352987,
-      -867549,
-      -929807,
-      975373
+      -29396,
+      -109844,
+      -235577,
+      -820798,
+      -1110131,
+      887720
     ],
     "Agirrezabala": [
-      -182999,
-      -419312,
-      -688422,
-      -1571953,
-      -2248275,
-      -5516959
+      -233979,
+      -416978,
+      -653291,
+      -1612145,
+      -2361769,
+      -5508129
     ],
     "R. de Galarreta": [
-      7876,
-      -108930,
-      -246643,
-      -935371,
-      -2182514,
-      -4537827
+      34434,
+      42310,
+      -74496,
+      -715102,
+      -2054957,
+      -4293725
     ],
     "Yuri": [
-      -678544,
-      -1162062,
-      -1199477,
-      -2308543,
-      -2785563,
-      3953308
+      -259838,
+      -938382,
+      -1421900,
+      -2198285,
+      -3218901,
+      3070614
     ],
     "Villalibre": [
-      -7000,
-      -13307,
-      -20144,
-      -40561,
-      -79741,
-      -222058
+      -6088,
+      -13088,
+      -19395,
+      -40961,
+      -81380,
+      -213261
     ],
     "Prados": [
-      -2026,
-      -3151,
-      -4590,
-      -1072,
-      12297,
-      64823
+      -1312,
+      -3338,
+      -4463,
+      -3051,
+      6977,
+      62145
     ],
     "Egiluz": [
-      -1644,
-      -2371,
-      -3396,
-      1959,
-      19362,
-      86849
+      -946,
+      -2590,
+      -3317,
+      -142,
+      13759,
+      83289
     ],
     "Lemar": [
-      32553,
-      33571,
-      2946,
-      -304559,
-      -1158159,
-      -2208682
+      27090,
+      59643,
+      60661,
+      -181264,
+      -1005140,
+      -2030540
     ],
     "N. Williams": [
-      -903628,
-      -1699266,
-      -2412298,
-      -295941,
-      10011206,
-      38255494
+      -874484,
+      -1778112,
+      -2573750,
+      -1773177,
+      8033175,
+      35431840
     ],
     "Oblak": [
-      -456597,
-      -914692,
-      -1466122,
-      -3326937,
-      -5583413,
-      -11075959
+      -459760,
+      -916357,
+      -1374452,
+      -3339168,
+      -5964078,
+      -10883180
     ],
     "M. Llorente": [
-      -571199,
-      -1314345,
-      -2220946,
-      -4915449,
-      -4076685,
-      -5947071
+      -407334,
+      -978533,
+      -1721679,
+      -4847098,
+      -5206204,
+      -5416134
     ],
     "Galán": [
-      -59382,
-      -128249,
-      -209316,
-      -509212,
-      -865674,
-      -1841221
+      -41221,
+      -100603,
+      -169470,
+      -496173,
+      -891214,
+      -1792559
     ],
     "Barrios": [
-      -333867,
-      -871520,
-      -1560635,
-      -2051374,
-      689711,
-      6038889
+      -159257,
+      -493124,
+      -1030777,
+      -2340518,
+      -155206,
+      6055541
     ],
     "Riquelme": [
-      -88767,
-      -266630,
-      -474472,
-      -1255709,
-      -2572871,
-      -2598751
+      -67930,
+      -156697,
+      -334560,
+      -1153287,
+      -2524192,
+      -2795154
     ],
     "Cancelo": [
-      75470,
-      -79051,
-      -571970,
-      -2553169,
-      -2886109,
-      -8373764
+      197895,
+      273365,
+      118844,
+      -2112585,
+      -2880972,
+      -7491216
     ],
     "Balde": [
-      -45636,
-      -91700,
-      -143458,
-      -360142,
-      -776066,
-      -2061273
+      -38626,
+      -84262,
+      -130326,
+      -345125,
+      -756202,
+      -1996377
     ],
     "Gavi": [
-      121890,
-      218758,
-      324611,
-      374902,
-      -10982,
-      -1383252
+      115934,
+      237824,
+      334692,
+      516057,
+      162558,
+      -1156083
     ],
     "Guruzeta": [
-      -17190,
-      -34111,
-      -52004,
-      -121449,
-      -268275,
-      -809720
+      -15870,
+      -33060,
+      -49981,
+      -118614,
+      -262373,
+      -777417
     ],
     "I. Williams": [
-      -154636,
-      -457815,
-      -781139,
-      -724932,
-      -559474,
-      1318078
+      -100981,
+      -255617,
+      -558796,
+      -928397,
+      -396975,
+      811565
     ],
     "Raphinha": [
-      1022757,
-      2919492,
-      5013546,
-      12340730,
-      19456873,
-      11695557
+      624736,
+      1647493,
+      3544228,
+      11713310,
+      20917290,
+      13942656
     ],
     "Rebbach": [
-      -10127,
-      -35520,
-      -66636,
-      -174292,
-      -347256,
-      -1306501
+      -5002,
+      -15129,
+      -40522,
+      -172989,
+      -307624,
+      -1230840
     ],
     "Abqar": [
-      -7631,
-      -14594,
-      -22114,
-      -45562,
-      -91397,
-      -258389
+      -6692,
+      -14323,
+      -21286,
+      -45761,
+      -92569,
+      -248138
     ],
     "Guevara": [
-      -1894,
-      -2881,
-      -4176,
-      -20,
-      14749,
-      72474
+      -1185,
+      -3079,
+      -4066,
+      -2042,
+      9331,
+      69490
     ],
     "Blanco": [
-      5069,
-      -51257,
-      -169678,
-      -263017,
-      448840,
-      506024
+      22570,
+      27639,
+      -28687,
+      -347989,
+      388599,
+      613733
     ],
     "Rioja": [
-      -39616,
-      -93279,
-      -156549,
-      -303636,
-      -146663,
-      55719
+      -28624,
+      -68240,
+      -121903,
+      -337359,
+      -271203,
+      66396
     ],
     "Tenaglia": [
-      233845,
-      547810,
-      787412,
-      1615433,
-      2053752,
-      -633230
+      256017,
+      489862,
+      803827,
+      1717923,
+      2551043,
+      -228512
     ],
     "Kike García": [
-      -2808,
-      -4747,
-      -7034,
-      -7277,
-      -2164,
-      19755
+      -2062,
+      -4870,
+      -6809,
+      -9008,
+      -6905,
+      18880
     ],
     "Guridi": [
-      -25112,
-      -55981,
-      -89766,
-      -183990,
-      -311623,
-      -1001641
+      -19806,
+      -44918,
+      -75787,
+      -198726,
+      -311604,
+      -960832
     ],
     "Protesoni": [
-      -2556,
-      -4232,
-      -6245,
-      -5272,
-      2508,
-      34315
+      -1820,
+      -4376,
+      -6052,
+      -7083,
+      -2421,
+      32857
     ],
     "Sancet": [
-      324096,
-      473016,
-      539056,
-      1507194,
-      4561933,
-      5243109
+      363060,
+      687156,
+      836076,
+      1569486,
+      4719512,
+      5828786
     ],
     "Diallo": [
-      -1851,
-      -2793,
-      -4042,
-      320,
-      15545,
-      74953
+      -1144,
+      -2995,
+      -3937,
+      -1715,
+      10094,
+      71869
     ],
     "Adrián": [
-      -1863,
-      -2816,
-      -4078,
-      229,
-      15329,
-      74274
+      -1155,
+      -3018,
+      -3971,
+      -1802,
+      9887,
+      71218
     ],
     "Pubill": [
-      411893,
-      675398,
-      914277,
-      368235,
-      -3962135,
-      -15115706
+      416696,
+      828589,
+      1092094,
+      998858,
+      -3372334,
+      -14782928
     ],
     "Unai Simón": [
-      -189767,
-      -385830,
-      -583949,
-      -2086147,
-      -4940502,
-      -8471976
+      -109908,
+      -299675,
+      -495738,
+      -1739393,
+      -4674440,
+      -8242675
     ],
     "Paredes": [
-      81669,
-      24964,
-      -138521,
-      -1041200,
-      -2617226,
-      -9478783
+      205089,
+      286758,
+      230053,
+      -679788,
+      -2297279,
+      -8615969
     ],
     "Yeray": [
-      -34941,
-      -75450,
-      -120813,
-      -296523,
-      -597179,
-      -1015387
+      -28532,
+      -63473,
+      -103982,
+      -286709,
+      -601984,
+      -979679
     ],
     "Berenguer": [
-      1949350,
-      3823506,
-      6204887,
-      13966271,
-      28417557,
-      47174003
+      1607586,
+      3556936,
+      5431092,
+      14068975,
+      28814105,
+      47214207
     ],
     "González Pedri": [
-      -2477113,
-      -4968299,
-      -7566583,
-      -6716198,
-      8889489,
-      16876662
+      -2349080,
+      -4826193,
+      -7317379,
+      -10853749,
+      4687551,
+      15513527
     ],
     "A. Christensen": [
-      -57044,
-      -114489,
-      -174091,
-      -406635,
-      -690301,
-      -544609
+      -54693,
+      -111737,
+      -169182,
+      -405870,
+      -694851,
+      -630047
     ],
     "Boyé": [
-      -695629,
-      -1405911,
-      -2119261,
-      -4356788,
-      -5051231,
-      -6247917
+      -592588,
+      -1288217,
+      -1998499,
+      -4791852,
+      -6029283,
+      -6242417
     ],
     "Aleñá": [
-      -7906,
-      -15157,
-      -22977,
-      -47753,
-      -96505,
-      -274311
+      -6957,
+      -14863,
+      -22114,
+      -47865,
+      -97473,
+      -263423
     ],
     "Aspas": [
-      -30956,
-      -62216,
-      -95046,
-      -214294,
-      -420470,
-      -896239
+      -29085,
+      -60041,
+      -91301,
+      -216486,
+      -427236,
+      -890755
     ],
     "Iván Villar": [
-      -1842,
-      -2774,
-      -4014,
-      390,
-      15705,
-      75442
+      -1136,
+      -2978,
+      -3910,
+      -1648,
+      10248,
+      72339
     ],
     "Swedberg": [
-      55420,
-      115604,
-      172571,
-      292027,
-      360108,
-      25733
+      78216,
+      133636,
+      193820,
+      354664,
+      427741,
+      141198
     ],
     "Miguel": [
-      -2703,
-      -4533,
-      -6707,
-      -6446,
-      -228,
-      25785
+      -1962,
+      -4665,
+      -6495,
+      -8210,
+      -5047,
+      24669
     ],
     "Sotelo": [
-      -2187,
-      -3481,
-      -5096,
-      -2356,
-      9306,
-      55502
+      -1468,
+      -3655,
+      -4949,
+      -4285,
+      4105,
+      53196
     ],
     "Djené": [
-      -220416,
-      -441380,
-      -665829,
-      -1458751,
-      -3020374,
-      -6953766
+      -209435,
+      -429851,
+      -650815,
+      -1518314,
+      -2968896,
+      -6871674
     ],
     "Enes Ünal": [
-      -58274,
-      -126903,
-      -213803,
-      -467102,
-      -838298,
-      -2067450
+      -34299,
+      -92573,
+      -161202,
+      -480141,
+      -822780,
+      -1990120
     ],
     "Carmona": [
-      -3734,
-      -6639,
-      -9932,
-      -14636,
-      -19316,
-      -33710
+      -2952,
+      -6686,
+      -9591,
+      -16072,
+      -23371,
+      -32446
     ],
     "U. Núñez": [
-      -41319,
-      -85885,
-      -133567,
-      -322148,
-      -682627,
-      -1750113
+      -35817,
+      -77136,
+      -121702,
+      -313399,
+      -669498,
+      -1699882
     ],
     "Soria": [
-      -255093,
-      -579219,
-      -919650,
-      -1989036,
-      -3900397,
-      -10059967
+      -318806,
+      -573899,
+      -898025,
+      -2078681,
+      -3880178,
+      -9849850
     ],
     "Diego Rico": [
-      3822,
-      1679,
-      3076,
-      453,
-      2576,
-      -24759
+      6843,
+      10665,
+      8522,
+      6247,
+      8877,
+      -12621
     ],
     "Mayoral": [
-      -2910,
-      -4955,
-      -7353,
-      -8084,
-      -4044,
-      13891
+      -2160,
+      -5070,
+      -7115,
+      -9783,
+      -8711,
+      13250
     ],
     "Iglesias": [
-      580863,
-      1076099,
-      1605097,
-      2971232,
-      3985010,
-      4789024
+      511116,
+      1091979,
+      1587215,
+      3016725,
+      4681366,
+      4947014
     ],
     "Arnau": [
-      22011,
-      32837,
-      42977,
-      -23664,
-      -122612,
-      -595844
+      32663,
+      54674,
+      65500,
+      22061,
+      -83150,
+      -507243
     ],
     "Iván Martín": [
-      -23178,
-      -68723,
-      -124840,
-      -287967,
-      -388502,
-      -1402268
+      -17046,
+      -40224,
+      -85769,
+      -305829,
+      -357291,
+      -1330925
     ],
     "Eric Garcia": [
-      463337,
-      920170,
-      1349508,
-      963998,
-      -2447005,
-      8271751
+      607664,
+      1071001,
+      1527834,
+      1854621,
+      -1579562,
+      7752485
     ],
     "Dotor": [
-      -78185,
-      -157750,
-      -240036,
-      -542026,
-      -884814,
-      -984348
+      -74241,
+      -152426,
+      -231991,
+      -551677,
+      -949584,
+      -1067569
     ],
     "Starfelt": [
-      -23736,
-      -47475,
-      -72471,
-      -172369,
-      -376753,
-      -1099509
+      -20262,
+      -43998,
+      -67737,
+      -166606,
+      -367213,
+      -1060569
     ],
     "M. Alonso": [
-      -247406,
-      -563580,
-      -912612,
-      -2374598,
-      -4692364,
-      -5579016
+      -200252,
+      -447658,
+      -763832,
+      -2230433,
+      -4701996,
+      -5871913
     ],
     "Guido": [
-      -60335,
-      -176986,
-      -304906,
-      -1052459,
-      -2330100,
-      -3389796
+      -21670,
+      -82005,
+      -198656,
+      -864947,
+      -2286441,
+      -3245907
     ],
     "F. de Jong": [
-      -417065,
-      -853956,
-      -1293854,
-      -3077536,
-      -3606555,
-      4436634
+      -401470,
+      -818535,
+      -1255426,
+      -3011745,
+      -4505818,
+      3537746
     ],
     "Koundé": [
-      216562,
-      394549,
-      508262,
-      741131,
-      180733,
-      -2625974
+      209718,
+      426280,
+      604267,
+      910026,
+      427665,
+      -2120105
     ],
     "Yamal": [
-      -2872286,
-      -5793496,
-      -8670969,
-      -22122941,
-      -21666810,
-      -22352742
+      -2974692,
+      -5846978,
+      -8768188,
+      -21248809,
+      -24530081,
+      -23810318
     ],
     "Casadó": [
-      55685,
-      85922,
-      123006,
-      214357,
-      173358,
-      466863
+      62553,
+      118238,
+      148475,
+      273554,
+      235874,
+      510523
     ],
     "Cubarsí": [
-      51898,
-      -192067,
-      -620964,
-      -1911501,
-      -4049429,
-      -12058218
+      319252,
+      371150,
+      127185,
+      -1410370,
+      -3698527,
+      -11327569
     ],
     "Fermín": [
-      2095271,
-      4808139,
-      7145134,
-      16515203,
-      4023027,
-      12234952
+      1858821,
+      3954092,
+      6666960,
+      16847706,
+      8506975,
+      10731043
     ],
     "Bellerín": [
-      -154457,
-      -315026,
-      -327656,
-      -589161,
-      -1046579,
-      -2682203
+      -83032,
+      -237489,
+      -398058,
+      -594529,
+      -1074765,
+      -2624349
     ],
     "Abde": [
-      1246419,
-      2630661,
-      4170703,
-      3447420,
-      -2047083,
-      -10430773
+      1142315,
+      2388734,
+      3772976,
+      5165747,
+      -499899,
+      -8072512
     ],
     "Chust": [
-      -43432,
-      -100779,
-      -186813,
-      -468785,
-      -492229,
-      499614
+      -47500,
+      -90932,
+      -148279,
+      -476161,
+      -619976,
+      328991
     ],
     "Ayoze": [
-      -38930,
-      -122287,
-      -363486,
-      -1386690,
-      -4039696,
-      -8960717
+      2952,
+      -35978,
+      -119335,
+      -1073945,
+      -3740766,
+      -8815917
     ],
     "Bartra": [
-      -175376,
-      -679476,
-      -1317828,
-      -1929603,
-      1799476,
-      20677934
+      -6337,
+      -181713,
+      -685813,
+      -1904614,
+      1130658,
+      19341332
     ],
     "Juan Cruz": [
-      -15218,
-      -30084,
-      -45837,
-      -105793,
-      -231780,
-      -695959
+      -13976,
+      -29194,
+      -44060,
+      -103583,
+      -227337,
+      -668206
     ],
     "Marc Roca": [
-      116891,
-      -202829,
-      -778820,
-      -2645386,
-      -2149614,
-      10631523
+      319552,
+      436443,
+      116723,
+      -2011668,
+      -2178563,
+      9748080
     ],
     "Alarcón Isco": [
-      1245966,
-      2805309,
-      4126201,
-      3370701,
-      2945795,
-      19500691
+      1028454,
+      2274420,
+      3833763,
+      5045415,
+      3541194,
+      18773223
     ],
     "Ruibal": [
-      -2355,
-      -3822,
-      -5618,
-      -3681,
-      6217,
-      47345
+      -1628,
+      -3983,
+      -5450,
+      -5556,
+      1140,
+      45366
     ],
     "Navarro": [
-      -425578,
-      -895593,
-      -1427176,
-      -3522108,
-      -7444680,
-      -6199398
+      -233953,
+      -659531,
+      -1129546,
+      -3246983,
+      -7201856,
+      -7090260
     ],
     "Pepelu": [
-      1094700,
-      2731587,
-      4486842,
-      9129181,
-      18650062,
-      37194712
+      755732,
+      1850432,
+      3487319,
+      8875459,
+      18207657,
+      37166852
     ],
     "Jesús Vázquez": [
-      -3462,
-      -6084,
-      -9082,
-      -12478,
-      -14288,
-      -18043
+      -2692,
+      -6154,
+      -8776,
+      -14001,
+      -18545,
+      -17407
     ],
     "Garcés": [
-      -1713,
-      -2511,
-      -3610,
-      1418,
-      18102,
-      82916
+      -1011,
+      -2724,
+      -3522,
+      -661,
+      12550,
+      79514
     ],
     "Pablo Ramón": [
-      -51473,
-      -102852,
-      -156701,
-      -197382,
-      188042,
-      702828
+      -48634,
+      -100107,
+      -151486,
+      -292637,
+      109619,
+      611430
     ],
     "Sannadi": [
-      -1654,
-      -2393,
-      -3430,
-      1873,
-      19162,
-      86223
+      -956,
+      -2610,
+      -3349,
+      -224,
+      13567,
+      82689
     ],
     "Antony": [
-      -1064006,
-      -1040604,
-      -657356,
-      -23712,
-      4389130,
-      7338177
+      -1152737,
+      -2216743,
+      -2193341,
+      -1349291,
+      2161521,
+      6791549
     ],
     "El-Abdellaoui": [
-      -2180,
-      -3466,
-      -5073,
-      -2297,
-      9444,
-      55929
+      -1460,
+      -3640,
+      -4926,
+      -4227,
+      4238,
+      53607
     ],
     "Lago": [
-      -237881,
-      -588337,
-      -951393,
-      -2342328,
-      -4999073,
-      -10334382
+      -201294,
+      -439175,
+      -789631,
+      -2219756,
+      -4715110,
+      -10260144
     ],
     "Valera": [
-      -62337,
-      -219795,
-      -407685,
-      -1336185,
-      -1366558,
-      486506
+      9047,
+      -53290,
+      -210748,
+      -1174629,
+      -1557812,
+      185772
     ],
     "Asencio": [
-      -4034,
-      -7250,
-      -10867,
-      -13671,
-      -20403,
-      -42405
+      -3239,
+      -7273,
+      -10489,
+      -15146,
+      -24415,
+      -40794
     ],
     "Buchanan": [
-      -156191,
-      -290586,
-      -167060,
-      558603,
-      2347091,
-      4832981
+      -186260,
+      -342451,
+      -476846,
+      81638,
+      1878186,
+      4518854
     ],
     "Cucho": [
-      346929,
-      656129,
-      1013087,
-      1614101,
-      3214381,
-      -1169315
+      365423,
+      712352,
+      1021552,
+      1847533,
+      3266310,
+      -240251
     ],
     "Román": [
-      4205,
-      -12079,
-      -74884,
-      -308539,
-      -1142854,
-      -3503225
+      26144,
+      30349,
+      14065,
+      -206633,
+      -992938,
+      -3304616
     ],
     "Valou": [
-      -1710,
-      -2506,
-      -3602,
-      1437,
-      18144,
-      83048
+      -1009,
+      -2719,
+      -3515,
+      -643,
+      12590,
+      79641
     ],
     "Niño": [
-      -44801,
-      -113907,
-      -114020,
-      420431,
-      1665051,
-      4551300
+      -46869,
+      -91670,
+      -160776,
+      215875,
+      1553833,
+      4277066
     ],
     "Rayane": [
-      -1869,
-      -2831,
-      -4100,
-      173,
-      15200,
-      73875
+      -1162,
+      -3031,
+      -3993,
+      -1857,
+      9763,
+      70834
     ],
     "Roberto": [
-      639879,
-      1393983,
-      2362853,
-      5626066,
-      10882139,
-      12581779
+      556752,
+      1196631,
+      1950735,
+      5734405,
+      10348728,
+      13871683
     ],
     "Yáñez": [
       0,
@@ -5391,140 +5391,140 @@
       0
     ],
     "Otorbi": [
-      -3773,
-      -6719,
-      -10055,
-      -12411,
-      -16015,
-      -28243
+      -2990,
+      -6763,
+      -9709,
+      -16371,
+      -20203,
+      -27198
     ],
     "Berrocal": [
-      -2091,
-      -3284,
-      -4795,
-      -1594,
-      11082,
-      61034
+      -1375,
+      -3466,
+      -4659,
+      -3552,
+      5811,
+      58508
     ],
     "Jon Martín": [
-      -97492,
-      -308104,
-      -558848,
-      -1910073,
-      -4362783,
-      -3816628
+      -91011,
+      -188503,
+      -399115,
+      -1655835,
+      -4178603,
+      -4085844
     ],
     "Aramburu": [
-      3793,
-      -20746,
-      -68281,
-      -326833,
-      -1092109,
-      -2803783
+      13761,
+      17554,
+      -6985,
+      -251390,
+      -966081,
+      -2658837
     ],
     "Luiz Junior": [
-      -72944,
-      -149465,
-      -230820,
-      -559284,
-      -1199322,
-      -3147126
+      -69278,
+      -142222,
+      -218743,
+      -544030,
+      -1176624,
+      -3059338
     ],
     "Logan Costa": [
-      74987,
-      130907,
-      168626,
-      283054,
-      427220,
-      492093
+      71022,
+      146009,
+      201929,
+      322488,
+      486664,
+      557443
     ],
     "Fran Pérez": [
-      -1774,
-      -2638,
-      -3805,
-      921,
-      16942,
-      79300
+      -1071,
+      -2845,
+      -3709,
+      -1138,
+      11436,
+      76043
     ],
     "Lo Celso": [
-      -78258,
-      -156246,
-      -238212,
-      -568073,
-      -1179181,
-      -2821625
+      -72486,
+      -150744,
+      -228732,
+      -554511,
+      -1168589,
+      -2762814
     ],
     "Córdoba": [
-      -2414,
-      -3944,
-      -5805,
-      -4155,
-      5113,
-      42432
+      -1685,
+      -4099,
+      -5629,
+      -6011,
+      80,
+      40649
     ],
     "Szczesny": [
-      -3096,
-      -5334,
-      -7934,
-      -9561,
-      -7487,
-      3160
+      -2339,
+      -5435,
+      -7673,
+      -11201,
+      -12016,
+      2948
     ],
     "Alfon": [
-      -4083,
-      -7352,
-      -11024,
-      -17407,
-      -25775,
-      -53844
+      -3288,
+      -7371,
+      -10640,
+      -18733,
+      -29573,
+      -51776
     ],
     "Risco": [
-      -1745,
-      -2578,
-      -3713,
-      1156,
-      17491,
-      81018
+      -1043,
+      -2788,
+      -3621,
+      -913,
+      11963,
+      77692
     ],
     "Pelayo": [
-      -1920,
-      -2933,
-      -4257,
-      -226,
-      14271,
-      70978
+      -1210,
+      -3130,
+      -4143,
+      -2239,
+      8872,
+      68054
     ],
     "Óskarsson": [
-      -57154,
-      -133560,
-      -235639,
-      -650569,
-      -995666,
-      1453800
+      -36542,
+      -93696,
+      -170102,
+      -615657,
+      -1074475,
+      1232163
     ],
     "Pau Navarro": [
-      -22651,
-      -45261,
-      -69080,
-      -158242,
-      -352259,
-      -995540
+      -21112,
+      -43763,
+      -66373,
+      -160233,
+      -342997,
+      -963827
     ],
     "Etta Eyong": [
-      -12853,
-      -35027,
-      -57504,
-      -198894,
-      -573027,
-      -1357422
+      -8722,
+      -21575,
+      -43749,
+      -161016,
+      -538621,
+      -1298934
     ],
     "Osambela": [
-      -1743,
-      -2573,
-      -3705,
-      1176,
-      17537,
-      81156
+      -1040,
+      -2783,
+      -3613,
+      -893,
+      12008,
+      77825
     ],
     "D. Aguado": [
       0,
@@ -5535,164 +5535,164 @@
       0
     ],
     "Hugo Álvarez": [
-      -47724,
-      -117345,
-      -194587,
-      -488664,
-      -979410,
-      -2117619
+      -30607,
+      -78331,
+      -147952,
+      -458932,
+      -959521,
+      -2057737
     ],
     "Jutglà": [
-      -111094,
-      -276436,
-      -446426,
-      -990850,
-      -1818063,
-      -5091294
+      -64800,
+      -175894,
+      -341236,
+      -983680,
+      -1718697,
+      -4903274
     ],
     "Huijsen": [
-      638548,
-      1283764,
-      2307624,
-      4492656,
-      7898454,
-      27787989
+      340592,
+      979140,
+      1624356,
+      4537073,
+      7745891,
+      26404643
     ],
     "Alexander-Arnold": [
-      -92003,
-      -207098,
-      -324012,
-      -795039,
-      -1701831,
-      -3768297
+      -81438,
+      -173441,
+      -288536,
+      -755699,
+      -1677579,
+      -3666351
     ],
     "Castro Jonny": [
-      -9701,
-      -69811,
-      -146638,
-      -474722,
-      -983820,
-      -4435930
+      16352,
+      6651,
+      -53459,
+      -447322,
+      -845461,
+      -4113091
     ],
     "Rincón": [
-      42246,
-      80389,
-      107225,
-      234304,
-      594182,
-      1141924
+      39354,
+      81600,
+      119743,
+      234625,
+      616222,
+      1144325
     ],
     "Luiz Felipe": [
-      -2952,
-      -5041,
-      -7485,
-      -8422,
-      -4832,
-      11435
+      -2201,
+      -5153,
+      -7242,
+      -10107,
+      -9467,
+      10892
     ],
     "Hancko": [
-      -436768,
-      -1331672,
-      -2422577,
-      -5914525,
-      -6108570,
-      -5982818
+      -268078,
+      -704846,
+      -1599750,
+      -5443871,
+      -7266334,
+      -5699845
     ],
     "Martim Neto": [
-      -2487,
-      -4092,
-      -6031,
-      -4730,
-      7323,
-      45076
+      -1755,
+      -4242,
+      -5847,
+      -6563,
+      2201,
+      43187
     ],
     "Iván Romero": [
-      -30563,
-      -84641,
-      -140838,
-      -283588,
-      -629938,
-      -1902514
+      -19424,
+      -49987,
+      -104065,
+      -311264,
+      -633063,
+      -1807403
     ],
     "Valentín Gómez": [
-      -55526,
-      -138524,
-      -230447,
-      -598552,
-      -1241345,
-      -2841182
+      -45434,
+      -100960,
+      -183958,
+      -551714,
+      -1215905,
+      -2770935
     ],
     "Deossa": [
-      228282,
-      411421,
-      593485,
-      194175,
-      -1108007,
-      -4386315
+      303542,
+      531824,
+      714963,
+      654746,
+      -634204,
+      -3828491
     ],
     "Junior": [
-      -3154,
-      -5455,
-      -8119,
-      -10031,
-      -8585,
-      -265
+      -2396,
+      -5550,
+      -7851,
+      -11652,
+      -13070,
+      -340
     ],
     "Dituro": [
-      -284544,
-      -570667,
-      -856186,
-      -1870989,
-      -3456171,
-      -1978274
+      -193679,
+      -478223,
+      -764346,
+      -1818909,
+      -3477993,
+      -2464566
     ],
     "Dolan": [
-      -54979,
-      -138170,
-      -234323,
-      -592724,
-      -567516,
-      -567920
+      -63366,
+      -118345,
+      -201536,
+      -619265,
+      -711017,
+      -562637
     ],
     "Pablo Martínez": [
-      -36602,
-      -81125,
-      -127554,
-      -285436,
-      -522603,
-      -937980
+      -29276,
+      -65878,
+      -110401,
+      -288684,
+      -533068,
+      -931254
     ],
     "Jorge Cabello": [
-      -1786,
-      -2662,
-      -3841,
-      830,
-      16731,
-      78645
+      -1082,
+      -2868,
+      -3744,
+      -1225,
+      11234,
+      75414
     ],
     "De la Fuente": [
-      116881,
-      207199,
-      283593,
-      208185,
-      -276889,
-      -2137788
+      102029,
+      218910,
+      309228,
+      395189,
+      -228331,
+      -1830821
     ],
     "Fran González": [
-      -1742,
-      -2572,
-      -3704,
-      1178,
-      17542,
-      81172
+      -1040,
+      -2782,
+      -3612,
+      -891,
+      12012,
+      77840
     ],
     "Arguibide": [
-      -9281,
-      -17964,
-      -27276,
-      -58668,
-      -121944,
-      -353603
+      -8277,
+      -17558,
+      -26241,
+      -58343,
+      -121894,
+      -339544
     ],
     "Mariezkurrena": [
       0,
@@ -5703,692 +5703,692 @@
       0
     ],
     "Castrín": [
-      145811,
-      277546,
-      302431,
-      130448,
-      738591,
-      -248766
+      179704,
+      325515,
+      457250,
+      247476,
+      779653,
+      127795
     ],
     "Aznou": [
-      -2492,
-      -4103,
-      -6048,
-      -4772,
-      3674,
-      37939
+      -1760,
+      -4252,
+      -5863,
+      -6604,
+      -1302,
+      36336
     ],
     "Diatta": [
-      -1693,
-      -2471,
-      -3549,
-      1573,
-      18464,
-      84048
+      -992,
+      -2685,
+      -3463,
+      -512,
+      12897,
+      80601
     ],
     "Pablo García": [
-      -71855,
-      -143056,
-      -217365,
-      -500685,
-      -248937,
-      -1271853
+      -67705,
+      -139560,
+      -210761,
+      -498297,
+      -281781,
+      -1255365
     ],
     "Aguado": [
-      -7908,
-      -15159,
-      -22981,
-      -47765,
-      -96531,
-      -274395
+      -6959,
+      -14867,
+      -22118,
+      -47877,
+      -97498,
+      -263505
     ],
     "Requena": [
-      3260,
-      -263,
-      -2990,
-      -4683,
-      81031,
-      170904
+      2342,
+      5602,
+      2079,
+      -11742,
+      51996,
+      177103
     ],
     "Youssef": [
-      -2800,
-      -4731,
-      -7010,
-      -7216,
-      -2023,
-      40276
+      -2055,
+      -4855,
+      -6786,
+      -8949,
+      -6770,
+      38580
     ],
     "Bambo": [
-      -1876,
-      -2844,
-      -4121,
-      119,
-      15071,
-      73474
+      -1168,
+      -3044,
+      -4012,
+      -1908,
+      9640,
+      70450
     ],
     "Febas": [
-      -66826,
-      -142458,
-      -222441,
-      -551196,
-      -1168805,
-      -2806270
+      -47395,
+      -114221,
+      -189853,
+      -520028,
+      -1139258,
+      -2716992
     ],
     "Á. Núñez": [
-      -19810,
-      -39461,
-      -60198,
-      -142252,
-      -316758,
-      -944499
+      -18385,
+      -38195,
+      -57846,
+      -138584,
+      -308916,
+      -909158
     ],
     "Santiago": [
-      -1688,
-      -2461,
-      -3533,
-      1612,
-      18553,
-      84320
+      -988,
+      -2676,
+      -3449,
+      -475,
+      12982,
+      80862
     ],
     "Kumbulla": [
-      -3845,
-      -6866,
-      -10280,
-      -15518,
-      -21375,
-      -40132
+      -3059,
+      -6904,
+      -9925,
+      -16919,
+      -25348,
+      -38612
     ],
     "Iturbe": [
-      -1792,
-      -2673,
-      -3858,
-      786,
-      16628,
-      78324
+      -1088,
+      -2880,
+      -3761,
+      -1268,
+      11134,
+      75105
     ],
     "Javi Rodríguez": [
-      -66686,
-      -169316,
-      -286500,
-      -779562,
-      -1571536,
-      -1443803
+      -59420,
+      -126106,
+      -228736,
+      -735584,
+      -1587099,
+      -1562145
     ],
     "Calero": [
-      -2560,
-      -4240,
-      -6258,
-      -5305,
-      2432,
-      34074
+      -1824,
+      -4384,
+      -6064,
+      -7115,
+      -2494,
+      32626
     ],
     "Moriba": [
-      -63618,
-      -263913,
-      -538638,
-      -1550693,
-      -3245697,
-      -8873209
+      1573,
+      -62045,
+      -262340,
+      -1391137,
+      -3017573,
+      -8366395
     ],
     "Agoume": [
-      694872,
-      1338858,
-      1792365,
-      4180282,
-      6302671,
-      7908533
+      731694,
+      1426566,
+      2070552,
+      4259509,
+      7084716,
+      8239843
     ],
     "Guedes": [
-      -155917,
-      -441783,
-      -801873,
-      -2048298,
-      -1291504,
-      -2389715
+      -165087,
+      -321004,
+      -606870,
+      -2073800,
+      -1925080,
+      -2098386
     ],
     "Fort": [
-      -26789,
-      -54342,
-      -83310,
-      -195964,
-      -383913,
-      -792765
+      -23118,
+      -49907,
+      -77460,
+      -193240,
+      -390310,
+      -779406
     ],
     "Fornals": [
-      -647713,
-      233219,
-      1298729,
-      659436,
-      -3752062,
-      3883965
+      -1262057,
+      -1909770,
+      -1028838,
+      -180944,
+      -4501053,
+      1369307
     ],
     "Juanmi": [
-      -1700,
-      -2486,
-      -3572,
-      1514,
-      18326,
-      83622
+      -999,
+      -2699,
+      -3485,
+      -568,
+      12765,
+      80192
     ],
     "Joan Garcia": [
-      331574,
-      813822,
-      1296298,
-      1356521,
-      -828519,
-      -8008160
+      312795,
+      644369,
+      1126617,
+      1900984,
+      -133464,
+      -7087681
     ],
     "Cabrera": [
-      464276,
-      832244,
-      1164308,
-      2409588,
-      6491125,
-      14041522
+      459368,
+      923644,
+      1291612,
+      2448062,
+      6359924,
+      14045483
     ],
     "Puado": [
-      -11211,
-      -24253,
-      -43042,
-      -97248,
-      -178989,
-      -581685
+      -5648,
+      -16859,
+      -29901,
+      -105202,
+      -164366,
+      -554525
     ],
     "Lozano": [
-      10055,
-      11072,
-      8205,
-      12550,
-      66268,
-      168051
+      8626,
+      18681,
+      19698,
+      7952,
+      63788,
+      176748
     ],
     "Durán": [
-      -6714,
-      -12083,
-      -19201,
-      -55228,
-      -19802,
-      74280
+      -3667,
+      -10381,
+      -15750,
+      -55387,
+      -49033,
+      75041
     ],
     "Jofre": [
-      -1913,
-      -2921,
-      -4238,
-      -178,
-      14384,
-      71334
+      -1204,
+      -3117,
+      -4125,
+      -2193,
+      8980,
+      68395
     ],
     "Edu Expósito": [
-      -436756,
-      -1046710,
-      -1665988,
-      -774570,
-      4753036,
-      4419442
+      -260950,
+      -697706,
+      -1307660,
+      -1998788,
+      3902329,
+      3295397
     ],
     "El Hilali": [
-      -801641,
-      -1599615,
-      -2419213,
-      -3822522,
-      1821994,
-      12781403
+      -716915,
+      -1518556,
+      -2316530,
+      -5160663,
+      272190,
+      11409116
     ],
     "Rubén Sánchez": [
-      -1723,
-      -2532,
-      -3642,
-      1337,
-      17913,
-      82326
+      -1021,
+      -2744,
+      -3553,
+      -739,
+      12368,
+      78948
     ],
     "Batalla": [
-      -47413,
-      -96287,
-      -146982,
-      -348053,
-      -750096,
-      -1978635
+      -44146,
+      -91559,
+      -140433,
+      -344232,
+      -735307,
+      -1924793
     ],
     "Fortuño": [
-      93591,
-      167339,
-      290625,
-      949567,
-      2211355,
-      4788337
+      87397,
+      180988,
+      254736,
+      876126,
+      2127148,
+      4730565
     ],
     "Femenia": [
-      -3700,
-      -6569,
-      -9826,
-      -14365,
-      -18689,
-      -31764
+      -2920,
+      -6620,
+      -9489,
+      -15813,
+      -22770,
+      -30579
     ],
     "Hugo González": [
-      -46346,
-      -99054,
-      -156027,
-      -392488,
-      -875634,
-      -1898530
+      -38394,
+      -84740,
+      -137448,
+      -370062,
+      -844485,
+      -1859939
     ],
     "Tárrega": [
-      232057,
-      516088,
-      798651,
-      1380917,
-      2952261,
-      5223703
+      291000,
+      523057,
+      807088,
+      1517641,
+      2990451,
+      5468085
     ],
     "Comesaña": [
-      -22193,
-      -70297,
-      -134080,
-      -250407,
-      -239025,
-      -1660385
+      -12651,
+      -34844,
+      -82948,
+      -280943,
+      -225037,
+      -1541674
     ],
     "Gerard": [
-      -120940,
-      -265968,
-      -433400,
-      -1098405,
-      -2365528,
-      -7451460
+      -114600,
+      -235540,
+      -380568,
+      -1074166,
+      -2315238,
+      -7153498
     ],
     "Foyth": [
-      -62699,
-      -136293,
-      -213236,
-      -688522,
-      -1684674,
-      -4716923
+      -49085,
+      -111784,
+      -185378,
+      -609896,
+      -1586752,
+      -4524509
     ],
     "Sörloth": [
-      -52967,
-      -106915,
-      -162289,
-      -384319,
-      -813126,
-      -1598296
+      -50037,
+      -103004,
+      -156952,
+      -377348,
+      -802778,
+      -1585303
     ],
     "Baena": [
-      -2254670,
-      -2467416,
-      -2274611,
-      1549402,
-      14520263,
-      13191905
+      -2567026,
+      -4821696,
+      -5034442,
+      -1843519,
+      9876595,
+      12156024
     ],
     "Terrats": [
-      -316733,
-      -645375,
-      -983039,
-      -1709313,
-      -2835128,
-      -6859176
+      -290159,
+      -606892,
+      -935534,
+      -1978938,
+      -2956824,
+      -6863730
     ],
     "Giuliano": [
-      478608,
-      906553,
-      1272260,
-      -1191326,
-      -7529364,
-      7503682
+      508017,
+      986625,
+      1414570,
+      17991,
+      -6618926,
+      6572583
     ],
     "Denis Suárez": [
-      21720,
-      27233,
-      28081,
-      14444,
-      -13789,
-      -423880
+      19248,
+      40968,
+      46481,
+      32169,
+      2670,
+      -353937
     ],
     "Mandi": [
-      -20539,
-      -69945,
-      -126040,
-      -375863,
-      -743721,
-      -210010
+      -13771,
+      -34310,
+      -83716,
+      -347480,
+      -750645,
+      -253234
     ],
     "Akhomach": [
-      -93857,
-      -192602,
-      -293493,
-      -762519,
-      -1658890,
-      -4569951
+      -80101,
+      -173958,
+      -272703,
+      -717052,
+      -1628971,
+      -4393508
     ],
     "Altimira": [
-      -9272,
-      -26053,
-      -43444,
-      -127975,
-      -300443,
-      -273422
+      -9096,
+      -18368,
+      -35149,
+      -118970,
+      -289169,
+      -299185
     ],
     "Manu Sánchez": [
-      -18619,
-      -37030,
-      -56475,
-      -132801,
-      -294732,
-      -844247
+      -17243,
+      -35862,
+      -54273,
+      -129512,
+      -287772,
+      -810676
     ],
     "Raúl García": [
-      -4566,
-      -8338,
-      -12534,
-      -21241,
-      -34711,
-      -81703
+      -3751,
+      -8317,
+      -12089,
+      -22413,
+      -38151,
+      -78520
     ],
     "Kike Salas": [
-      1197609,
-      2124500,
-      3130967,
-      6118147,
-      12488030,
-      29166426
+      965986,
+      2163595,
+      3090486,
+      6254816,
+      12386725,
+      29041787
     ],
     "Pere Milla": [
-      -3013,
-      -11481,
-      -19347,
-      -43985,
-      -104613,
-      -274076
+      -810,
+      -3823,
+      -12291,
+      -36514,
+      -97523,
+      -259025
     ],
     "Boyomo": [
-      -4413,
-      -7618,
-      -17929,
-      -91764,
-      221739,
-      444069
+      19058,
+      14645,
+      11440,
+      -98976,
+      168365,
+      517127
     ],
     "Jauregizar": [
-      -50148,
-      -106290,
-      -163848,
-      -396388,
-      -839630,
-      -2158839
+      -42900,
+      -93048,
+      -149190,
+      -381271,
+      -821458,
+      -2095210
     ],
     "L. Sucic": [
-      1338966,
-      2657629,
-      4025406,
-      8491724,
-      9142530,
-      18034147
+      1113879,
+      2452845,
+      3771508,
+      8991888,
+      10560160,
+      18033810
     ],
     "Álvaro": [
-      -3719,
-      -6609,
-      -9886,
-      -14519,
-      -19043,
-      -32865
+      -2938,
+      -6657,
+      -9547,
+      -15960,
+      -23109,
+      -31635
     ],
     "Novoa": [
-      -1823,
-      -2736,
-      -3954,
-      543,
-      16063,
-      76565
+      -1117,
+      -2940,
+      -3853,
+      -1501,
+      10592,
+      73417
     ],
     "Letácek": [
-      -1743,
-      -2574,
-      -3706,
-      1173,
-      17530,
-      81135
+      -1041,
+      -2784,
+      -3615,
+      -896,
+      12000,
+      77804
     ],
     "Uche": [
-      -13836,
-      -27264,
-      -41518,
-      -94828,
-      -206225,
-      -607488
+      -12650,
+      -26486,
+      -39914,
+      -93057,
+      -202804,
+      -583273
     ],
     "Alvarez": [
-      98403,
-      222778,
-      665459,
-      3705364,
-      13486557,
-      31731522
+      -190932,
+      -92529,
+      31846,
+      2794906,
+      12294609,
+      30289460
     ],
     "Pedro Díaz": [
-      -3558,
-      -6381,
-      -9589,
-      -13915,
-      -17766,
-      5937
+      -1762,
+      -5320,
+      -8143,
+      -14262,
+      -20765,
+      6733
     ],
     "Leo Román": [
-      -170560,
-      -345128,
-      -490865,
-      -1265600,
-      -2604800,
-      -5336871
+      -171699,
+      -342259,
+      -516827,
+      -1210001,
+      -2584681,
+      -5293175
     ],
     "Mario Martín": [
-      -5125,
-      -9479,
-      -14281,
-      -25678,
-      -45053,
-      -113934
+      -4288,
+      -9413,
+      -13767,
+      -26673,
+      -48079,
+      -109462
     ],
     "Olmo": [
-      581121,
-      1154295,
-      1619863,
-      5345199,
-      14950748,
-      18869861
+      790567,
+      1371688,
+      1944862,
+      4987658,
+      14611669,
+      20202648
     ],
     "Musso": [
-      -3963,
-      -7105,
-      -10645,
-      -16444,
-      -23530,
-      -46846
+      -3171,
+      -7134,
+      -10276,
+      -17808,
+      -27417,
+      -45057
     ],
     "Toni Martinez": [
-      102434,
-      206455,
-      323010,
-      707856,
-      568421,
-      -984345
+      137922,
+      240356,
+      344377,
+      804416,
+      783700,
+      -711594
     ],
     "Martín": [
-      45191,
-      -124492,
-      -315254,
-      169407,
-      4323642,
-      6560798
+      97126,
+      142317,
+      -27366,
+      -28210,
+      3857641,
+      7112452
     ],
     "Natan": [
-      -1248058,
-      -2033978,
-      -2720684,
-      -5498687,
-      -8163865,
-      724333
+      -1333821,
+      -2581879,
+      -3367799,
+      -6054858,
+      -9583444,
+      -1134982
     ],
     "Raul Moro": [
-      91228,
-      184039,
-      273022,
-      459158,
-      526026,
-      297852
+      96341,
+      187569,
+      280380,
+      510194,
+      653098,
+      419934
     ],
     "Éder Sarabia": [
-      -8335,
-      -16033,
-      -24319,
-      -51159,
-      -104444,
-      -299061
+      -7369,
+      -15704,
+      -23402,
+      -51135,
+      -105094,
+      -287183
     ],
     "Bretones": [
-      -62342,
-      -125681,
-      -190842,
-      -454433,
-      -978619,
-      -2174748
+      -55424,
+      -117766,
+      -181105,
+      -442501,
+      -955849,
+      -2164996
     ],
     "Mbappé": [
-      -533268,
-      -1247421,
-      -2808191,
-      -3788274,
-      -2704589,
-      566231
+      -698373,
+      -1231641,
+      -1945794,
+      -4068198,
+      -2845035,
+      -575726
     ],
     "Andrés Martín": [
-      -55860,
-      -112643,
-      -171162,
-      -409185,
-      -871516,
-      -2291935
+      -53221,
+      -109081,
+      -165864,
+      -400379,
+      -857140,
+      -2231571
     ],
     "Ejuke": [
-      16218,
-      32691,
-      40733,
-      -95417,
-      -301870,
-      -744872
+      23790,
+      40008,
+      56481,
+      -45191,
+      -258682,
+      -677063
     ],
     "Peque": [
-      -4360,
-      -7915,
-      -11886,
-      -19593,
-      -30869,
-      -69728
+      -3552,
+      -7912,
+      -11467,
+      -20832,
+      -34463,
+      -67024
     ],
     "Sergio Gómez": [
-      1386,
-      -32897,
-      -91070,
-      -441511,
-      -840338,
-      -2387576
+      -15088,
+      -13702,
+      -47985,
+      -371942,
+      -870794,
+      -2195512
     ],
     "Carreira": [
-      -56453,
-      -126194,
-      -210600,
-      -561093,
-      -1126092,
-      -913545
+      -40706,
+      -97159,
+      -166900,
+      -520489,
+      -1142183,
+      -993813
     ],
     "Endrick": [
-      -21985,
-      -43900,
-      -66996,
-      -159511,
-      -356986,
-      -904433
+      -20472,
+      -42457,
+      -64372,
+      -155152,
+      -347535,
+      -878721
     ],
     "Pépé": [
-      -279400,
-      -627586,
-      -1079048,
-      -2872992,
-      -5916619,
-      -6280807
+      -201981,
+      -481381,
+      -829567,
+      -2658806,
+      -5806158,
+      -6823749
     ],
     "Djaló": [
-      -1865,
-      -2822,
-      -4086,
-      209,
-      15282,
-      74127
+      -1157,
+      -3022,
+      -3979,
+      -1821,
+      9843,
+      71077
     ],
     "Rosier": [
-      77152,
-      141183,
-      218835,
-      421451,
-      822582,
-      1218881
+      72315,
+      149467,
+      213498,
+      430351,
+      849992,
+      1276408
     ],
     "Mouriño": [
-      36442,
-      40010,
-      18311,
-      -181024,
-      -705377,
-      -1328470
+      48105,
+      84547,
+      88115,
+      -69345,
+      -587976,
+      -1269025
     ],
     "Serrano": [
-      -1808,
-      -2706,
-      -3909,
-      658,
-      16330,
-      77393
+      -1103,
+      -2911,
+      -3809,
+      -1391,
+      10848,
+      74212
     ],
     "Raba": [
-      -3273,
-      -5696,
-      -8487,
-      -10965,
-      -10760,
-      -7043
+      -2508,
+      -5781,
+      -8204,
+      -12548,
+      -15158,
+      -6846
     ],
     "Conde": [
-      -2776,
-      -4683,
-      -6936,
-      -7027,
-      -1581,
-      21561
+      -2032,
+      -4808,
+      -6715,
+      -8768,
+      -6346,
+      20614
     ],
     "Danjuma": [
-      89948,
-      154782,
-      249849,
-      191538,
-      -175827,
-      -917370
+      94717,
+      184665,
+      249499,
+      325181,
+      -42141,
+      -786626
     ],
     "Pape Gueye": [
-      445019,
-      771935,
-      1096915,
-      1523390,
-      760585,
-      -1912171
+      415010,
+      860029,
+      1186945,
+      1989141,
+      1239325,
+      -1237100
     ],
     "Losada": [
-      -2514,
-      -4147,
-      -6115,
-      -4942,
-      3278,
-      36711
+      -1780,
+      -4294,
+      -5927,
+      -6766,
+      -1681,
+      35158
     ]
   },
   "proxima_jornada": {
@@ -6413,8 +6413,8 @@
       "probabilidad": 0
     },
     "Sangaré": {
-      "jornada": "J16",
-      "local": true,
+      "jornada": "J17",
+      "local": false,
       "probabilidad": 80
     },
     "Antañón": {
@@ -6428,14 +6428,14 @@
       "probabilidad": 20
     },
     "Morcillo": {
-      "jornada": "J16",
-      "local": true,
+      "jornada": "J17",
+      "local": false,
       "probabilidad": 50
     },
     "Fidalgo": {
       "jornada": "J16",
       "local": true,
-      "probabilidad": 0
+      "probabilidad": 10
     },
     "Quagliata": {
       "jornada": "J16",
@@ -6458,9 +6458,9 @@
       "probabilidad": 0
     },
     "Tete Morente": {
-      "jornada": "J16",
-      "local": true,
-      "probabilidad": 50
+      "jornada": "J17",
+      "local": false,
+      "probabilidad": 70
     },
     "Koski": {
       "jornada": "J16",
@@ -6478,13 +6478,13 @@
       "probabilidad": 30
     },
     "Julio Díaz": {
-      "jornada": "J16",
-      "local": false,
+      "jornada": "J17",
+      "local": true,
       "probabilidad": 5
     },
     "Álex Sánchez": {
-      "jornada": "J16",
-      "local": true,
+      "jornada": "J17",
+      "local": false,
       "probabilidad": null
     },
     "Freeman": {
@@ -6518,9 +6518,9 @@
       "probabilidad": 70
     },
     "Cepeda": {
-      "jornada": "J16",
-      "local": true,
-      "probabilidad": 40
+      "jornada": "J17",
+      "local": false,
+      "probabilidad": 30
     },
     "Barcia": {
       "jornada": "J16",
@@ -6585,7 +6585,7 @@
     "Sainz-Maza": {
       "jornada": "J16",
       "local": false,
-      "probabilidad": 10
+      "probabilidad": 30
     },
     "Hernando": {
       "jornada": "J16",
@@ -6658,14 +6658,14 @@
       "probabilidad": 70
     },
     "Osorio": {
-      "jornada": "J16",
-      "local": true,
+      "jornada": "J17",
+      "local": false,
       "probabilidad": 30
     },
     "Pastor": {
       "jornada": "J16",
       "local": true,
-      "probabilidad": 40
+      "probabilidad": 50
     },
     "Herrero": {
       "jornada": "J16",
@@ -6685,7 +6685,7 @@
     "Murillo": {
       "jornada": "J16",
       "local": true,
-      "probabilidad": 70
+      "probabilidad": 0
     },
     "Galilea": {
       "jornada": "J16",
@@ -6733,13 +6733,13 @@
       "probabilidad": 90
     },
     "Sierra": {
-      "jornada": "J16",
-      "local": false,
+      "jornada": "J17",
+      "local": true,
       "probabilidad": 0
     },
     "Suazo": {
-      "jornada": "J16",
-      "local": false,
+      "jornada": "J17",
+      "local": true,
       "probabilidad": 95
     },
     "Echegoyen": {
@@ -6753,8 +6753,8 @@
       "probabilidad": 95
     },
     "Vlachodimos": {
-      "jornada": "J16",
-      "local": false,
+      "jornada": "J17",
+      "local": true,
       "probabilidad": 95
     },
     "Oluwaseyi": {
@@ -6773,14 +6773,14 @@
       "probabilidad": 80
     },
     "Cardoso": {
-      "jornada": "J16",
-      "local": false,
+      "jornada": "J17",
+      "local": true,
       "probabilidad": 0
     },
     "Ferrández Josan": {
-      "jornada": "J16",
-      "local": true,
-      "probabilidad": 30
+      "jornada": "J17",
+      "local": false,
+      "probabilidad": 20
     },
     "Mendoza": {
       "jornada": "J16",
@@ -6798,14 +6798,14 @@
       "probabilidad": 50
     },
     "Redondo": {
-      "jornada": "J16",
-      "local": true,
-      "probabilidad": 50
+      "jornada": "J17",
+      "local": false,
+      "probabilidad": 0
     },
     "Rego": {
       "jornada": "J16",
       "local": false,
-      "probabilidad": 20
+      "probabilidad": 30
     },
     "Esquivel": {
       "jornada": "J16",
@@ -6813,8 +6813,8 @@
       "probabilidad": null
     },
     "Ali Houary": {
-      "jornada": "J16",
-      "local": true,
+      "jornada": "J17",
+      "local": false,
       "probabilidad": 10
     },
     "Gorosabel": {
@@ -6868,8 +6868,8 @@
       "probabilidad": 70
     },
     "Diangana": {
-      "jornada": "J16",
-      "local": true,
+      "jornada": "J17",
+      "local": false,
       "probabilidad": 30
     },
     "Selton": {
@@ -6905,7 +6905,7 @@
     "Aitor Mañas": {
       "jornada": "J16",
       "local": false,
-      "probabilidad": 30
+      "probabilidad": 10
     },
     "Hierro": {
       "jornada": "J16",
@@ -6915,12 +6915,12 @@
     "Alemão": {
       "jornada": "J16",
       "local": false,
-      "probabilidad": 20
+      "probabilidad": 30
     },
     "Laporte": {
       "jornada": "J16",
       "local": false,
-      "probabilidad": 90
+      "probabilidad": 70
     },
     "Livakovic": {
       "jornada": "J16",
@@ -6933,8 +6933,8 @@
       "probabilidad": 70
     },
     "Adam Boayar": {
-      "jornada": "J16",
-      "local": true,
+      "jornada": "J17",
+      "local": false,
       "probabilidad": 0
     },
     "Bardghji": {
@@ -6978,13 +6978,13 @@
       "probabilidad": 30
     },
     "Félix Correia": {
-      "jornada": "J16",
-      "local": false,
+      "jornada": "J17",
+      "local": true,
       "probabilidad": 90
     },
     "Revivo": {
-      "jornada": "J16",
-      "local": true,
+      "jornada": "J17",
+      "local": false,
       "probabilidad": 90
     },
     "Iván Azón": {
@@ -6995,7 +6995,7 @@
     "Ratkov": {
       "jornada": "J16",
       "local": true,
-      "probabilidad": 40
+      "probabilidad": 50
     },
     "Del Castillo": {
       "jornada": "J16",
@@ -7028,13 +7028,13 @@
       "probabilidad": 10
     },
     "Fofana": {
-      "jornada": "J16",
-      "local": false,
-      "probabilidad": 90
+      "jornada": "J17",
+      "local": true,
+      "probabilidad": 95
     },
     "Lomónaco": {
-      "jornada": "J16",
-      "local": true,
+      "jornada": "J17",
+      "local": false,
       "probabilidad": 30
     },
     "Audero": {
@@ -7043,8 +7043,8 @@
       "probabilidad": 95
     },
     "Stassin": {
-      "jornada": "J16",
-      "local": false,
+      "jornada": "J17",
+      "local": true,
       "probabilidad": 70
     },
     "Jorge Domínguez": {
@@ -7100,7 +7100,7 @@
     "Jonathan David": {
       "jornada": "J16",
       "local": true,
-      "probabilidad": 50
+      "probabilidad": 70
     },
     "Tape": {
       "jornada": "J16",
@@ -7203,8 +7203,8 @@
       "probabilidad": null
     },
     "Luis García": {
-      "jornada": "J16",
-      "local": false,
+      "jornada": "J17",
+      "local": true,
       "probabilidad": null
     },
     "Íñigo Pérez": {
@@ -7278,9 +7278,9 @@
       "probabilidad": 50
     },
     "Sangante": {
-      "jornada": "J16",
-      "local": false,
-      "probabilidad": 30
+      "jornada": "J17",
+      "local": true,
+      "probabilidad": 20
     },
     "Grimaldo": {
       "jornada": "J16",
@@ -7303,13 +7303,13 @@
       "probabilidad": 10
     },
     "Buonanotte": {
-      "jornada": "J16",
-      "local": true,
+      "jornada": "J17",
+      "local": false,
       "probabilidad": 0
     },
     "Fer Niño": {
-      "jornada": "J16",
-      "local": true,
+      "jornada": "J17",
+      "local": false,
       "probabilidad": 70
     },
     "Zabiri": {
@@ -7318,8 +7318,8 @@
       "probabilidad": 95
     },
     "Ure": {
-      "jornada": "J16",
-      "local": false,
+      "jornada": "J17",
+      "local": true,
       "probabilidad": 20
     },
     "Drkusic": {
@@ -7430,22 +7430,22 @@
     "Bernal": {
       "jornada": "J16",
       "local": true,
-      "probabilidad": 20
+      "probabilidad": 40
     },
     "Francho": {
       "jornada": "J16",
       "local": false,
-      "probabilidad": 70
+      "probabilidad": 50
     },
     "Tsitaishvili": {
       "jornada": "J16",
       "local": false,
-      "probabilidad": 30
+      "probabilidad": 40
     },
     "Rodri": {
       "jornada": "J16",
       "local": false,
-      "probabilidad": 70
+      "probabilidad": 80
     },
     "Louis-Jean Johaneko": {
       "jornada": "J16",
@@ -7465,11 +7465,11 @@
     "Hugo Pérez": {
       "jornada": "J16",
       "local": false,
-      "probabilidad": 60
+      "probabilidad": 50
     },
     "Kochorashvili": {
-      "jornada": "J16",
-      "local": false,
+      "jornada": "J17",
+      "local": true,
       "probabilidad": 50
     },
     "Sato": {
@@ -7493,8 +7493,8 @@
       "probabilidad": 70
     },
     "Guillén": {
-      "jornada": "J16",
-      "local": false,
+      "jornada": "J17",
+      "local": true,
       "probabilidad": null
     },
     "Kang-In Lee": {
@@ -7528,23 +7528,23 @@
       "probabilidad": 0
     },
     "Barzic": {
-      "jornada": "J16",
-      "local": true,
+      "jornada": "J17",
+      "local": false,
       "probabilidad": 10
     },
     "Ponce": {
-      "jornada": "J16",
-      "local": true,
+      "jornada": "J17",
+      "local": false,
       "probabilidad": 10
     },
     "Padilla": {
-      "jornada": "J16",
-      "local": true,
+      "jornada": "J17",
+      "local": false,
       "probabilidad": null
     },
     "Bigas": {
-      "jornada": "J16",
-      "local": true,
+      "jornada": "J17",
+      "local": false,
       "probabilidad": 50
     },
     "Hinojo": {
@@ -7590,7 +7590,7 @@
     "De Frutos": {
       "jornada": "J16",
       "local": false,
-      "probabilidad": 95
+      "probabilidad": 90
     },
     "Balliu": {
       "jornada": "J16",
@@ -7670,7 +7670,7 @@
     "Moleiro": {
       "jornada": "J16",
       "local": true,
-      "probabilidad": 70
+      "probabilidad": 80
     },
     "Valles": {
       "jornada": "J16",
@@ -7695,7 +7695,7 @@
     "Torró": {
       "jornada": "J16",
       "local": false,
-      "probabilidad": 50
+      "probabilidad": 70
     },
     "Moncayola": {
       "jornada": "J16",
@@ -7715,7 +7715,7 @@
     "Areso": {
       "jornada": "J16",
       "local": false,
-      "probabilidad": 30
+      "probabilidad": 40
     },
     "Aitor": {
       "jornada": "J16",
@@ -7730,7 +7730,7 @@
     "Moi Gómez": {
       "jornada": "J16",
       "local": false,
-      "probabilidad": 50
+      "probabilidad": 30
     },
     "Budimir": {
       "jornada": "J16",
@@ -7768,8 +7768,8 @@
       "probabilidad": 30
     },
     "Marcão": {
-      "jornada": "J16",
-      "local": false,
+      "jornada": "J17",
+      "local": true,
       "probabilidad": 0
     },
     "Marrero": {
@@ -7803,8 +7803,8 @@
       "probabilidad": 70
     },
     "Manu Bueno": {
-      "jornada": "J16",
-      "local": false,
+      "jornada": "J17",
+      "local": true,
       "probabilidad": 0
     },
     "Turrientes": {
@@ -7875,7 +7875,7 @@
     "Ceballos": {
       "jornada": "J16",
       "local": true,
-      "probabilidad": 10
+      "probabilidad": 0
     },
     "Fran García": {
       "jornada": "J16",
@@ -7930,7 +7930,7 @@
     "Marín": {
       "jornada": "J16",
       "local": true,
-      "probabilidad": 40
+      "probabilidad": 50
     },
     "Oyarzabal": {
       "jornada": "J16",
@@ -7958,9 +7958,9 @@
       "probabilidad": 30
     },
     "Villar": {
-      "jornada": "J16",
-      "local": true,
-      "probabilidad": 50
+      "jornada": "J17",
+      "local": false,
+      "probabilidad": 70
     },
     "Foulquier": {
       "jornada": "J16",
@@ -7980,7 +7980,7 @@
     "R. de Galarreta": {
       "jornada": "J16",
       "local": false,
-      "probabilidad": 70
+      "probabilidad": 60
     },
     "Yuri": {
       "jornada": "J16",
@@ -7995,7 +7995,7 @@
     "Prados": {
       "jornada": "J16",
       "local": false,
-      "probabilidad": 40
+      "probabilidad": 50
     },
     "Egiluz": {
       "jornada": "J16",
@@ -8003,9 +8003,9 @@
       "probabilidad": 0
     },
     "Lemar": {
-      "jornada": "J16",
-      "local": true,
-      "probabilidad": 70
+      "jornada": "J17",
+      "local": false,
+      "probabilidad": 50
     },
     "N. Williams": {
       "jornada": "J16",
@@ -8035,17 +8035,17 @@
     "Riquelme": {
       "jornada": "J16",
       "local": true,
-      "probabilidad": 10
+      "probabilidad": 50
     },
     "Cancelo": {
       "jornada": "J16",
       "local": false,
-      "probabilidad": 70
+      "probabilidad": 50
     },
     "Balde": {
       "jornada": "J16",
       "local": false,
-      "probabilidad": 40
+      "probabilidad": 50
     },
     "Gavi": {
       "jornada": "J16",
@@ -8103,9 +8103,9 @@
       "probabilidad": 0
     },
     "Guridi": {
-      "jornada": "J16",
-      "local": false,
-      "probabilidad": 30
+      "jornada": "J17",
+      "local": true,
+      "probabilidad": 40
     },
     "Protesoni": {
       "jornada": "J16",
@@ -8115,7 +8115,7 @@
     "Sancet": {
       "jornada": "J16",
       "local": false,
-      "probabilidad": 80
+      "probabilidad": 70
     },
     "Diallo": {
       "jornada": "J16",
@@ -8145,12 +8145,12 @@
     "Yeray": {
       "jornada": "J16",
       "local": false,
-      "probabilidad": 40
+      "probabilidad": 50
     },
     "Berenguer": {
       "jornada": "J16",
       "local": false,
-      "probabilidad": 70
+      "probabilidad": 50
     },
     "González Pedri": {
       "jornada": "J16",
@@ -8160,12 +8160,12 @@
     "A. Christensen": {
       "jornada": "J16",
       "local": false,
-      "probabilidad": 30
+      "probabilidad": 0
     },
     "Boyé": {
       "jornada": "J16",
       "local": false,
-      "probabilidad": 0
+      "probabilidad": 30
     },
     "Aleñá": {
       "jornada": "J16",
@@ -8185,7 +8185,7 @@
     "Swedberg": {
       "jornada": "J16",
       "local": false,
-      "probabilidad": 50
+      "probabilidad": 40
     },
     "Miguel": {
       "jornada": "J16",
@@ -8208,8 +8208,8 @@
       "probabilidad": 80
     },
     "Carmona": {
-      "jornada": "J16",
-      "local": false,
+      "jornada": "J17",
+      "local": true,
       "probabilidad": 0
     },
     "U. Núñez": {
@@ -8233,8 +8233,8 @@
       "probabilidad": 40
     },
     "Iglesias": {
-      "jornada": "J16",
-      "local": false,
+      "jornada": "J17",
+      "local": true,
       "probabilidad": 95
     },
     "Arnau": {
@@ -8250,7 +8250,7 @@
     "Eric Garcia": {
       "jornada": "J16",
       "local": false,
-      "probabilidad": 60
+      "probabilidad": 80
     },
     "Dotor": {
       "jornada": "J16",
@@ -8280,7 +8280,7 @@
     "Koundé": {
       "jornada": "J16",
       "local": false,
-      "probabilidad": 50
+      "probabilidad": 70
     },
     "Yamal": {
       "jornada": "J16",
@@ -8295,7 +8295,7 @@
     "Cubarsí": {
       "jornada": "J16",
       "local": false,
-      "probabilidad": 60
+      "probabilidad": 80
     },
     "Fermín": {
       "jornada": "J16",
@@ -8305,16 +8305,16 @@
     "Bellerín": {
       "jornada": "J16",
       "local": true,
-      "probabilidad": 70
+      "probabilidad": 50
     },
     "Abde": {
       "jornada": "J16",
       "local": true,
-      "probabilidad": 90
+      "probabilidad": 70
     },
     "Chust": {
-      "jornada": "J16",
-      "local": true,
+      "jornada": "J17",
+      "local": false,
       "probabilidad": 90
     },
     "Ayoze": {
@@ -8325,7 +8325,7 @@
     "Bartra": {
       "jornada": "J16",
       "local": true,
-      "probabilidad": 80
+      "probabilidad": 90
     },
     "Juan Cruz": {
       "jornada": "J16",
@@ -8340,17 +8340,17 @@
     "Alarcón Isco": {
       "jornada": "J16",
       "local": true,
-      "probabilidad": 90
+      "probabilidad": 80
     },
     "Ruibal": {
       "jornada": "J16",
       "local": true,
-      "probabilidad": 30
+      "probabilidad": 50
     },
     "Navarro": {
       "jornada": "J16",
       "local": false,
-      "probabilidad": 30
+      "probabilidad": 50
     },
     "Pepelu": {
       "jornada": "J16",
@@ -8380,7 +8380,7 @@
     "Antony": {
       "jornada": "J16",
       "local": true,
-      "probabilidad": 30
+      "probabilidad": 0
     },
     "El-Abdellaoui": {
       "jornada": "J16",
@@ -8393,9 +8393,9 @@
       "probabilidad": 60
     },
     "Valera": {
-      "jornada": "J16",
-      "local": true,
-      "probabilidad": 80
+      "jornada": "J17",
+      "local": false,
+      "probabilidad": 90
     },
     "Asencio": {
       "jornada": "J16",
@@ -8430,7 +8430,7 @@
     "Rayane": {
       "jornada": "J16",
       "local": false,
-      "probabilidad": 5
+      "probabilidad": 10
     },
     "Roberto": {
       "jornada": "J16",
@@ -8475,7 +8475,7 @@
     "Fran Pérez": {
       "jornada": "J16",
       "local": false,
-      "probabilidad": 10
+      "probabilidad": 20
     },
     "Lo Celso": {
       "jornada": "J16",
@@ -8493,8 +8493,8 @@
       "probabilidad": 0
     },
     "Alfon": {
-      "jornada": "J16",
-      "local": false,
+      "jornada": "J17",
+      "local": true,
       "probabilidad": 0
     },
     "Risco": {
@@ -8520,7 +8520,7 @@
     "Etta Eyong": {
       "jornada": "J16",
       "local": true,
-      "probabilidad": 50
+      "probabilidad": 40
     },
     "Osambela": {
       "jornada": "J16",
@@ -8573,14 +8573,14 @@
       "probabilidad": 90
     },
     "Martim Neto": {
-      "jornada": "J16",
-      "local": true,
-      "probabilidad": 40
+      "jornada": "J17",
+      "local": false,
+      "probabilidad": 50
     },
     "Iván Romero": {
       "jornada": "J16",
       "local": true,
-      "probabilidad": 80
+      "probabilidad": 90
     },
     "Valentín Gómez": {
       "jornada": "J16",
@@ -8598,8 +8598,8 @@
       "probabilidad": 30
     },
     "Dituro": {
-      "jornada": "J16",
-      "local": true,
+      "jornada": "J17",
+      "local": false,
       "probabilidad": 90
     },
     "Dolan": {
@@ -8623,8 +8623,8 @@
       "probabilidad": 70
     },
     "Fran González": {
-      "jornada": "J16",
-      "local": false,
+      "jornada": "J17",
+      "local": true,
       "probabilidad": 5
     },
     "Arguibide": {
@@ -8638,8 +8638,8 @@
       "probabilidad": null
     },
     "Castrín": {
-      "jornada": "J16",
-      "local": false,
+      "jornada": "J17",
+      "local": true,
       "probabilidad": 80
     },
     "Aznou": {
@@ -8658,9 +8658,9 @@
       "probabilidad": 0
     },
     "Aguado": {
-      "jornada": "J16",
-      "local": true,
-      "probabilidad": 50
+      "jornada": "J17",
+      "local": false,
+      "probabilidad": 70
     },
     "Requena": {
       "jornada": "J16",
@@ -8673,8 +8673,8 @@
       "probabilidad": 30
     },
     "Bambo": {
-      "jornada": "J16",
-      "local": true,
+      "jornada": "J17",
+      "local": false,
       "probabilidad": 0
     },
     "Febas": {
@@ -8688,8 +8688,8 @@
       "probabilidad": 0
     },
     "Santiago": {
-      "jornada": "J16",
-      "local": true,
+      "jornada": "J17",
+      "local": false,
       "probabilidad": 0
     },
     "Kumbulla": {
@@ -8698,8 +8698,8 @@
       "probabilidad": 5
     },
     "Iturbe": {
-      "jornada": "J16",
-      "local": true,
+      "jornada": "J17",
+      "local": false,
       "probabilidad": 10
     },
     "Javi Rodríguez": {
@@ -8710,7 +8710,7 @@
     "Calero": {
       "jornada": "J16",
       "local": true,
-      "probabilidad": 30
+      "probabilidad": 50
     },
     "Moriba": {
       "jornada": "J16",
@@ -8718,9 +8718,9 @@
       "probabilidad": 50
     },
     "Agoume": {
-      "jornada": "J16",
-      "local": false,
-      "probabilidad": 80
+      "jornada": "J17",
+      "local": true,
+      "probabilidad": 95
     },
     "Guedes": {
       "jornada": "J16",
@@ -8735,7 +8735,7 @@
     "Fornals": {
       "jornada": "J16",
       "local": true,
-      "probabilidad": 70
+      "probabilidad": 0
     },
     "Juanmi": {
       "jornada": "J16",
@@ -8783,8 +8783,8 @@
       "probabilidad": 0
     },
     "Rubén Sánchez": {
-      "jornada": "J16",
-      "local": true,
+      "jornada": "J17",
+      "local": false,
       "probabilidad": 0
     },
     "Batalla": {
@@ -8805,7 +8805,7 @@
     "Hugo González": {
       "jornada": "J16",
       "local": false,
-      "probabilidad": null
+      "probabilidad": 30
     },
     "Tárrega": {
       "jornada": "J16",
@@ -8825,7 +8825,7 @@
     "Foyth": {
       "jornada": "J16",
       "local": true,
-      "probabilidad": 10
+      "probabilidad": 30
     },
     "Sörloth": {
       "jornada": "J16",
@@ -8835,12 +8835,12 @@
     "Baena": {
       "jornada": "J16",
       "local": true,
-      "probabilidad": 50
+      "probabilidad": 0
     },
     "Terrats": {
       "jornada": "J16",
       "local": false,
-      "probabilidad": 0
+      "probabilidad": 50
     },
     "Giuliano": {
       "jornada": "J16",
@@ -8855,12 +8855,12 @@
     "Mandi": {
       "jornada": "J16",
       "local": true,
-      "probabilidad": 60
+      "probabilidad": 50
     },
     "Akhomach": {
       "jornada": "J16",
       "local": true,
-      "probabilidad": 10
+      "probabilidad": 20
     },
     "Altimira": {
       "jornada": "J16",
@@ -8878,8 +8878,8 @@
       "probabilidad": 5
     },
     "Kike Salas": {
-      "jornada": "J16",
-      "local": false,
+      "jornada": "J17",
+      "local": true,
       "probabilidad": 95
     },
     "Pere Milla": {
@@ -8895,7 +8895,7 @@
     "Jauregizar": {
       "jornada": "J16",
       "local": false,
-      "probabilidad": 20
+      "probabilidad": 40
     },
     "L. Sucic": {
       "jornada": "J16",
@@ -8960,12 +8960,12 @@
     "Martín": {
       "jornada": "J16",
       "local": false,
-      "probabilidad": 80
+      "probabilidad": 50
     },
     "Natan": {
       "jornada": "J16",
       "local": true,
-      "probabilidad": 10
+      "probabilidad": 0
     },
     "Raul Moro": {
       "jornada": "J16",
@@ -8993,13 +8993,13 @@
       "probabilidad": 0
     },
     "Ejuke": {
-      "jornada": "J16",
-      "local": false,
+      "jornada": "J17",
+      "local": true,
       "probabilidad": 30
     },
     "Peque": {
-      "jornada": "J16",
-      "local": false,
+      "jornada": "J17",
+      "local": true,
       "probabilidad": 10
     },
     "Sergio Gómez": {
@@ -9010,7 +9010,7 @@
     "Carreira": {
       "jornada": "J16",
       "local": false,
-      "probabilidad": 40
+      "probabilidad": 50
     },
     "Endrick": {
       "jornada": "J16",
