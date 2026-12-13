@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-12T13:19:46.974685+00:00",
+  "actualizado": "2026-12-13T11:12:57.814371+00:00",
   "jornada": 23,
   "jugadores": {
     "Remiro": {
@@ -506,13 +506,6 @@
       "equipo": "Barcelona",
       "formacion": "4-3-3 (ofensivo)"
     },
-    "Espart": {
-      "probable": true,
-      "prob": null,
-      "titular": false,
-      "equipo": "Barcelona",
-      "formacion": "4-3-3 (ofensivo)"
-    },
     "Balde": {
       "probable": true,
       "prob": null,
@@ -528,6 +521,13 @@
       "formacion": "4-3-3 (ofensivo)"
     },
     "Bernal": {
+      "probable": true,
+      "prob": null,
+      "titular": false,
+      "equipo": "Barcelona",
+      "formacion": "4-3-3 (ofensivo)"
+    },
+    "Espart": {
       "probable": true,
       "prob": null,
       "titular": false,
