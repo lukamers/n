@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-14T11:59:45.013591+00:00",
+  "actualizado": "2026-12-15T17:58:37.055084+00:00",
   "calendario": {
     "Real Madrid": [
       {
@@ -201,12 +201,6 @@
         "hora": "Hora"
       },
       {
-        "rival": "Celta",
-        "local": true,
-        "fecha": "14/12",
-        "hora": "14:00"
-      },
-      {
         "rival": "Valencia",
         "local": false,
         "fecha": "19/12",
@@ -222,6 +216,12 @@
         "rival": "Betis",
         "local": true,
         "fecha": "10/01",
+        "hora": "11:00"
+      },
+      {
+        "rival": "Levante UD",
+        "local": false,
+        "fecha": "17/01",
         "hora": "11:00"
       }
     ],
@@ -553,12 +553,6 @@
         "hora": "Hora"
       },
       {
-        "rival": "Espanyol",
-        "local": false,
-        "fecha": "14/12",
-        "hora": "14:00"
-      },
-      {
         "rival": "Atlético",
         "local": true,
         "fecha": "20/12",
@@ -574,6 +568,12 @@
         "rival": "Sevilla",
         "local": false,
         "fecha": "10/01",
+        "hora": "11:00"
+      },
+      {
+        "rival": "Valencia",
+        "local": true,
+        "fecha": "17/01",
         "hora": "11:00"
       }
     ],
