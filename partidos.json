@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-17T04:18:33.671760+00:00",
+  "actualizado": "2026-12-18T03:39:49.692562+00:00",
   "calendario": {
     "Real Madrid": [
       {
@@ -7,12 +7,6 @@
         "local": false,
         "fecha": "Día",
         "hora": "Hora"
-      },
-      {
-        "rival": "Real Ávila",
-        "local": false,
-        "fecha": "17/12",
-        "hora": "14:00"
       },
       {
         "rival": "Deportivo",
@@ -31,6 +25,12 @@
         "local": true,
         "fecha": "09/01",
         "hora": "14:00"
+      },
+      {
+        "rival": "Málaga CF",
+        "local": false,
+        "fecha": "17/01",
+        "hora": "11:00"
       }
     ],
     "Real Sociedad": [
@@ -105,12 +105,6 @@
         "hora": "Hora"
       },
       {
-        "rival": "Granada CF",
-        "local": false,
-        "fecha": "17/12",
-        "hora": "14:00"
-      },
-      {
         "rival": "Betis",
         "local": true,
         "fecha": "21/12",
@@ -127,6 +121,12 @@
         "local": true,
         "fecha": "10/01",
         "hora": "11:30"
+      },
+      {
+        "rival": "Getafe",
+        "local": false,
+        "fecha": "17/01",
+        "hora": "11:00"
       }
     ],
     "Barcelona": [
@@ -233,12 +233,6 @@
         "hora": "Hora"
       },
       {
-        "rival": "Ajax",
-        "local": false,
-        "fecha": "17/12",
-        "hora": "14:00"
-      },
-      {
         "rival": "Levante UD",
         "local": true,
         "fecha": "20/12",
@@ -255,6 +249,12 @@
         "local": false,
         "fecha": "08/01",
         "hora": "14:00"
+      },
+      {
+        "rival": "Athletic",
+        "local": true,
+        "fecha": "17/01",
+        "hora": "11:00"
       }
     ],
     "Levante": [
