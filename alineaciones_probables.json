@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-20T03:15:43.294714+00:00",
+  "actualizado": "2026-12-21T03:37:30.245316+00:00",
   "jornada": 23,
   "jugadores": {
     "Remiro": {
@@ -485,20 +485,6 @@
       "equipo": "Barcelona",
       "formacion": "4-3-3 (ofensivo)"
     },
-    "F. de Jong": {
-      "probable": true,
-      "prob": null,
-      "titular": false,
-      "equipo": "Barcelona",
-      "formacion": "4-3-3 (ofensivo)"
-    },
-    "Abdelkarim Abdelkarim": {
-      "probable": true,
-      "prob": null,
-      "titular": false,
-      "equipo": "Barcelona",
-      "formacion": "4-3-3 (ofensivo)"
-    },
     "Bardghji": {
       "probable": true,
       "prob": null,
@@ -514,6 +500,20 @@
       "formacion": "4-3-3 (ofensivo)"
     },
     "Fermín": {
+      "probable": true,
+      "prob": null,
+      "titular": false,
+      "equipo": "Barcelona",
+      "formacion": "4-3-3 (ofensivo)"
+    },
+    "F. de Jong": {
+      "probable": true,
+      "prob": null,
+      "titular": false,
+      "equipo": "Barcelona",
+      "formacion": "4-3-3 (ofensivo)"
+    },
+    "Abdelkarim Abdelkarim": {
       "probable": true,
       "prob": null,
       "titular": false,
