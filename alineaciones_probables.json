@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-21T03:37:30.245316+00:00",
+  "actualizado": "2026-12-22T05:11:16.484014+00:00",
   "jornada": 23,
   "jugadores": {
     "Remiro": {
@@ -338,13 +338,6 @@
       "equipo": "Real Madrid",
       "formacion": "4-1-4-1"
     },
-    "Goes Rodrygo": {
-      "probable": true,
-      "prob": null,
-      "titular": false,
-      "equipo": "Real Madrid",
-      "formacion": "4-1-4-1"
-    },
     "Bellingham": {
       "probable": true,
       "prob": null,
@@ -367,6 +360,13 @@
       "formacion": "4-1-4-1"
     },
     "Konaté": {
+      "probable": true,
+      "prob": null,
+      "titular": false,
+      "equipo": "Real Madrid",
+      "formacion": "4-1-4-1"
+    },
+    "Goes Rodrygo": {
       "probable": true,
       "prob": null,
       "titular": false,
@@ -646,20 +646,6 @@
       "equipo": "Atletico Madrid",
       "formacion": "4-3-3 (ofensivo)"
     },
-    "Lookman": {
-      "probable": true,
-      "prob": null,
-      "titular": false,
-      "equipo": "Atletico Madrid",
-      "formacion": "4-3-3 (ofensivo)"
-    },
-    "Sörloth": {
-      "probable": true,
-      "prob": null,
-      "titular": false,
-      "equipo": "Atletico Madrid",
-      "formacion": "4-3-3 (ofensivo)"
-    },
     "Del Castillo": {
       "probable": true,
       "prob": null,
@@ -674,6 +660,13 @@
       "equipo": "Atletico Madrid",
       "formacion": "4-3-3 (ofensivo)"
     },
+    "Lookman": {
+      "probable": true,
+      "prob": null,
+      "titular": false,
+      "equipo": "Atletico Madrid",
+      "formacion": "4-3-3 (ofensivo)"
+    },
     "Pubill": {
       "probable": true,
       "prob": null,
@@ -682,6 +675,13 @@
       "formacion": "4-3-3 (ofensivo)"
     },
     "Esquivel": {
+      "probable": true,
+      "prob": null,
+      "titular": false,
+      "equipo": "Atletico Madrid",
+      "formacion": "4-3-3 (ofensivo)"
+    },
+    "Sörloth": {
       "probable": true,
       "prob": null,
       "titular": false,

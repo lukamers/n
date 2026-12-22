@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-21T03:37:56.408696+00:00",
+  "actualizado": "2026-12-22T05:11:45.591459+00:00",
   "posiciones": {
     "Sivera": "POR",
     "Cubo": "DEL",
@@ -89,8 +89,8 @@
     "Víctor García": "MED",
     "Campos Cuñat Campos": "POR",
     "Toljan": "DEF",
+    "Carlos Espí": "DEL",
     "Gorosabel": "DEF",
-    "Cortés": "MED",
     "Becerra": "MED",
     "Veiga": "DEF",
     "Radu": "POR",
@@ -231,7 +231,7 @@
     "Francho": "MED",
     "Tsitaishvili": "MED",
     "Hinojo": "DEF",
-    "Carlos Espí": "DEL",
+    "Cortés": "MED",
     "Esquivel": "POR",
     "Valentín": "MED",
     "Cárdenas": "POR",
@@ -420,7 +420,6 @@
     "Otorbi": "DEL",
     "Córdoba": "DEF",
     "Comesaña": "MED",
-    "Alfon": "MED",
     "Risco": "MED",
     "Óskarsson": "DEL",
     "Pau Navarro": "DEF",
@@ -465,6 +464,7 @@
     "Huijsen": "DEF",
     "Alexander-Arnold": "DEF",
     "Logan Costa": "DEF",
+    "Alfon": "MED",
     "Aramburu": "DEF",
     "Pere Milla": "MED",
     "Fornals": "MED",
@@ -538,7 +538,8 @@
     "Djaló": "DEL",
     "Rosier": "DEF",
     "Pedro Díaz": "MED",
+    "Álvaro": "POR",
     "L. Sucic": "MED",
-    "Álvaro": "POR"
+    "Akieme": "DEF"
   }
 }
