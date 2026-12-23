@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-22T05:11:45.590168+00:00",
+  "actualizado": "2026-12-23T04:28:23.432511+00:00",
   "calendario": {
     "Real Madrid": [
       {
@@ -305,8 +305,8 @@
       {
         "rival": "Valencia",
         "local": false,
-        "fecha": "09/01",
-        "hora": "11:30"
+        "fecha": "10/01",
+        "hora": "09:15"
       },
       {
         "rival": "Real Madrid",
@@ -471,8 +471,8 @@
       {
         "rival": "Málaga CF",
         "local": true,
-        "fecha": "09/01",
-        "hora": "11:30"
+        "fecha": "10/01",
+        "hora": "09:15"
       },
       {
         "rival": "Celta",
