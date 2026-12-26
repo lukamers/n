@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-25T04:12:48.633015+00:00",
+  "actualizado": "2026-12-26T04:10:36.046448+00:00",
   "roster_por_club": {
     "Alavés": {
       "Sivera": "POR",
@@ -143,15 +143,15 @@
       "José Morante": "MED",
       "Álvaro Fidalgo": "MED",
       "Lo Celso": "MED",
-      "Iván Corralejo": "MED",
       "Íker Losada": "MED",
+      "Iván Corralejo": "MED",
       "Cucho Hernández": "DEL",
       "Parrott": "DEL"
     },
     "Celta": {
       "Radu": "POR",
-      "Bayindir": "POR",
       "Iván Villar": "POR",
+      "Bayindir": "POR",
       "Sergio Carreira": "DEF",
       "Marcos Alonso": "DEF",
       "Yoel Lago": "DEF",
@@ -180,8 +180,8 @@
     },
     "Deportivo": {
       "Leo Román": "POR",
-      "Álvaro Fernández": "POR",
       "Germán Parreño": "POR",
+      "Álvaro Fernández": "POR",
       "José Giménez": "DEF",
       "Adriá Altimira": "DEF",
       "Loureiro": "DEF",
@@ -302,8 +302,8 @@
     },
     "Levante": {
       "Ryan": "POR",
-      "Álex Primo": "POR",
       "Pablo Cuñat": "POR",
+      "Álex Primo": "POR",
       "Adrián de la Fuente": "DEF",
       "Aïssa Mandi": "DEF",
       "Nacho Pérez": "DEF",
@@ -459,8 +459,8 @@
       "Éder Militão": "DEF",
       "Ferland Mendy": "DEF",
       "Diego Aguado": "DEF",
-      "Manu Serrano": "DEF",
       "Raúl Asencio": "DEF",
+      "Manu Serrano": "DEF",
       "Arda Güler": "MED",
       "Bellingham": "MED",
       "Fede Valverde": "MED",
