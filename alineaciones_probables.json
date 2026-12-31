@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-30T04:38:05.928655+00:00",
+  "actualizado": "2026-12-31T04:44:34.021416+00:00",
   "jornada": 23,
   "jugadores": {
     "Remiro": {
@@ -485,6 +485,13 @@
       "equipo": "Barcelona",
       "formacion": "4-3-3 (ofensivo)"
     },
+    "F. de Jong": {
+      "probable": true,
+      "prob": null,
+      "titular": false,
+      "equipo": "Barcelona",
+      "formacion": "4-3-3 (ofensivo)"
+    },
     "Bardghji": {
       "probable": true,
       "prob": null,
@@ -500,13 +507,6 @@
       "formacion": "4-3-3 (ofensivo)"
     },
     "Fermín": {
-      "probable": true,
-      "prob": null,
-      "titular": false,
-      "equipo": "Barcelona",
-      "formacion": "4-3-3 (ofensivo)"
-    },
-    "F. de Jong": {
       "probable": true,
       "prob": null,
       "titular": false,
