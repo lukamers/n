@@ -1,5 +1,5 @@
 {
-  "actualizado": "2027-01-01T04:59:57.693065+00:00",
+  "actualizado": "2027-01-02T04:32:27.298548+00:00",
   "jornada": 23,
   "jugadores": {
     "Remiro": {
@@ -331,6 +331,13 @@
       "equipo": "Real Madrid",
       "formacion": "4-1-4-1"
     },
+    "Endrick": {
+      "probable": true,
+      "prob": null,
+      "titular": false,
+      "equipo": "Real Madrid",
+      "formacion": "4-1-4-1"
+    },
     "Asencio": {
       "probable": true,
       "prob": null,
@@ -346,13 +353,6 @@
       "formacion": "4-1-4-1"
     },
     "Cestero": {
-      "probable": true,
-      "prob": null,
-      "titular": false,
-      "equipo": "Real Madrid",
-      "formacion": "4-1-4-1"
-    },
-    "Endrick": {
       "probable": true,
       "prob": null,
       "titular": false,
